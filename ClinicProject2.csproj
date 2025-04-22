@@ -77,6 +77,13 @@
     <Compile Include="BLL\DeaCustBLL.cs" />
     <Compile Include="BLL\loginBLL.cs" />
     <Compile Include="BLL\productsBLL.cs" />
+    <Compile Include="BLL\resultBLL.cs" />
+    <Compile Include="BLL\testDetailsEntericaBLL.cs" />
+    <Compile Include="BLL\testDetailsMicroscopicBLL.cs" />
+    <Compile Include="BLL\testDetailsStoolBLL .cs" />
+    <Compile Include="BLL\testDetailsDepositBLL.cs" />
+    <Compile Include="BLL\testDetailsUrineBLL .cs" />
+    <Compile Include="BLL\testDetailsGeneralBLL.cs" />
     <Compile Include="BLL\transactionDetailBLL.cs" />
     <Compile Include="BLL\transactionsBLL.cs" />
     <Compile Include="BLL\userBLL.cs" />
