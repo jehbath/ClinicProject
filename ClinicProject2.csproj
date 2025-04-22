@@ -129,11 +129,23 @@
     <Compile Include="UI\frmDeaCust.Designer.cs">
       <DependentUpon>frmDeaCust.cs</DependentUpon>
     </Compile>
+    <Compile Include="UI\frmDepositMicroscopic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\frmDepositMicroscopic.Designer.cs">
+      <DependentUpon>frmDepositMicroscopic.cs</DependentUpon>
+    </Compile>
     <Compile Include="UI\frmEditTransaction.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="UI\frmEditTransaction.Designer.cs">
       <DependentUpon>frmEditTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\frmEntericaBrucella.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\frmEntericaBrucella.Designer.cs">
+      <DependentUpon>frmEntericaBrucella.cs</DependentUpon>
     </Compile>
     <Compile Include="UI\frmInventory.cs">
       <SubType>Form</SubType>
@@ -147,11 +159,11 @@
     <Compile Include="UI\frmLogin.Designer.cs">
       <DependentUpon>frmLogin.cs</DependentUpon>
     </Compile>
-    <Compile Include="UI\frmProducts.cs">
+    <Compile Include="UI\frmProducts .cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="UI\frmProducts.Designer.cs">
-      <DependentUpon>frmProducts.cs</DependentUpon>
+    <Compile Include="UI\frmProducts .Designer.cs">
+      <DependentUpon>frmProducts .cs</DependentUpon>
     </Compile>
     <Compile Include="UI\frmPurchaseAndSales.cs">
       <SubType>Form</SubType>
@@ -159,11 +171,23 @@
     <Compile Include="UI\frmPurchaseAndSales.Designer.cs">
       <DependentUpon>frmPurchaseAndSales.cs</DependentUpon>
     </Compile>
+    <Compile Include="UI\frmTests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\frmTests.Designer.cs">
+      <DependentUpon>frmTests.cs</DependentUpon>
+    </Compile>
     <Compile Include="UI\frmTransactions.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="UI\frmTransactions.Designer.cs">
       <DependentUpon>frmTransactions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\frmUrineStool.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\frmUrineStool.Designer.cs">
+      <DependentUpon>frmUrineStool.cs</DependentUpon>
     </Compile>
     <Compile Include="UI\frmUserDashboard.cs">
       <SubType>Form</SubType>
@@ -199,8 +223,14 @@
     <EmbeddedResource Include="UI\frmDeaCust.resx">
       <DependentUpon>frmDeaCust.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="UI\frmDepositMicroscopic.resx">
+      <DependentUpon>frmDepositMicroscopic.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UI\frmEditTransaction.resx">
       <DependentUpon>frmEditTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\frmEntericaBrucella.resx">
+      <DependentUpon>frmEntericaBrucella.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UI\frmInventory.resx">
       <DependentUpon>frmInventory.cs</DependentUpon>
@@ -208,14 +238,20 @@
     <EmbeddedResource Include="UI\frmLogin.resx">
       <DependentUpon>frmLogin.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="UI\frmProducts.resx">
-      <DependentUpon>frmProducts.cs</DependentUpon>
+    <EmbeddedResource Include="UI\frmProducts .resx">
+      <DependentUpon>frmProducts .cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UI\frmPurchaseAndSales.resx">
       <DependentUpon>frmPurchaseAndSales.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="UI\frmTests.resx">
+      <DependentUpon>frmTests.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UI\frmTransactions.resx">
       <DependentUpon>frmTransactions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\frmUrineStool.resx">
+      <DependentUpon>frmUrineStool.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UI\frmUserDashboard.resx">
       <DependentUpon>frmUserDashboard.cs</DependentUpon>

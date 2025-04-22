@@ -195,13 +195,14 @@ namespace Billing_Management.UI
 
         private void btnAdd_Click_1(object sender, EventArgs e)
         {
-            if (transactionDT.Columns.Count == 0) 
+            //Created in frmuserdashboard
+            /* if (transactionDT.Columns.Count == 0) 
             {
                 transactionDT.Columns.Add("ProductName", typeof(string));
                 transactionDT.Columns.Add("Rate", typeof(decimal));
                 transactionDT.Columns.Add("Qty", typeof(decimal));
                 transactionDT.Columns.Add("Total", typeof(decimal));
-            }
+            }*/
             //Check if the product selected or not 
             string CheckProduct = txtNameProduct.Text;
             string CheckQty = txtQuantity.Text;

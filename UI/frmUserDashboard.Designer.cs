@@ -31,235 +31,242 @@ namespace Billing_Management
         /// </summary>
         private void InitializeComponent()
         {
-            MenuStripTop = new MenuStrip();
-            purchaseToolStripMenuItem = new ToolStripMenuItem();
-            salesToolStripMenuItem = new ToolStripMenuItem();
-            dealerAndCustomerToolStripMenuItem = new ToolStripMenuItem();
-            inventoryToolStripMenuItem = new ToolStripMenuItem();
-            editTransactionToolStripMenuItem = new ToolStripMenuItem();
-            pnlFooter = new Panel();
-            label3 = new Label();
-            lblFooter = new Label();
-            pnl_container = new Panel();
-            lblLoggedInUser1 = new Label();
-            lblLoggedInUser3 = new Label();
-            lblLoggedInUser2 = new Label();
-            lblLName = new Label();
-            lblFName = new Label();
-            lblSHead = new Label();
-            label1 = new Label();
-            label2 = new Label();
-            lblLoggedInUser7 = new Label();
-            MenuStripTop.SuspendLayout();
-            pnlFooter.SuspendLayout();
-            pnl_container.SuspendLayout();
-            SuspendLayout();
+            this.MenuStripTop = new System.Windows.Forms.MenuStrip();
+            this.purchaseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.salesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.dealerAndCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.inventoryToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.testToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.pnlFooter = new System.Windows.Forms.Panel();
+            this.label3 = new System.Windows.Forms.Label();
+            this.lblFooter = new System.Windows.Forms.Label();
+            this.pnl_container = new System.Windows.Forms.Panel();
+            this.lblLoggedInUser7 = new System.Windows.Forms.Label();
+            this.lblLoggedInUser1 = new System.Windows.Forms.Label();
+            this.lblLoggedInUser3 = new System.Windows.Forms.Label();
+            this.lblLoggedInUser2 = new System.Windows.Forms.Label();
+            this.lblLName = new System.Windows.Forms.Label();
+            this.lblFName = new System.Windows.Forms.Label();
+            this.lblSHead = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.MenuStripTop.SuspendLayout();
+            this.pnlFooter.SuspendLayout();
+            this.pnl_container.SuspendLayout();
+            this.SuspendLayout();
             // 
             // MenuStripTop
             // 
-            MenuStripTop.Items.AddRange(new ToolStripItem[] { purchaseToolStripMenuItem, salesToolStripMenuItem, dealerAndCustomerToolStripMenuItem, inventoryToolStripMenuItem, editTransactionToolStripMenuItem });
-            MenuStripTop.Location = new Point(0, 0);
-            MenuStripTop.Name = "MenuStripTop";
-            MenuStripTop.Size = new Size(1216, 24);
-            MenuStripTop.TabIndex = 0;
-            MenuStripTop.Text = "menuStrip1";
+            this.MenuStripTop.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.purchaseToolStripMenuItem,
+            this.salesToolStripMenuItem,
+            this.dealerAndCustomerToolStripMenuItem,
+            this.inventoryToolStripMenuItem,
+            this.testToolStripMenuItem});
+            this.MenuStripTop.Location = new System.Drawing.Point(0, 0);
+            this.MenuStripTop.Name = "MenuStripTop";
+            this.MenuStripTop.Padding = new System.Windows.Forms.Padding(5, 2, 0, 2);
+            this.MenuStripTop.Size = new System.Drawing.Size(1042, 24);
+            this.MenuStripTop.TabIndex = 0;
+            this.MenuStripTop.Text = "menuStrip1";
             // 
             // purchaseToolStripMenuItem
             // 
-            purchaseToolStripMenuItem.Name = "purchaseToolStripMenuItem";
-            purchaseToolStripMenuItem.Size = new Size(67, 20);
-            purchaseToolStripMenuItem.Text = "Purchase";
-            purchaseToolStripMenuItem.Click += purchaseToolStripMenuItem_Click;
+            this.purchaseToolStripMenuItem.Name = "purchaseToolStripMenuItem";
+            this.purchaseToolStripMenuItem.Size = new System.Drawing.Size(67, 20);
+            this.purchaseToolStripMenuItem.Text = "Purchase";
+            this.purchaseToolStripMenuItem.Click += new System.EventHandler(this.purchaseToolStripMenuItem_Click);
             // 
             // salesToolStripMenuItem
             // 
-            salesToolStripMenuItem.Name = "salesToolStripMenuItem";
-            salesToolStripMenuItem.Size = new Size(45, 20);
-            salesToolStripMenuItem.Text = "Sales";
-            salesToolStripMenuItem.Click += salesToolStripMenuItem_Click;
+            this.salesToolStripMenuItem.Name = "salesToolStripMenuItem";
+            this.salesToolStripMenuItem.Size = new System.Drawing.Size(45, 20);
+            this.salesToolStripMenuItem.Text = "Sales";
+            this.salesToolStripMenuItem.Click += new System.EventHandler(this.salesToolStripMenuItem_Click);
             // 
             // dealerAndCustomerToolStripMenuItem
             // 
-            dealerAndCustomerToolStripMenuItem.Name = "dealerAndCustomerToolStripMenuItem";
-            dealerAndCustomerToolStripMenuItem.Size = new Size(130, 20);
-            dealerAndCustomerToolStripMenuItem.Text = "Dealer and Customer";
-            dealerAndCustomerToolStripMenuItem.Click += dealerAndCustomerToolStripMenuItem_Click;
+            this.dealerAndCustomerToolStripMenuItem.Name = "dealerAndCustomerToolStripMenuItem";
+            this.dealerAndCustomerToolStripMenuItem.Size = new System.Drawing.Size(130, 20);
+            this.dealerAndCustomerToolStripMenuItem.Text = "Dealer and Customer";
+            this.dealerAndCustomerToolStripMenuItem.Click += new System.EventHandler(this.dealerAndCustomerToolStripMenuItem_Click);
             // 
             // inventoryToolStripMenuItem
             // 
-            inventoryToolStripMenuItem.Name = "inventoryToolStripMenuItem";
-            inventoryToolStripMenuItem.Size = new Size(69, 20);
-            inventoryToolStripMenuItem.Text = "Inventory";
-            inventoryToolStripMenuItem.Click += inventoryToolStripMenuItem_Click;
+            this.inventoryToolStripMenuItem.Name = "inventoryToolStripMenuItem";
+            this.inventoryToolStripMenuItem.Size = new System.Drawing.Size(69, 20);
+            this.inventoryToolStripMenuItem.Text = "Inventory";
+            this.inventoryToolStripMenuItem.Click += new System.EventHandler(this.inventoryToolStripMenuItem_Click);
             // 
-            // editTransactionToolStripMenuItem
+            // testToolStripMenuItem
             // 
-            editTransactionToolStripMenuItem.Name = "editTransactionToolStripMenuItem";
-            editTransactionToolStripMenuItem.Size = new Size(101, 20);
-            editTransactionToolStripMenuItem.Text = "Edit transaction";
-            editTransactionToolStripMenuItem.Click += editTransactionToolStripMenuItem_Click;
+            this.testToolStripMenuItem.Name = "testToolStripMenuItem";
+            this.testToolStripMenuItem.Size = new System.Drawing.Size(38, 20);
+            this.testToolStripMenuItem.Text = "test";
+            this.testToolStripMenuItem.Click += new System.EventHandler(this.testToolStripMenuItem_Click);
             // 
             // pnlFooter
             // 
-            pnlFooter.BackColor = Color.DarkCyan;
-            pnlFooter.Controls.Add(label3);
-            pnlFooter.Controls.Add(lblFooter);
-            pnlFooter.Dock = DockStyle.Bottom;
-            pnlFooter.Location = new Point(0, 612);
-            pnlFooter.Name = "pnlFooter";
-            pnlFooter.Size = new Size(1216, 27);
-            pnlFooter.TabIndex = 13;
+            this.pnlFooter.BackColor = System.Drawing.Color.DarkCyan;
+            this.pnlFooter.Controls.Add(this.label3);
+            this.pnlFooter.Controls.Add(this.lblFooter);
+            this.pnlFooter.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.pnlFooter.Location = new System.Drawing.Point(0, 531);
+            this.pnlFooter.Name = "pnlFooter";
+            this.pnlFooter.Size = new System.Drawing.Size(1042, 23);
+            this.pnlFooter.TabIndex = 13;
             // 
             // label3
             // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point);
-            label3.ForeColor = Color.White;
-            label3.Location = new Point(5, 4);
-            label3.Name = "label3";
-            label3.Size = new Size(101, 17);
-            label3.TabIndex = 11;
-            label3.Text = "Developed by :";
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.label3.ForeColor = System.Drawing.Color.White;
+            this.label3.Location = new System.Drawing.Point(4, 3);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(101, 17);
+            this.label3.TabIndex = 11;
+            this.label3.Text = "Developed by :";
             // 
             // lblFooter
             // 
-            lblFooter.AutoSize = true;
-            lblFooter.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold, GraphicsUnit.Point);
-            lblFooter.ForeColor = Color.White;
-            lblFooter.Location = new Point(104, 5);
-            lblFooter.Name = "lblFooter";
-            lblFooter.Size = new Size(89, 16);
-            lblFooter.TabIndex = 0;
-            lblFooter.Text = "therealsnoo";
+            this.lblFooter.AutoSize = true;
+            this.lblFooter.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblFooter.ForeColor = System.Drawing.Color.White;
+            this.lblFooter.Location = new System.Drawing.Point(89, 4);
+            this.lblFooter.Name = "lblFooter";
+            this.lblFooter.Size = new System.Drawing.Size(89, 16);
+            this.lblFooter.TabIndex = 0;
+            this.lblFooter.Text = "therealsnoo";
             // 
             // pnl_container
             // 
-            pnl_container.BackColor = SystemColors.ScrollBar;
-            pnl_container.Controls.Add(lblLoggedInUser7);
-            pnl_container.Controls.Add(lblLoggedInUser1);
-            pnl_container.Controls.Add(lblLoggedInUser3);
-            pnl_container.Controls.Add(lblLoggedInUser2);
-            pnl_container.Controls.Add(lblLName);
-            pnl_container.Controls.Add(lblFName);
-            pnl_container.Controls.Add(lblSHead);
-            pnl_container.Controls.Add(label1);
-            pnl_container.Controls.Add(label2);
-            pnl_container.Dock = DockStyle.Fill;
-            pnl_container.Location = new Point(0, 24);
-            pnl_container.Name = "pnl_container";
-            pnl_container.Size = new Size(1216, 588);
-            pnl_container.TabIndex = 14;
-            // 
-            // lblLoggedInUser1
-            // 
-            lblLoggedInUser1.AutoSize = true;
-            lblLoggedInUser1.ForeColor = Color.ForestGreen;
-            lblLoggedInUser1.Location = new Point(52, 12);
-            lblLoggedInUser1.Name = "lblLoggedInUser1";
-            lblLoggedInUser1.Size = new Size(0, 15);
-            lblLoggedInUser1.TabIndex = 25;
-            // 
-            // lblLoggedInUser3
-            // 
-            lblLoggedInUser3.AutoSize = true;
-            lblLoggedInUser3.ForeColor = Color.ForestGreen;
-            lblLoggedInUser3.Location = new Point(52, 12);
-            lblLoggedInUser3.Name = "lblLoggedInUser3";
-            lblLoggedInUser3.Size = new Size(0, 15);
-            lblLoggedInUser3.TabIndex = 24;
-            // 
-            // lblLoggedInUser2
-            // 
-            lblLoggedInUser2.AutoSize = true;
-            lblLoggedInUser2.Location = new Point(52, 12);
-            lblLoggedInUser2.Name = "lblLoggedInUser2";
-            lblLoggedInUser2.Size = new Size(0, 15);
-            lblLoggedInUser2.TabIndex = 23;
-            // 
-            // lblLName
-            // 
-            lblLName.AutoSize = true;
-            lblLName.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point);
-            lblLName.Location = new Point(582, 256);
-            lblLName.Name = "lblLName";
-            lblLName.Size = new Size(69, 25);
-            lblLName.TabIndex = 22;
-            lblLName.Text = "STORE";
-            // 
-            // lblFName
-            // 
-            lblFName.AutoSize = true;
-            lblFName.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point);
-            lblFName.Location = new Point(541, 256);
-            lblFName.Name = "lblFName";
-            lblFName.Size = new Size(49, 25);
-            lblFName.TabIndex = 21;
-            lblFName.Text = "ANY";
-            // 
-            // lblSHead
-            // 
-            lblSHead.AutoSize = true;
-            lblSHead.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point);
-            lblSHead.ForeColor = Color.ForestGreen;
-            lblSHead.Location = new Point(452, 281);
-            lblSHead.Name = "lblSHead";
-            lblSHead.Size = new Size(278, 21);
-            lblSHead.TabIndex = 20;
-            lblSHead.Text = "Billing and Inventory Management";
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point);
-            label1.ForeColor = Color.LimeGreen;
-            label1.Location = new Point(52, 10);
-            label1.Name = "label1";
-            label1.Size = new Size(0, 17);
-            label1.TabIndex = 19;
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point);
-            label2.Location = new Point(12, 10);
-            label2.Name = "label2";
-            label2.Size = new Size(43, 17);
-            label2.TabIndex = 18;
-            label2.Text = "User :";
+            this.pnl_container.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.pnl_container.Controls.Add(this.lblLoggedInUser7);
+            this.pnl_container.Controls.Add(this.lblLoggedInUser1);
+            this.pnl_container.Controls.Add(this.lblLoggedInUser3);
+            this.pnl_container.Controls.Add(this.lblLoggedInUser2);
+            this.pnl_container.Controls.Add(this.lblLName);
+            this.pnl_container.Controls.Add(this.lblFName);
+            this.pnl_container.Controls.Add(this.lblSHead);
+            this.pnl_container.Controls.Add(this.label1);
+            this.pnl_container.Controls.Add(this.label2);
+            this.pnl_container.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_container.Location = new System.Drawing.Point(0, 24);
+            this.pnl_container.Name = "pnl_container";
+            this.pnl_container.Size = new System.Drawing.Size(1042, 507);
+            this.pnl_container.TabIndex = 14;
             // 
             // lblLoggedInUser7
             // 
-            lblLoggedInUser7.AutoSize = true;
-            lblLoggedInUser7.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblLoggedInUser7.ForeColor = Color.ForestGreen;
-            lblLoggedInUser7.Location = new Point(52, 10);
-            lblLoggedInUser7.Name = "lblLoggedInUser7";
-            lblLoggedInUser7.Size = new Size(43, 17);
-            lblLoggedInUser7.TabIndex = 26;
-            lblLoggedInUser7.Text = "label4";
+            this.lblLoggedInUser7.AutoSize = true;
+            this.lblLoggedInUser7.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblLoggedInUser7.ForeColor = System.Drawing.Color.ForestGreen;
+            this.lblLoggedInUser7.Location = new System.Drawing.Point(45, 9);
+            this.lblLoggedInUser7.Name = "lblLoggedInUser7";
+            this.lblLoggedInUser7.Size = new System.Drawing.Size(43, 17);
+            this.lblLoggedInUser7.TabIndex = 26;
+            this.lblLoggedInUser7.Text = "label4";
+            // 
+            // lblLoggedInUser1
+            // 
+            this.lblLoggedInUser1.AutoSize = true;
+            this.lblLoggedInUser1.ForeColor = System.Drawing.Color.ForestGreen;
+            this.lblLoggedInUser1.Location = new System.Drawing.Point(45, 10);
+            this.lblLoggedInUser1.Name = "lblLoggedInUser1";
+            this.lblLoggedInUser1.Size = new System.Drawing.Size(0, 13);
+            this.lblLoggedInUser1.TabIndex = 25;
+            // 
+            // lblLoggedInUser3
+            // 
+            this.lblLoggedInUser3.AutoSize = true;
+            this.lblLoggedInUser3.ForeColor = System.Drawing.Color.ForestGreen;
+            this.lblLoggedInUser3.Location = new System.Drawing.Point(45, 10);
+            this.lblLoggedInUser3.Name = "lblLoggedInUser3";
+            this.lblLoggedInUser3.Size = new System.Drawing.Size(0, 13);
+            this.lblLoggedInUser3.TabIndex = 24;
+            // 
+            // lblLoggedInUser2
+            // 
+            this.lblLoggedInUser2.AutoSize = true;
+            this.lblLoggedInUser2.Location = new System.Drawing.Point(45, 10);
+            this.lblLoggedInUser2.Name = "lblLoggedInUser2";
+            this.lblLoggedInUser2.Size = new System.Drawing.Size(0, 13);
+            this.lblLoggedInUser2.TabIndex = 23;
+            // 
+            // lblLName
+            // 
+            this.lblLName.AutoSize = true;
+            this.lblLName.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold);
+            this.lblLName.Location = new System.Drawing.Point(499, 222);
+            this.lblLName.Name = "lblLName";
+            this.lblLName.Size = new System.Drawing.Size(69, 25);
+            this.lblLName.TabIndex = 22;
+            this.lblLName.Text = "STORE";
+            // 
+            // lblFName
+            // 
+            this.lblFName.AutoSize = true;
+            this.lblFName.Font = new System.Drawing.Font("Segoe UI", 14.25F);
+            this.lblFName.Location = new System.Drawing.Point(464, 222);
+            this.lblFName.Name = "lblFName";
+            this.lblFName.Size = new System.Drawing.Size(49, 25);
+            this.lblFName.TabIndex = 21;
+            this.lblFName.Text = "ANY";
+            // 
+            // lblSHead
+            // 
+            this.lblSHead.AutoSize = true;
+            this.lblSHead.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblSHead.ForeColor = System.Drawing.Color.ForestGreen;
+            this.lblSHead.Location = new System.Drawing.Point(387, 244);
+            this.lblSHead.Name = "lblSHead";
+            this.lblSHead.Size = new System.Drawing.Size(278, 21);
+            this.lblSHead.TabIndex = 20;
+            this.lblSHead.Text = "Billing and Inventory Management";
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.label1.ForeColor = System.Drawing.Color.LimeGreen;
+            this.label1.Location = new System.Drawing.Point(45, 9);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(0, 17);
+            this.label1.TabIndex = 19;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.label2.Location = new System.Drawing.Point(10, 9);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(43, 17);
+            this.label2.TabIndex = 18;
+            this.label2.Text = "User :";
             // 
             // frmUserDashboard
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1216, 639);
-            Controls.Add(pnl_container);
-            Controls.Add(pnlFooter);
-            Controls.Add(MenuStripTop);
-            MainMenuStrip = MenuStripTop;
-            Name = "frmUserDashboard";
-            StartPosition = FormStartPosition.CenterScreen;
-            Text = "User Dashboard";
-            FormClosed += frmUserDashboard_FormClosed;
-            Load += frmUserDashboard_Load;
-            MenuStripTop.ResumeLayout(false);
-            MenuStripTop.PerformLayout();
-            pnlFooter.ResumeLayout(false);
-            pnlFooter.PerformLayout();
-            pnl_container.ResumeLayout(false);
-            pnl_container.PerformLayout();
-            ResumeLayout(false);
-            PerformLayout();
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1042, 554);
+            this.Controls.Add(this.pnl_container);
+            this.Controls.Add(this.pnlFooter);
+            this.Controls.Add(this.MenuStripTop);
+            this.MainMenuStrip = this.MenuStripTop;
+            this.Name = "frmUserDashboard";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "User Dashboard";
+            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.frmUserDashboard_FormClosed);
+            this.Load += new System.EventHandler(this.frmUserDashboard_Load);
+            this.MenuStripTop.ResumeLayout(false);
+            this.MenuStripTop.PerformLayout();
+            this.pnlFooter.ResumeLayout(false);
+            this.pnlFooter.PerformLayout();
+            this.pnl_container.ResumeLayout(false);
+            this.pnl_container.PerformLayout();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
         }
 
         #endregion
@@ -269,7 +276,6 @@ namespace Billing_Management
         private ToolStripMenuItem salesToolStripMenuItem;
         private ToolStripMenuItem inventoryToolStripMenuItem;
         private ToolStripMenuItem dealerAndCustomerToolStripMenuItem;
-        private ToolStripMenuItem editTransactionToolStripMenuItem;
         private Panel pnlFooter;
         private Label label3;
         private Label lblFooter;
@@ -283,5 +289,6 @@ namespace Billing_Management
         private Label label2;
         private Label lblLoggedInUser1;
         private Label lblLoggedInUser7;
+        private ToolStripMenuItem testToolStripMenuItem;
     }
 }

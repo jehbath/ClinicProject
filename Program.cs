@@ -4,6 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using Billing_Management.UI;
+using ClinicProject2.UI;
 
 namespace ClinicProject2
 {

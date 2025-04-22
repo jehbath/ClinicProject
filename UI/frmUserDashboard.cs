@@ -1,5 +1,6 @@
 ﻿using Billing_Management.DAL;
 using Billing_Management.UI;
+using ClinicProject2.UI;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -31,6 +32,7 @@ namespace Billing_Management
 
         private void dealerAndCustomerToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            this.Size = new Size(693, 410);
             frmDeaCust frmDeaCust = new frmDeaCust();
             //Refresh data grid view
             DataTable dt = dcDal.Select();
@@ -88,6 +90,13 @@ namespace Billing_Management
             frmEditTransaction frmEditTransaction = new frmEditTransaction();
             pnl_container.Controls.Clear();
             pnl_container.Controls.Add(frmEditTransaction.pnl_container);
+        }
+
+        private void testToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmTests frmTests = new frmTests();
+            pnl_container.Controls.Clear();
+            pnl_container.Controls.Add(frmTests.pnl_container);
         }
     }
 }
