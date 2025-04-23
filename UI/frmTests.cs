@@ -17,29 +17,14 @@ namespace ClinicProject2.UI
             InitializeComponent();
         }
 
-        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        private void pnl_container_Paint(object sender, PaintEventArgs e)
         {
-            switch (comboBox1.SelectedItem.ToString())
-            {
-                case "Urine General":
-                case "Stool General":
-                    frmUrineStool frmUrineStool = new frmUrineStool();
-                    pnlTestType.Controls.Clear();
-                    pnlTestType.Controls.Add(frmUrineStool.pnl_container);
-                    break;
-                case "Deposit Examination":
-                case "Microscopic Examination":
-                    frmDepositMicroscopic frmDepositMicroscopic = new frmDepositMicroscopic();
-                    pnlTestType.Controls.Clear();
-                    pnlTestType.Controls.Add(frmDepositMicroscopic.pnl_container);
-                    break;
-                case "Widal Test for Enterica":
-                case "Widal Test for Brucella":
-                    frmEntericaBrucella frmEntericaBrucella = new frmEntericaBrucella();
-                    pnlTestType.Controls.Clear();
-                    pnlTestType.Controls.Add(frmEntericaBrucella.pnl_container);
-                    break;
-            }
+
         }
+
+        frmMalaria frmMalaria = new frmMalaria();
+        frmUrineStool frmUrineStool = new frmUrineStool();
+        frmDepositMicroscopic frmDepositMicroscopic = new frmDepositMicroscopic();
+        frmEntericaBrucella frmEntericaBrucella = new frmEntericaBrucella();
     }
 }

@@ -159,6 +159,12 @@
     <Compile Include="UI\frmLogin.Designer.cs">
       <DependentUpon>frmLogin.cs</DependentUpon>
     </Compile>
+    <Compile Include="UI\frmMalaria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\frmMalaria.Designer.cs">
+      <DependentUpon>frmMalaria.cs</DependentUpon>
+    </Compile>
     <Compile Include="UI\frmProducts .cs">
       <SubType>Form</SubType>
     </Compile>
@@ -237,6 +243,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="UI\frmLogin.resx">
       <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\frmMalaria.resx">
+      <DependentUpon>frmMalaria.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UI\frmProducts .resx">
       <DependentUpon>frmProducts .cs</DependentUpon>
