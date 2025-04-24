@@ -22,28 +22,6 @@ namespace Billing_Management.UI
         loginBLL l = new loginBLL();
         loginDAL dal = new loginDAL();
         public static string loggedIn;
-
-        private void lblHeader_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void textBox1_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void pictureBoxClose_Click(object sender, EventArgs e)
-        {
-            //code to close this form
-            this.Close();
-        }
-
         private void lblButton_Click(object sender, EventArgs e)
         {
             l.username = txtUsername.Text.Trim();
@@ -102,7 +80,7 @@ namespace Billing_Management.UI
             DialogResult result = MessageBox.Show(Message, Title, Buttons, MessageBoxIcon.Question);
             if (result == DialogResult.Yes)
             {
-                this.Close();
+                Application.Exit();
             }
             else
             {
@@ -110,11 +88,6 @@ namespace Billing_Management.UI
                 txtPassword.Text = "";
                 cmbUserType.Text = "";
             }
-        }
-
-        private void frmLogin_Load(object sender, EventArgs e)
-        {
-
         }
     }
 }
