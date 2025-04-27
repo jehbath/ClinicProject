@@ -26,7 +26,7 @@ namespace Billing_Management.DAL
             SqlConnection conn = new SqlConnection(myconnstrng);
             try
             {
-                //Writing the sql query to inserrt transaction
+                //Writing the sql query to insert transaction
                 string sql = "INSERT INTO tbl_transactions (type,dea_cust_id,dea_cust_name,grandTotal,transaction_date,tax,discount,added_by) VALUES (@type,@dea_cust_id,@dea_cust_name,@grandTotal,@transaction_date,@tax,@discount,@added_by); SELECT @@IDENTITY;";
                 //sql command to pass the value into sql query
                 SqlCommand cmd = new SqlCommand(sql, conn);

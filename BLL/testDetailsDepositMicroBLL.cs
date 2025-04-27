@@ -9,6 +9,7 @@ namespace ClinicProject2.BLL
     internal class testDetailDepositBLL
     {
         public int id { get; set; }
+        public int result_id { get; set; }
         public int dea_cust_id { get; set; }
         public string dea_cust_name { get; set; }
         public string pus_cells { get; set; }
