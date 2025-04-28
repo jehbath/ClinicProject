@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ClinicProject2.BLL
 {
-    internal class testDetailsMalaria
+    internal class testDetailsMalariaBLL
     {
         public int id { get; set; }
         public int result_id { get; set; }
