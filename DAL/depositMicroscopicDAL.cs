@@ -14,14 +14,14 @@ namespace ClinicProject2.DAL
     {
         static string myconnstrng = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
         #region Insert Deposit method
-        private bool insertDeposit(testDetailDepositBLL d)
+        public bool insertDeposit(testDetailDepositBLL d)
         {
             bool isSuccess = false;
             // create connection
             SqlConnection conn = new SqlConnection(myconnstrng);
             try
             {
-                string sql = "INSERT INTO test_details_deposit_microscopic (result_id, dea_cust_id, dea_cust_name, pus_cells, rbcs, epith_cells, cast, ova,crystals,casts,worms,others, date, added_by) VALUES (@result_id, @dea_cust_id, @dea_cust_name, @pus_cells, @rbcs, @epith_cells, @cast, @ova,@crystals,@casts,@worms,@others, @date, @added_by)";
+                string sql = "INSERT INTO test_details_deposit (result_id, dea_cust_id, dea_cust_name, pus_cells, rbcs, epith_cells, cast, ova,crystals,casts,worms,others, date, added_by) VALUES (@result_id, @dea_cust_id, @dea_cust_name, @pus_cells, @rbcs, @epith_cells, @cast, @ova,@crystals,@casts,@worms,@others, @date, @added_by)";
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 cmd.Parameters.AddWithValue("@result_id", d.result_id);
                 cmd.Parameters.AddWithValue("@dea_cust_id", d.dea_cust_id);
@@ -54,14 +54,14 @@ namespace ClinicProject2.DAL
         }
         #endregion
         #region Insert Microscopic method
-        private bool insertMicroscopic(testDetailDepositBLL d)
+        public bool insertMicroscopic(testDetailDepositBLL d)
         {
             bool isSuccess = false;
             // create connection
             SqlConnection conn = new SqlConnection(myconnstrng);
             try
             {
-                string sql = "INSERT INTO test_details_deposit_microscopic (result_id, dea_cust_id, dea_cust_name, pus_cells, rbcs, epith_cells, cast, ova,crystals,casts,worms,others, date, added_by) VALUES (@result_id, @dea_cust_id, @dea_cust_name, @pus_cells, @rbcs, @epith_cells, @cast, @ova,@crystals,@casts,@worms,@others, @date, @added_by)";
+                string sql = "INSERT INTO test_details_microscopic (result_id, dea_cust_id, dea_cust_name, pus_cells, rbcs, epith_cells, cast, ova,crystals,casts,worms,others, date, added_by) VALUES (@result_id, @dea_cust_id, @dea_cust_name, @pus_cells, @rbcs, @epith_cells, @cast, @ova,@crystals,@casts,@worms,@others, @date, @added_by)";
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 cmd.Parameters.AddWithValue("@result_id", d.result_id);
                 cmd.Parameters.AddWithValue("@dea_cust_id", d.dea_cust_id);

@@ -11,6 +11,7 @@ using Billing_Management.BLL;
 using Billing_Management.DAL;
 using Billing_Management.UI;
 using ClinicProject2.BLL;
+using ClinicProject2.DAL;
 using static System.Net.Mime.MediaTypeNames;
 
 namespace ClinicProject2.UI
@@ -188,6 +189,10 @@ namespace ClinicProject2.UI
             visiblePanels3("Widal Test for Brucella");
         }
 
+        malariaDAL malariaDAL = new malariaDAL();
+        urineStoolDAL urineStoolDAL = new urineStoolDAL();
+        depositMicroscopicDAL depositMicroscopicDAL = new depositMicroscopicDAL();
+        entericaBrucellaDAL entericaBrucellaDAL = new entericaBrucellaDAL();
         private void button1_Click_1(object sender, EventArgs e)
         {
             resultBLL result = new resultBLL();
@@ -220,11 +225,36 @@ namespace ClinicProject2.UI
                     string strSelectedTests = string.Join("|", selectedTests);
                     result.result_type = strSelectedTests;
                 }
+                bool x = false;
+                bool y = false;
+                bool z = false;
+                bool a = false;
                 for (int i = 0; i < selectedTests.Count; i++)
                 {
                     if (selectedTests[i] == "Malaria")
                     {
-                        visibleMalaria();
+                        bool check = isAnyTextBoxFilled(pnl_malaria);
+                        if (check)
+                        {
+                            testDetailsMalariaBLL m = new testDetailsMalariaBLL();
+                            m.BFMalaria = txtBF.Text;
+                            m.LCTHPylori = txtLCT.Text;
+                            m.hbPercent = txtHbPercent.Text;
+                            m.twbc = txtTWBC.Text;
+                            m.esr = txtEsr.Text;
+                            m.rrs = txtRss.Text;
+                            m.rrsPercent = txtRssPercent.Text;
+                            m.fbs = txtFbs.Text;
+                            m.hpp = txtHpp.Text;
+                            m.uricAcid = txtUrineAcidAdd.Text;
+                            m.uricAcidAdd = txturineAcid.Text;
+                            m.urea = txtUrea.Text;
+                            m.cretatinine = txtCreatinine.Text;
+                            m.bloodGrouping = txtBlood.Text;
+                            m.rh = txtRh.Text;
+                            m.serbatine = txtSerbatine.Text;
+                            x = malariaDAL.insertMalaria(m);
+                        }
                     }
                     else if (selectedTests[i] == "Urine General")
                     {
@@ -256,6 +286,18 @@ namespace ClinicProject2.UI
         DeaCustDAL dcDAL = new DeaCustDAL();
         userDAL uDAL = new userDAL();
 
+        private bool isAnyTextBoxFilled (Panel panel)
+        {
+            
+            foreach (Control control in panel.Controls)
+            {
+                if (control is TextBox && !String.IsNullOrEmpty(control.Text))
+                {
+                    return true;
+                }
+            }
+            return false;
+        }
         private void txtSearch_TextChanged(object sender, EventArgs e)
         {
             //Get the keyword from the textbox

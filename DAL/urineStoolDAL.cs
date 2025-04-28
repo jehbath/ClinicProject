@@ -14,7 +14,7 @@ namespace ClinicProject2.DAL
     {
         static string myconnstrng = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
         #region Insert Urine method
-        private bool insertUrine (testDetailsUrineBLL u)
+        public bool insertUrine (testDetailsUrineBLL u)
         {
             bool isSuccess = false;
             // create connection
@@ -52,7 +52,7 @@ namespace ClinicProject2.DAL
         }
         #endregion
         #region Insert Stool method
-        private bool insertStool (testDetailsUrineBLL s)
+        public bool insertStool (testDetailsUrineBLL s)
         {
             bool isSuccess = false;
             // create connection

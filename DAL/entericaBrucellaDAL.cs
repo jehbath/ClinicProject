@@ -14,14 +14,14 @@ namespace ClinicProject2.DAL
     {
         static string myconnstrng = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
         #region Insert Deposit method
-        private bool insertEnterica(testDetailEntericaBLL e)
+        public bool insertEnterica(testDetailEntericaBLL e)
         {
             bool isSuccess = false;
             // create connection
             SqlConnection conn = new SqlConnection(myconnstrng);
             try
             {
-                string sql = "INSERT INTO test_details_deposit_microscopic (result_id, dea_cust_id, dea_cust_name, s_typhi_O, s_typhi_BO, titer, date, added_by) VALUES (@result_id, @dea_cust_id, @dea_cust_name, @s_typhi_O, @s_typhi_BO, @titer, @date, @added_by)";
+                string sql = "INSERT INTO test_details_enterica (result_id, dea_cust_id, dea_cust_name, s_typhi_O, s_typhi_BO, titer, date, added_by) VALUES (@result_id, @dea_cust_id, @dea_cust_name, @s_typhi_O, @s_typhi_BO, @titer, @date, @added_by)";
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 cmd.Parameters.AddWithValue("@result_id", e.result_id);
                 cmd.Parameters.AddWithValue("@dea_cust_id", e.dea_cust_id);
@@ -48,14 +48,14 @@ namespace ClinicProject2.DAL
         }
         #endregion
         #region Insert Microscopic method
-        private bool insertMicroscopic(testDetailEntericaBLL m)
+        public bool insertMicroscopic(testDetailEntericaBLL m)
         {
             bool isSuccess = false;
             // create connection
             SqlConnection conn = new SqlConnection(myconnstrng);
             try
             {
-                string sql = "INSERT INTO test_details_deposit_microscopic (result_id, dea_cust_id, dea_cust_name, s_typhi_O, s_typhi_BO, titer, date, added_by) VALUES (@result_id, @dea_cust_id, @dea_cust_name, @s_typhi_O, @s_typhi_BO, @titer, @date, @added_by)";
+                string sql = "INSERT INTO test_details_Brucella (result_id, dea_cust_id, dea_cust_name, s_typhi_O, s_typhi_BO, titer, date, added_by) VALUES (@result_id, @dea_cust_id, @dea_cust_name, @s_typhi_O, @s_typhi_BO, @titer, @date, @added_by)";
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 cmd.Parameters.AddWithValue("@result_id", m.result_id);
                 cmd.Parameters.AddWithValue("@dea_cust_id", m.dea_cust_id);

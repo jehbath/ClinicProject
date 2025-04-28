@@ -5,6 +5,7 @@ using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Forms;
 using ClinicProject2.BLL;
 
 namespace ClinicProject2.DAL
@@ -13,7 +14,7 @@ namespace ClinicProject2.DAL
     {
         static string connectionString = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
         #region Insert Malaria method
-        private bool insertMalaria(testDetailsMalariaBLL m)
+        public bool insertMalaria(testDetailsMalariaBLL m)
         {
             bool isSuccess = false;
             // create connection
@@ -37,8 +38,29 @@ namespace ClinicProject2.DAL
                 cmd.Parameters.AddWithValue("@hpp", m.hpp);
                 cmd.Parameters.AddWithValue("@urineforHCG", m.urineforHCG);
                 cmd.Parameters.AddWithValue("@serumforHCG", m.serumforHCG);
-                cmd.Parameters.AddWithValue("@ur
+                cmd.Parameters.AddWithValue("@uricAcid", m.uricAcid);
+                cmd.Parameters.AddWithValue("@urea", m.urea);
+                cmd.Parameters.AddWithValue("@cretatinine", m.cretatinine);
+                cmd.Parameters.AddWithValue("@bloodGrouping", m.bloodGrouping);
+                cmd.Parameters.AddWithValue("@rh", m.rh);
+                cmd.Parameters.AddWithValue("@serbatine", m.serbatine);
+                cmd.Parameters.AddWithValue("@added_by", m.added_by);
+                cmd.Parameters.AddWithValue("@date", m.date);
+                conn.Open();
+                int rows = cmd.ExecuteNonQuery();
+                if (rows > 0)
+                    isSuccess = true;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+            finally
+            {
+                conn.Close();
+            }
+            return isSuccess;
+        }
         #endregion
-
     }
 }
