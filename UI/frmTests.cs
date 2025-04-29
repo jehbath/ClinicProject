@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.Remoting.Messaging;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -13,6 +14,7 @@ using Billing_Management.UI;
 using ClinicProject2.BLL;
 using ClinicProject2.DAL;
 using static System.Net.Mime.MediaTypeNames;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace ClinicProject2.UI
 {
@@ -193,8 +195,16 @@ namespace ClinicProject2.UI
         urineStoolDAL urineStoolDAL = new urineStoolDAL();
         depositMicroscopicDAL depositMicroscopicDAL = new depositMicroscopicDAL();
         entericaBrucellaDAL entericaBrucellaDAL = new entericaBrucellaDAL();
+        resultDAL resultDAL = new resultDAL();
+
+        int resultID = 0;
         private void button1_Click_1(object sender, EventArgs e)
         {
+            string v = DateTime.Now.ToString("dd/MM/yyyy HH:mm tt");
+            string deaCustName = txtName.Text;
+            DeaCustBLL dc = dcDAL.GetdeacustIDfromname(deaCustName);
+            string username = frmLogin.loggedIn;
+            userBLL u = uDAL.GetIDFromUsername(username);
             resultBLL result = new resultBLL();
             if (txtName.Text == "")
             {
@@ -202,15 +212,11 @@ namespace ClinicProject2.UI
             }
             else
             {
-                string deaCustName = txtName.Text;
-                DeaCustBLL dc = dcDAL.GetdeacustIDfromname(deaCustName);
                 result.dea_cust_id = dc.id;
                 result.dea_cust_name = deaCustName;
-                string v = DateTime.Now.ToString("dd/MM/yyyy HH:mm tt");
                 result.date = v;
-                string username = frmLogin.loggedIn;
-                userBLL u = uDAL.GetIDFromUsername(username);
                 result.added_by = u.id;
+                bool r = false;
                 List<string> selectedTests = new List<string>();
                 foreach (var test in clbSelected.CheckedItems)
                 {
@@ -224,11 +230,14 @@ namespace ClinicProject2.UI
                 {
                     string strSelectedTests = string.Join("|", selectedTests);
                     result.result_type = strSelectedTests;
+                    result.otherInvestigation = txtOther.Text;
+                    r = resultDAL.insertResult(result, out  resultID);
                 }
                 bool x = false;
                 bool y = false;
                 bool z = false;
                 bool a = false;
+                int counter = 0;
                 for (int i = 0; i < selectedTests.Count; i++)
                 {
                     if (selectedTests[i] == "Malaria")
@@ -237,6 +246,9 @@ namespace ClinicProject2.UI
                         if (check)
                         {
                             testDetailsMalariaBLL m = new testDetailsMalariaBLL();
+                            m.result_id = resultID;
+                            m.dea_cust_id = dc.id;
+                            m.dea_cust_name = deaCustName;
                             m.BFMalaria = txtBF.Text;
                             m.LCTHPylori = txtLCT.Text;
                             m.hbPercent = txtHbPercent.Text;
@@ -253,14 +265,36 @@ namespace ClinicProject2.UI
                             m.bloodGrouping = txtBlood.Text;
                             m.rh = txtRh.Text;
                             m.serbatine = txtSerbatine.Text;
+                            m.date = v;
+                            m.added_by = u.id;
                             x = malariaDAL.insertMalaria(m);
+                            if (x)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات Malaria");
+                            }
                         }
                     }
-                    else if (selectedTests[i] == "Urine General")
+                    else if (selectedTests[i] == lbl1.Text)
                     {
-                        visiblePanels1("Urine General");
+                        bool check = isAnyTextBoxFilled(pnl1);
+                        if (check)
+                        {
+                            y = checkLabel1(lbl1.Text, v, dc.id, deaCustName, u.id);
+                            if (y)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات Urine");
+                            }
+                        }
                     }
-                    else if (selectedTests[i] == "Stool General")
+                    else if (selectedTests[i] == lb)
                     {
                         visiblePanels1("Stool General");
                     }
@@ -286,6 +320,67 @@ namespace ClinicProject2.UI
         DeaCustDAL dcDAL = new DeaCustDAL();
         userDAL uDAL = new userDAL();
 
+        private bool checkLabel1 (string label, string date, int deaCustID, string deaCustName, int userID)
+        {
+            bool isSuccess = false;
+            testDetailsUrineBLL u = new testDetailsUrineBLL();
+            u.result_id = resultID;
+            u.dea_cust_name = deaCustName;
+            u.dea_cust_id = deaCustID;
+            u.color = txtColor.Text;
+            u.reaction = txtReaction.Text;
+            u.sugar = txtSugar.Text;
+            u.albumin = txtAlbumin.Text;
+            u.acetone = txtAcetone.Text;
+            u.protien = txtProtien.Text;
+            u.bile_pigments = txtBilePigments.Text;
+            u.date = date;
+            u.added_by = userID;
+            if (label == "Urine General")
+            {
+                isSuccess = urineStoolDAL.insertUrine(u);
+            }
+            else
+                isSuccess = urineStoolDAL.insertStool(u);
+            return isSuccess;
+        }
+        private bool checkLabel2(string label, string date, int deaCustID, string deaCustName, int userID)
+        {
+            bool isSuccess = false;
+            testDetailsUrineBLL u = new testDetailsUrineBLL();
+            u.result_id = resultID;
+            u.dea_cust_name = deaCustName;
+            u.dea_cust_id = deaCustID;
+            u.color = txtColor2.Text;
+            u.reaction = txtReaction2.Text;
+            u.sugar = txtSugar2.Text;
+            u.albumin = txtAlbumin2.Text;
+            u.acetone = txtAcetone2.Text;
+            u.protien = txtProtien2.Text;
+            u.bile_pigments = txtBilePigments2.Text;
+            u.date = date;
+            u.added_by = userID;
+            if (label == "Urine General")
+            {
+                isSuccess = urineStoolDAL.insertUrine(u);
+            }
+            else
+                isSuccess = urineStoolDAL.insertStool(u);
+            return isSuccess;
+        }
+        private string checkLabel3(string label, string date, int deaCustID, string deaCustName, int userID)
+        {
+            testDetailDepositBLL d = new testDetailDepositBLL();
+            d.result_id = resultID;
+            d.
+            if (label == "Widal Test for Enterica")
+            {
+                label = "Widal Test for Enterica";
+            }
+            else
+                label = "Widal Test for Brucella";
+            return label;
+        }
         private bool isAnyTextBoxFilled (Panel panel)
         {
             

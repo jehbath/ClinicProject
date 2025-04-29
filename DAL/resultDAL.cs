@@ -16,7 +16,7 @@ namespace ClinicProject2.DAL
         //Create a connection string variable
         static string myconnstrng = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
         #region Insert result method
-        public bool insert_Result(resultBLL r, out int resultID)
+        public bool insertResult(resultBLL r, out int resultID)
         {
             bool isSuccess = false;
             //Set the out transactionID to -1
