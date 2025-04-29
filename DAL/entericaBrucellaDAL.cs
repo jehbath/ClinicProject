@@ -13,7 +13,7 @@ namespace ClinicProject2.DAL
     internal class entericaBrucellaDAL
     {
         static string myconnstrng = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
-        #region Insert Deposit method
+        #region Insert Enterica method
         public bool insertEnterica(testDetailEntericaBLL e)
         {
             bool isSuccess = false;
@@ -47,8 +47,8 @@ namespace ClinicProject2.DAL
             return isSuccess;
         }
         #endregion
-        #region Insert Microscopic method
-        public bool insertMicroscopic(testDetailEntericaBLL m)
+        #region Insert Brucella method
+        public bool insertBrucella(testDetailEntericaBLL m)
         {
             bool isSuccess = false;
             // create connection

@@ -278,12 +278,12 @@ namespace ClinicProject2.UI
                             }
                         }
                     }
-                    else if (selectedTests[i] == lbl1.Text)
+                    else if (selectedTests[i] == lbl1.Text && lbl1.Visible == true)
                     {
                         bool check = isAnyTextBoxFilled(pnl1);
                         if (check)
                         {
-                            y = checkLabel1(lbl1.Text, v, dc.id, deaCustName, u.id);
+                            y = fPanel(lbl1.Text, v, dc.id, deaCustName, u.id);
                             if (y)
                             {
                                 counter++;
@@ -320,13 +320,13 @@ namespace ClinicProject2.UI
         DeaCustDAL dcDAL = new DeaCustDAL();
         userDAL uDAL = new userDAL();
 
-        private bool checkLabel1 (string label, string date, int deaCustID, string deaCustName, int userID)
+        private bool fPanel (int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
             testDetailsUrineBLL u = new testDetailsUrineBLL();
             u.result_id = resultID;
-            u.dea_cust_name = deaCustName;
             u.dea_cust_id = deaCustID;
+            u.dea_cust_name = deaCustName;
             u.color = txtColor.Text;
             u.reaction = txtReaction.Text;
             u.sugar = txtSugar.Text;
@@ -344,7 +344,7 @@ namespace ClinicProject2.UI
                 isSuccess = urineStoolDAL.insertStool(u);
             return isSuccess;
         }
-        private bool checkLabel2(string label, string date, int deaCustID, string deaCustName, int userID)
+        private bool sPanel (int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
             testDetailsUrineBLL u = new testDetailsUrineBLL();
@@ -368,18 +368,96 @@ namespace ClinicProject2.UI
                 isSuccess = urineStoolDAL.insertStool(u);
             return isSuccess;
         }
-        private string checkLabel3(string label, string date, int deaCustID, string deaCustName, int userID)
+        private bool tPanel (int userID, int deaCustID, string deaCustName, string label, string date)
         {
+            bool isSuccess = false;
             testDetailDepositBLL d = new testDetailDepositBLL();
             d.result_id = resultID;
-            d.
-            if (label == "Widal Test for Enterica")
+            d.dea_cust_name = deaCustName;
+            d.dea_cust_id = deaCustID;
+            d.pus_cells = txtPuscells.Text;
+            d.rbcs = txtRbcs.Text;
+            d.epith_cells = txtEpithCells.Text;
+            d.cast = txtCast.Text;
+            d.ova = txtOva.Text;
+            d.crystals = txtCrystals.Text;
+            d.casts = txtCasts.Text;
+            d.worms = txtWorms.Text;
+            d.others = txtOthers.Text;
+            d.date = date;
+            d.added_by = userID;
+            if (label == "Deposit Examination")
             {
-                label = "Widal Test for Enterica";
+                isSuccess = depositMicroscopicDAL.insertDeposit(d);
             }
             else
-                label = "Widal Test for Brucella";
-            return label;
+                isSuccess = depositMicroscopicDAL.insertMicroscopic(d);
+            return isSuccess;
+        }
+        private bool foPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        {
+            bool isSuccess = false;
+            testDetailDepositBLL d = new testDetailDepositBLL();
+            d.result_id = resultID;
+            d.dea_cust_name = deaCustName;
+            d.dea_cust_id = deaCustID;
+            d.pus_cells = txtPuscells2.Text;
+            d.rbcs = txtRbcs2.Text;
+            d.epith_cells = txtEpithCells2.Text;
+            d.cast = txtCast2.Text;
+            d.ova = txtOva2.Text;
+            d.crystals = txtCrystals2.Text;
+            d.casts = txtCasts2.Text;
+            d.worms = txtWorms2.Text;
+            d.others = txtOthers2.Text;
+            d.date = date;
+            d.added_by = userID;
+            if (label == "Deposit Examination")
+            {
+                isSuccess = depositMicroscopicDAL.insertDeposit(d);
+            }
+            else
+                isSuccess = depositMicroscopicDAL.insertMicroscopic(d);
+            return isSuccess;
+        }
+        private bool fiPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        {
+            bool isSuccess = false;
+            testDetailEntericaBLL e = new testDetailEntericaBLL();
+            e.result_id = resultID;
+            e.dea_cust_name = deaCustName;
+            e.dea_cust_id = deaCustID;
+            e.s_typhi_O = txtSO.Text;
+            e.s_typhi_BO = txtSBO.Text;
+            e.titer = txtTiter.Text;
+            e.date = date;
+            e.added_by = userID;
+            if (label == "Widal Test for Enterica")
+            {
+                isSuccess = entericaBrucellaDAL.insertEnterica(e);
+            }
+            else
+                isSuccess = entericaBrucellaDAL.insertBrucella(e);
+            return isSuccess;
+        }private bool siPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        {
+            bool isSuccess = false;
+            testDetailEntericaBLL e = new testDetailEntericaBLL();
+            e.result_id = resultID;
+            e.dea_cust_name = deaCustName;
+            e.dea_cust_id = deaCustID;
+            e.s_typhi_O = txtSO2.Text;
+            e.s_typhi_BO = txtSBO2.Text;
+            e.titer = txtTiter2.Text;
+            e.date = date;
+            e.added_by = userID;
+            if (label == "Widal Test for Enterica")
+            {
+                isSuccess = entericaBrucellaDAL.insertEnterica(e);
+            }
+            else
+                isSuccess = entericaBrucellaDAL.insertBrucella(e);
+            return isSuccess;
         }
         private bool isAnyTextBoxFilled (Panel panel)
         {
