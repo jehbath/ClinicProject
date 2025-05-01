@@ -34,7 +34,8 @@ namespace ClinicProject2.UI
         frmUrineStool frmUrineStool = new frmUrineStool();
         frmDepositMicroscopic frmDepositMicroscopic = new frmDepositMicroscopic();
         frmEntericaBrucella frmEntericaBrucella = new frmEntericaBrucella();
-
+        DeaCustDAL dcDAL = new DeaCustDAL();
+        userDAL uDAL = new userDAL();
         private void frmTests_Load(object sender, EventArgs e)
         {
         }
@@ -231,12 +232,15 @@ namespace ClinicProject2.UI
                     string strSelectedTests = string.Join("|", selectedTests);
                     result.result_type = strSelectedTests;
                     result.otherInvestigation = txtOther.Text;
-                    r = resultDAL.insertResult(result, out  resultID);
+                    r = resultDAL.insertResult(result, out resultID);
                 }
                 bool x = false;
                 bool y = false;
                 bool z = false;
                 bool a = false;
+                bool b = false;
+                bool c = false;
+                bool d = false;
                 int counter = 0;
                 for (int i = 0; i < selectedTests.Count; i++)
                 {
@@ -283,43 +287,113 @@ namespace ClinicProject2.UI
                         bool check = isAnyTextBoxFilled(pnl1);
                         if (check)
                         {
-                            y = fPanel(lbl1.Text, v, dc.id, deaCustName, u.id);
+                            y = fPanel(u.id, dc.id, deaCustName, lbl1.Text, v);
                             if (y)
                             {
                                 counter++;
                             }
                             else
                             {
-                                MessageBox.Show("خطأ في إدخال بيانات Urine");
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl1.Text);
                             }
                         }
                     }
-                    else if (selectedTests[i] == lb)
+                    else if (selectedTests[i] == lbl2.Text && lbl2.Visible == true)
                     {
-                        visiblePanels1("Stool General");
+                        bool check = isAnyTextBoxFilled(pnl2);
+                        if (check)
+                        {
+                            z = sPanel(u.id, dc.id, deaCustName, lbl2.Text, v);
+                            if (z)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl2.Text);
+                            }
+                        }
                     }
-                    else if (selectedTests[i] == "Deposit Examination")
+                    else if (selectedTests[i] == lbl3.Text && lbl3.Visible == true)
                     {
-                        visiblePanels2("Deposit Examination");
+                        bool check = isAnyTextBoxFilled(pnl3);
+                        if (check)
+                        {
+                            a = tPanel(u.id, dc.id, deaCustName, lbl3.Text, v);
+                            if (a)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl3.Text);
+                            }
+                        }
                     }
-                    else if (selectedTests[i] == "Microscopic Examination")
+                    else if (selectedTests[i] == lbl4.Text && lbl4.Visible == true)
                     {
-                        visiblePanels2("Microscopic Examination");
+                        bool check = isAnyTextBoxFilled(pnl4);
+                        if (check)
+                        {
+                            b = foPanel(u.id, dc.id, deaCustName, lbl4.Text, v);
+                            if (b)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl4.Text);
+                            }
+                        }
                     }
-                    else if (selectedTests[i] == "Widal Test for Enterica")
+                    else if (selectedTests[i] == lbl5.Text && lbl5.Visible == true)
                     {
-                        visiblePanels3("Widal Test for Enterica");
+                        bool check = isAnyTextBoxFilled(pnl5);
+                        if (check)
+                        {
+                            c = fiPanel(u.id, dc.id, deaCustName, lbl5.Text, v);
+                            if (c)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl5.Text);
+                            }
+                        }
                     }
                     else
                     {
-                        visiblePanels3("Widal Test for Brucella");
+                        bool check = isAnyTextBoxFilled(pnl6);
+                        if (check)
+                        {
+                            d = siPanel(u.id, dc.id, deaCustName, lbl6.Text, v);
+                            if (d)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl6.Text);
+                            }
+                        }
                     }
+                }
+                if (counter == selectedTests.Count)
+                {
+                    MessageBox.Show("تم إدخال البيانات بنجاح");
+                    clearTests();
+                    txtName.Text = "";
+                    txtEmail.Text = "";
+                    txtContact.Text = "";
+                    txtAddress.Text = "";
+                }
+                else
+                {
+                    MessageBox.Show("خطأ في إدخال البيانات");
                 }
             }
         }
-        DeaCustDAL dcDAL = new DeaCustDAL();
-        userDAL uDAL = new userDAL();
-
         private bool fPanel (int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
