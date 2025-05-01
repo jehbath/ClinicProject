@@ -39,6 +39,7 @@ namespace ClinicProject2.DAL
                 cmd.Parameters.AddWithValue("@urineforHCG", m.urineforHCG);
                 cmd.Parameters.AddWithValue("@serumforHCG", m.serumforHCG);
                 cmd.Parameters.AddWithValue("@uricAcid", m.uricAcid);
+                cmd.Parameters.AddWithValue("@uricAcidAdd", m.uricAcidAdd);
                 cmd.Parameters.AddWithValue("@urea", m.urea);
                 cmd.Parameters.AddWithValue("@cretatinine", m.cretatinine);
                 cmd.Parameters.AddWithValue("@bloodGrouping", m.bloodGrouping);

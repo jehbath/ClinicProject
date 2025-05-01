@@ -106,12 +106,6 @@
       <DependentUpon>Report.rpt</DependentUpon>
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="Report1.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>Report.rpt</DependentUpon>
-      <SubType>Component</SubType>
-    </Compile>
     <Compile Include="transactionDS.cs">
       <DependentUpon>transactionDS.xsd</DependentUpon>
     </Compile>
