@@ -36,6 +36,7 @@ namespace ClinicProject2.UI
         frmEntericaBrucella frmEntericaBrucella = new frmEntericaBrucella();
         DeaCustDAL dcDAL = new DeaCustDAL();
         userDAL uDAL = new userDAL();
+
         private void frmTests_Load(object sender, EventArgs e)
         {
         }
@@ -137,12 +138,12 @@ namespace ClinicProject2.UI
                 lbl6.Text = testName;
             }
         }
+        private void clearPanelMalaria()
+        {
+
+        }
         private void clearTests()
         {
-            for (int i = 0; i < clbSelected.Items.Count; i++)
-            {
-                clbSelected.SetItemChecked(i, false);
-            }
             pnl_malaria.Visible = false;
             lbl_malaria.Visible = false;
             pnl1.Visible = false;
@@ -182,11 +183,11 @@ namespace ClinicProject2.UI
 
         private void btnAll_Click(object sender, EventArgs e)
         {
+            clearTests();
             for (int i = 0; i < clbSelected.Items.Count; i++)
             {
                 clbSelected.SetItemChecked(i, true);
             }
-            clearTests();
             visibleMalaria();
             visiblePanels1("Urine General");
             visiblePanels1("Stool General");
@@ -388,6 +389,10 @@ namespace ClinicProject2.UI
                     if (counter == selectedTests.Count)
                     {
                         MessageBox.Show("تم إدخال البيانات بنجاح");
+                        for (int i = 0; i < clbSelected.Items.Count; i++)
+                        {
+                            clbSelected.SetItemChecked(i, false);
+                        }
                         txtSearch.Text = "";
                         clearTests();
                         txtName.Text = "";
@@ -397,7 +402,7 @@ namespace ClinicProject2.UI
                     }
                     else
                     {
-                        MessageBox.Show("خطأ في إدخال البيانات");
+                        MessageBox.Show("خطأ في إدخال جميع البيانات");
                     }
                 }
             }
