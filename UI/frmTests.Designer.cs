@@ -221,60 +221,54 @@
             this.panel2.Controls.Add(this.txtSearch);
             this.panel2.Controls.Add(this.lblName);
             this.panel2.Controls.Add(this.lblSearch);
-            this.panel2.Location = new System.Drawing.Point(8, 58);
-            this.panel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel2.Location = new System.Drawing.Point(7, 47);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1585, 99);
+            this.panel2.Size = new System.Drawing.Size(1359, 81);
             this.panel2.TabIndex = 85;
             // 
             // dtpBillDate
             // 
             this.dtpBillDate.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.dtpBillDate.Location = new System.Drawing.Point(524, 12);
-            this.dtpBillDate.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dtpBillDate.Location = new System.Drawing.Point(449, 10);
             this.dtpBillDate.Name = "dtpBillDate";
-            this.dtpBillDate.Size = new System.Drawing.Size(199, 29);
+            this.dtpBillDate.Size = new System.Drawing.Size(171, 25);
             this.dtpBillDate.TabIndex = 86;
             // 
             // txtEmail
             // 
             this.txtEmail.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtEmail.Location = new System.Drawing.Point(992, 47);
-            this.txtEmail.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtEmail.Location = new System.Drawing.Point(850, 38);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.ReadOnly = true;
-            this.txtEmail.Size = new System.Drawing.Size(207, 29);
+            this.txtEmail.Size = new System.Drawing.Size(178, 25);
             this.txtEmail.TabIndex = 21;
             // 
             // txtContact
             // 
             this.txtContact.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtContact.Location = new System.Drawing.Point(992, 9);
-            this.txtContact.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtContact.Location = new System.Drawing.Point(850, 7);
             this.txtContact.Name = "txtContact";
             this.txtContact.ReadOnly = true;
-            this.txtContact.Size = new System.Drawing.Size(207, 29);
+            this.txtContact.Size = new System.Drawing.Size(178, 25);
             this.txtContact.TabIndex = 20;
             // 
             // txtAddress
             // 
             this.txtAddress.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtAddress.Location = new System.Drawing.Point(730, 12);
-            this.txtAddress.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtAddress.Location = new System.Drawing.Point(626, 10);
             this.txtAddress.Multiline = true;
             this.txtAddress.Name = "txtAddress";
             this.txtAddress.ReadOnly = true;
-            this.txtAddress.Size = new System.Drawing.Size(181, 64);
+            this.txtAddress.Size = new System.Drawing.Size(156, 53);
             this.txtAddress.TabIndex = 19;
             // 
             // lblContact
             // 
             this.lblContact.AutoSize = true;
             this.lblContact.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.lblContact.Location = new System.Drawing.Point(1206, 12);
-            this.lblContact.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblContact.Location = new System.Drawing.Point(1034, 10);
             this.lblContact.Name = "lblContact";
-            this.lblContact.Size = new System.Drawing.Size(86, 23);
+            this.lblContact.Size = new System.Drawing.Size(65, 17);
             this.lblContact.TabIndex = 17;
             this.lblContact.Text = "رقم الهاتف";
             // 
@@ -282,10 +276,9 @@
             // 
             this.lblAddress.AutoSize = true;
             this.lblAddress.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.lblAddress.Location = new System.Drawing.Point(919, 12);
-            this.lblAddress.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblAddress.Location = new System.Drawing.Point(788, 10);
             this.lblAddress.Name = "lblAddress";
-            this.lblAddress.Size = new System.Drawing.Size(58, 23);
+            this.lblAddress.Size = new System.Drawing.Size(45, 17);
             this.lblAddress.TabIndex = 18;
             this.lblAddress.Text = "الموقع";
             // 
@@ -293,30 +286,27 @@
             // 
             this.lblEmail.AutoSize = true;
             this.lblEmail.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.lblEmail.Location = new System.Drawing.Point(1206, 50);
-            this.lblEmail.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblEmail.Location = new System.Drawing.Point(1034, 41);
             this.lblEmail.Name = "lblEmail";
-            this.lblEmail.Size = new System.Drawing.Size(57, 23);
+            this.lblEmail.Size = new System.Drawing.Size(43, 17);
             this.lblEmail.TabIndex = 16;
             this.lblEmail.Text = "الإيميل";
             // 
             // txtName
             // 
             this.txtName.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtName.Location = new System.Drawing.Point(1309, 49);
-            this.txtName.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtName.Location = new System.Drawing.Point(1122, 40);
             this.txtName.Name = "txtName";
             this.txtName.ReadOnly = true;
-            this.txtName.Size = new System.Drawing.Size(221, 29);
+            this.txtName.Size = new System.Drawing.Size(190, 25);
             this.txtName.TabIndex = 15;
             // 
             // txtSearch
             // 
             this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSearch.Location = new System.Drawing.Point(1309, 11);
-            this.txtSearch.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSearch.Location = new System.Drawing.Point(1122, 9);
             this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(221, 29);
+            this.txtSearch.Size = new System.Drawing.Size(190, 25);
             this.txtSearch.TabIndex = 14;
             this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged);
             // 
@@ -324,11 +314,10 @@
             // 
             this.lblName.AutoSize = true;
             this.lblName.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.lblName.Location = new System.Drawing.Point(1538, 53);
-            this.lblName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblName.Location = new System.Drawing.Point(1318, 43);
             this.lblName.Name = "lblName";
             this.lblName.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.lblName.Size = new System.Drawing.Size(48, 23);
+            this.lblName.Size = new System.Drawing.Size(37, 17);
             this.lblName.TabIndex = 13;
             this.lblName.Text = "الإسم";
             // 
@@ -336,10 +325,9 @@
             // 
             this.lblSearch.AutoSize = true;
             this.lblSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.lblSearch.Location = new System.Drawing.Point(1538, 15);
-            this.lblSearch.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblSearch.Location = new System.Drawing.Point(1318, 12);
             this.lblSearch.Name = "lblSearch";
-            this.lblSearch.Size = new System.Drawing.Size(42, 23);
+            this.lblSearch.Size = new System.Drawing.Size(32, 17);
             this.lblSearch.TabIndex = 12;
             this.lblSearch.Text = "بحث";
             // 
@@ -347,10 +335,9 @@
             // 
             this.lblTestTypehead.AutoSize = true;
             this.lblTestTypehead.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTestTypehead.Location = new System.Drawing.Point(1517, 164);
-            this.lblTestTypehead.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblTestTypehead.Location = new System.Drawing.Point(1300, 133);
             this.lblTestTypehead.Name = "lblTestTypehead";
-            this.lblTestTypehead.Size = new System.Drawing.Size(85, 23);
+            this.lblTestTypehead.Size = new System.Drawing.Size(65, 17);
             this.lblTestTypehead.TabIndex = 88;
             this.lblTestTypehead.Text = "الفحوصات";
             // 
@@ -362,9 +349,8 @@
             this.pnl_container.Controls.Add(this.panel2);
             this.pnl_container.Controls.Add(this.panel1);
             this.pnl_container.Location = new System.Drawing.Point(0, 0);
-            this.pnl_container.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.pnl_container.Name = "pnl_container";
-            this.pnl_container.Size = new System.Drawing.Size(1603, 1120);
+            this.pnl_container.Size = new System.Drawing.Size(1374, 910);
             this.pnl_container.TabIndex = 0;
             this.pnl_container.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_container_Paint);
             // 
@@ -372,10 +358,9 @@
             // 
             this.label69.AutoSize = true;
             this.label69.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label69.Location = new System.Drawing.Point(1469, 46);
-            this.label69.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label69.Location = new System.Drawing.Point(1259, 37);
             this.label69.Name = "label69";
-            this.label69.Size = new System.Drawing.Size(137, 23);
+            this.label69.Size = new System.Drawing.Size(104, 17);
             this.label69.TabIndex = 89;
             this.label69.Text = "معلومات المريض";
             // 
@@ -404,10 +389,9 @@
             this.panel3.Controls.Add(this.pnl3);
             this.panel3.Controls.Add(this.pnl1);
             this.panel3.Controls.Add(this.pnl_malaria);
-            this.panel3.Location = new System.Drawing.Point(4, 176);
-            this.panel3.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel3.Location = new System.Drawing.Point(3, 143);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(1591, 940);
+            this.panel3.Size = new System.Drawing.Size(1364, 764);
             this.panel3.TabIndex = 87;
             // 
             // button1
@@ -415,10 +399,9 @@
             this.button1.BackColor = System.Drawing.Color.DarkCyan;
             this.button1.Font = new System.Drawing.Font("Tahoma", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.button1.Location = new System.Drawing.Point(1373, 227);
-            this.button1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.button1.Location = new System.Drawing.Point(1177, 184);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(127, 55);
+            this.button1.Size = new System.Drawing.Size(109, 45);
             this.button1.TabIndex = 91;
             this.button1.Text = "حفظ";
             this.button1.UseVisualStyleBackColor = false;
@@ -429,10 +412,9 @@
             this.btnAll.BackColor = System.Drawing.Color.Peru;
             this.btnAll.Font = new System.Drawing.Font("Tahoma", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAll.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnAll.Location = new System.Drawing.Point(1322, 169);
-            this.btnAll.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnAll.Location = new System.Drawing.Point(1133, 137);
             this.btnAll.Name = "btnAll";
-            this.btnAll.Size = new System.Drawing.Size(63, 41);
+            this.btnAll.Size = new System.Drawing.Size(54, 33);
             this.btnAll.TabIndex = 90;
             this.btnAll.Text = "الكل";
             this.btnAll.UseVisualStyleBackColor = false;
@@ -442,10 +424,9 @@
             // 
             this.lbl_malaria.AutoSize = true;
             this.lbl_malaria.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lbl_malaria.Location = new System.Drawing.Point(10, 4);
-            this.lbl_malaria.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_malaria.Location = new System.Drawing.Point(9, 3);
             this.lbl_malaria.Name = "lbl_malaria";
-            this.lbl_malaria.Size = new System.Drawing.Size(70, 23);
+            this.lbl_malaria.Size = new System.Drawing.Size(54, 17);
             this.lbl_malaria.TabIndex = 89;
             this.lbl_malaria.Text = "Malaria";
             this.lbl_malaria.Visible = false;
@@ -454,10 +435,9 @@
             // 
             this.lbl1.AutoSize = true;
             this.lbl1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lbl1.Location = new System.Drawing.Point(12, 316);
-            this.lbl1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl1.Location = new System.Drawing.Point(10, 257);
             this.lbl1.Name = "lbl1";
-            this.lbl1.Size = new System.Drawing.Size(119, 23);
+            this.lbl1.Size = new System.Drawing.Size(92, 17);
             this.lbl1.TabIndex = 74;
             this.lbl1.Text = "Urine General";
             this.lbl1.Visible = false;
@@ -465,11 +445,10 @@
             // txtOther
             // 
             this.txtOther.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtOther.Location = new System.Drawing.Point(8, 825);
-            this.txtOther.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtOther.Location = new System.Drawing.Point(7, 670);
             this.txtOther.Multiline = true;
             this.txtOther.Name = "txtOther";
-            this.txtOther.Size = new System.Drawing.Size(434, 91);
+            this.txtOther.Size = new System.Drawing.Size(373, 75);
             this.txtOther.TabIndex = 55;
             this.txtOther.Visible = false;
             // 
@@ -477,10 +456,9 @@
             // 
             this.rdOther.AutoSize = true;
             this.rdOther.Font = new System.Drawing.Font("Tahoma", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rdOther.Location = new System.Drawing.Point(8, 801);
-            this.rdOther.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.rdOther.Location = new System.Drawing.Point(7, 651);
             this.rdOther.Name = "rdOther";
-            this.rdOther.Size = new System.Drawing.Size(172, 25);
+            this.rdOther.Size = new System.Drawing.Size(132, 20);
             this.rdOther.TabIndex = 87;
             this.rdOther.TabStop = true;
             this.rdOther.Text = "Other investigation";
@@ -492,10 +470,9 @@
             this.btnDel.BackColor = System.Drawing.Color.Firebrick;
             this.btnDel.Font = new System.Drawing.Font("Tahoma", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDel.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnDel.Location = new System.Drawing.Point(1260, 169);
-            this.btnDel.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnDel.Location = new System.Drawing.Point(1080, 137);
             this.btnDel.Name = "btnDel";
-            this.btnDel.Size = new System.Drawing.Size(63, 41);
+            this.btnDel.Size = new System.Drawing.Size(54, 33);
             this.btnDel.TabIndex = 86;
             this.btnDel.Text = "مسح";
             this.btnDel.UseVisualStyleBackColor = false;
@@ -505,10 +482,9 @@
             // 
             this.lbl6.AutoSize = true;
             this.lbl6.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lbl6.Location = new System.Drawing.Point(780, 633);
-            this.lbl6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl6.Location = new System.Drawing.Point(669, 514);
             this.lbl6.Name = "lbl6";
-            this.lbl6.Size = new System.Drawing.Size(196, 23);
+            this.lbl6.Size = new System.Drawing.Size(152, 17);
             this.lbl6.TabIndex = 82;
             this.lbl6.Text = "Widal Test for Brucella ";
             this.lbl6.Visible = false;
@@ -517,10 +493,9 @@
             // 
             this.lbl5.AutoSize = true;
             this.lbl5.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lbl5.Location = new System.Drawing.Point(10, 633);
-            this.lbl5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl5.Location = new System.Drawing.Point(9, 514);
             this.lbl5.Name = "lbl5";
-            this.lbl5.Size = new System.Drawing.Size(191, 23);
+            this.lbl5.Size = new System.Drawing.Size(148, 17);
             this.lbl5.TabIndex = 76;
             this.lbl5.Text = "Widal Test for Enterica";
             this.lbl5.Visible = false;
@@ -529,10 +504,9 @@
             // 
             this.lbl4.AutoSize = true;
             this.lbl4.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lbl4.Location = new System.Drawing.Point(779, 465);
-            this.lbl4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl4.Location = new System.Drawing.Point(668, 378);
             this.lbl4.Name = "lbl4";
-            this.lbl4.Size = new System.Drawing.Size(209, 23);
+            this.lbl4.Size = new System.Drawing.Size(162, 17);
             this.lbl4.TabIndex = 81;
             this.lbl4.Text = "Microscopic Examination";
             this.lbl4.Visible = false;
@@ -541,10 +515,9 @@
             // 
             this.lbl3.AutoSize = true;
             this.lbl3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lbl3.Location = new System.Drawing.Point(9, 465);
-            this.lbl3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl3.Location = new System.Drawing.Point(8, 378);
             this.lbl3.Name = "lbl3";
-            this.lbl3.Size = new System.Drawing.Size(176, 23);
+            this.lbl3.Size = new System.Drawing.Size(137, 17);
             this.lbl3.TabIndex = 75;
             this.lbl3.Text = "Deposit Examination";
             this.lbl3.Visible = false;
@@ -553,10 +526,9 @@
             // 
             this.lbl2.AutoSize = true;
             this.lbl2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lbl2.Location = new System.Drawing.Point(782, 316);
-            this.lbl2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl2.Location = new System.Drawing.Point(670, 257);
             this.lbl2.Name = "lbl2";
-            this.lbl2.Size = new System.Drawing.Size(118, 23);
+            this.lbl2.Size = new System.Drawing.Size(91, 17);
             this.lbl2.TabIndex = 80;
             this.lbl2.Text = "Stool General";
             this.lbl2.Visible = false;
@@ -566,10 +538,9 @@
             this.btnChoose.BackColor = System.Drawing.Color.DarkCyan;
             this.btnChoose.Font = new System.Drawing.Font("Tahoma", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnChoose.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnChoose.Location = new System.Drawing.Point(1384, 169);
-            this.btnChoose.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnChoose.Location = new System.Drawing.Point(1186, 137);
             this.btnChoose.Name = "btnChoose";
-            this.btnChoose.Size = new System.Drawing.Size(107, 41);
+            this.btnChoose.Size = new System.Drawing.Size(92, 33);
             this.btnChoose.TabIndex = 85;
             this.btnChoose.Text = "اختر";
             this.btnChoose.UseVisualStyleBackColor = false;
@@ -588,21 +559,19 @@
             "Microscopic Examination",
             "Widal Test for Enterica",
             "Widal Test for Brucella"});
-            this.clbSelected.Location = new System.Drawing.Point(1314, 32);
-            this.clbSelected.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.clbSelected.Location = new System.Drawing.Point(1126, 26);
             this.clbSelected.Name = "clbSelected";
             this.clbSelected.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.clbSelected.Size = new System.Drawing.Size(177, 114);
+            this.clbSelected.Size = new System.Drawing.Size(152, 90);
             this.clbSelected.TabIndex = 84;
             // 
             // label78
             // 
             this.label78.AutoSize = true;
             this.label78.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label78.Location = new System.Drawing.Point(1498, 38);
-            this.label78.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label78.Location = new System.Drawing.Point(1284, 31);
             this.label78.Name = "label78";
-            this.label78.Size = new System.Drawing.Size(92, 23);
+            this.label78.Size = new System.Drawing.Size(70, 17);
             this.label78.TabIndex = 67;
             this.label78.Text = "نوع الفحص";
             // 
@@ -615,70 +584,63 @@
             this.pnl6.Controls.Add(this.label46);
             this.pnl6.Controls.Add(this.txtSO2);
             this.pnl6.Controls.Add(this.label47);
-            this.pnl6.Location = new System.Drawing.Point(778, 642);
-            this.pnl6.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl6.Location = new System.Drawing.Point(667, 522);
             this.pnl6.Name = "pnl6";
-            this.pnl6.Size = new System.Drawing.Size(763, 151);
+            this.pnl6.Size = new System.Drawing.Size(654, 123);
             this.pnl6.TabIndex = 78;
             this.pnl6.Visible = false;
             // 
             // txtSBO2
             // 
             this.txtSBO2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSBO2.Location = new System.Drawing.Point(391, 15);
-            this.txtSBO2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSBO2.Location = new System.Drawing.Point(335, 12);
             this.txtSBO2.Name = "txtSBO2";
-            this.txtSBO2.Size = new System.Drawing.Size(152, 29);
+            this.txtSBO2.Size = new System.Drawing.Size(131, 25);
             this.txtSBO2.TabIndex = 54;
             // 
             // label34
             // 
             this.label34.AutoSize = true;
             this.label34.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label34.Location = new System.Drawing.Point(303, 18);
-            this.label34.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label34.Location = new System.Drawing.Point(260, 15);
             this.label34.Name = "label34";
-            this.label34.Size = new System.Drawing.Size(91, 23);
+            this.label34.Size = new System.Drawing.Size(69, 17);
             this.label34.TabIndex = 53;
             this.label34.Text = "S.Typhi BO";
             // 
             // txtTiter2
             // 
             this.txtTiter2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtTiter2.Location = new System.Drawing.Point(103, 53);
-            this.txtTiter2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtTiter2.Location = new System.Drawing.Point(88, 43);
             this.txtTiter2.Name = "txtTiter2";
-            this.txtTiter2.Size = new System.Drawing.Size(177, 29);
+            this.txtTiter2.Size = new System.Drawing.Size(152, 25);
             this.txtTiter2.TabIndex = 52;
             // 
             // label46
             // 
             this.label46.AutoSize = true;
             this.label46.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label46.Location = new System.Drawing.Point(12, 57);
-            this.label46.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label46.Location = new System.Drawing.Point(10, 46);
             this.label46.Name = "label46";
-            this.label46.Size = new System.Drawing.Size(93, 23);
+            this.label46.Size = new System.Drawing.Size(72, 17);
             this.label46.TabIndex = 51;
             this.label46.Text = "The Titer is";
             // 
             // txtSO2
             // 
             this.txtSO2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSO2.Location = new System.Drawing.Point(91, 15);
-            this.txtSO2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSO2.Location = new System.Drawing.Point(78, 12);
             this.txtSO2.Name = "txtSO2";
-            this.txtSO2.Size = new System.Drawing.Size(188, 29);
+            this.txtSO2.Size = new System.Drawing.Size(162, 25);
             this.txtSO2.TabIndex = 50;
             // 
             // label47
             // 
             this.label47.AutoSize = true;
             this.label47.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label47.Location = new System.Drawing.Point(12, 18);
-            this.label47.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label47.Location = new System.Drawing.Point(10, 15);
             this.label47.Name = "label47";
-            this.label47.Size = new System.Drawing.Size(81, 23);
+            this.label47.Size = new System.Drawing.Size(62, 17);
             this.label47.TabIndex = 49;
             this.label47.Text = "S.Typhi O";
             // 
@@ -705,70 +667,63 @@
             this.pnl4.Controls.Add(this.label67);
             this.pnl4.Controls.Add(this.txtPuscells2);
             this.pnl4.Controls.Add(this.label68);
-            this.pnl4.Location = new System.Drawing.Point(778, 474);
-            this.pnl4.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl4.Location = new System.Drawing.Point(667, 385);
             this.pnl4.Name = "pnl4";
-            this.pnl4.Size = new System.Drawing.Size(763, 151);
+            this.pnl4.Size = new System.Drawing.Size(654, 123);
             this.pnl4.TabIndex = 77;
             this.pnl4.Visible = false;
             // 
             // txtOthers2
             // 
             this.txtOthers2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtOthers2.Location = new System.Drawing.Point(615, 95);
-            this.txtOthers2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtOthers2.Location = new System.Drawing.Point(527, 77);
             this.txtOthers2.Name = "txtOthers2";
-            this.txtOthers2.Size = new System.Drawing.Size(128, 29);
+            this.txtOthers2.Size = new System.Drawing.Size(110, 25);
             this.txtOthers2.TabIndex = 82;
             // 
             // label48
             // 
             this.label48.AutoSize = true;
             this.label48.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label48.Location = new System.Drawing.Point(551, 98);
-            this.label48.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label48.Location = new System.Drawing.Point(472, 80);
             this.label48.Name = "label48";
-            this.label48.Size = new System.Drawing.Size(61, 23);
+            this.label48.Size = new System.Drawing.Size(47, 17);
             this.label48.TabIndex = 81;
             this.label48.Text = "Others";
             // 
             // txtWorms2
             // 
             this.txtWorms2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtWorms2.Location = new System.Drawing.Point(334, 98);
-            this.txtWorms2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtWorms2.Location = new System.Drawing.Point(286, 80);
             this.txtWorms2.Name = "txtWorms2";
-            this.txtWorms2.Size = new System.Drawing.Size(152, 29);
+            this.txtWorms2.Size = new System.Drawing.Size(131, 25);
             this.txtWorms2.TabIndex = 80;
             // 
             // label56
             // 
             this.label56.AutoSize = true;
             this.label56.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label56.Location = new System.Drawing.Point(262, 102);
-            this.label56.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label56.Location = new System.Drawing.Point(225, 83);
             this.label56.Name = "label56";
-            this.label56.Size = new System.Drawing.Size(63, 23);
+            this.label56.Size = new System.Drawing.Size(49, 17);
             this.label56.TabIndex = 79;
             this.label56.Text = "Worms";
             // 
             // txtOva2
             // 
             this.txtOva2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtOva2.Location = new System.Drawing.Point(64, 95);
-            this.txtOva2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtOva2.Location = new System.Drawing.Point(55, 77);
             this.txtOva2.Name = "txtOva2";
-            this.txtOva2.Size = new System.Drawing.Size(164, 29);
+            this.txtOva2.Size = new System.Drawing.Size(141, 25);
             this.txtOva2.TabIndex = 78;
             // 
             // label57
             // 
             this.label57.AutoSize = true;
             this.label57.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label57.Location = new System.Drawing.Point(10, 98);
-            this.label57.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label57.Location = new System.Drawing.Point(9, 80);
             this.label57.Name = "label57";
-            this.label57.Size = new System.Drawing.Size(40, 23);
+            this.label57.Size = new System.Drawing.Size(31, 17);
             this.label57.TabIndex = 77;
             this.label57.Text = "Ova";
             // 
@@ -776,30 +731,27 @@
             // 
             this.label58.AutoSize = true;
             this.label58.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label58.Location = new System.Drawing.Point(493, 22);
-            this.label58.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label58.Location = new System.Drawing.Point(423, 18);
             this.label58.Name = "label58";
-            this.label58.Size = new System.Drawing.Size(47, 23);
+            this.label58.Size = new System.Drawing.Size(35, 17);
             this.label58.TabIndex = 76;
             this.label58.Text = "/HBF";
             // 
             // txtRbcs2
             // 
             this.txtRbcs2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtRbcs2.Location = new System.Drawing.Point(334, 18);
-            this.txtRbcs2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtRbcs2.Location = new System.Drawing.Point(286, 15);
             this.txtRbcs2.Name = "txtRbcs2";
-            this.txtRbcs2.Size = new System.Drawing.Size(152, 29);
+            this.txtRbcs2.Size = new System.Drawing.Size(131, 25);
             this.txtRbcs2.TabIndex = 75;
             // 
             // label59
             // 
             this.label59.AutoSize = true;
             this.label59.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label59.Location = new System.Drawing.Point(272, 22);
-            this.label59.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label59.Location = new System.Drawing.Point(233, 18);
             this.label59.Name = "label59";
-            this.label59.Size = new System.Drawing.Size(62, 23);
+            this.label59.Size = new System.Drawing.Size(47, 17);
             this.label59.TabIndex = 74;
             this.label59.Text = "R.B.C.S";
             // 
@@ -807,110 +759,99 @@
             // 
             this.label60.AutoSize = true;
             this.label60.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label60.Location = new System.Drawing.Point(230, 22);
-            this.label60.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label60.Location = new System.Drawing.Point(197, 18);
             this.label60.Name = "label60";
-            this.label60.Size = new System.Drawing.Size(47, 23);
+            this.label60.Size = new System.Drawing.Size(35, 17);
             this.label60.TabIndex = 73;
             this.label60.Text = "/HBF";
             // 
             // txtCasts2
             // 
             this.txtCasts2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtCasts2.Location = new System.Drawing.Point(615, 57);
-            this.txtCasts2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtCasts2.Location = new System.Drawing.Point(527, 46);
             this.txtCasts2.Name = "txtCasts2";
-            this.txtCasts2.Size = new System.Drawing.Size(128, 29);
+            this.txtCasts2.Size = new System.Drawing.Size(110, 25);
             this.txtCasts2.TabIndex = 72;
             // 
             // label61
             // 
             this.label61.AutoSize = true;
             this.label61.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label61.Location = new System.Drawing.Point(551, 60);
-            this.label61.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label61.Location = new System.Drawing.Point(472, 49);
             this.label61.Name = "label61";
-            this.label61.Size = new System.Drawing.Size(50, 23);
+            this.label61.Size = new System.Drawing.Size(39, 17);
             this.label61.TabIndex = 71;
             this.label61.Text = "Casts";
             // 
             // txtCrystals2
             // 
             this.txtCrystals2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtCrystals2.Location = new System.Drawing.Point(334, 60);
-            this.txtCrystals2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtCrystals2.Location = new System.Drawing.Point(286, 49);
             this.txtCrystals2.Name = "txtCrystals2";
-            this.txtCrystals2.Size = new System.Drawing.Size(152, 29);
+            this.txtCrystals2.Size = new System.Drawing.Size(131, 25);
             this.txtCrystals2.TabIndex = 70;
             // 
             // label62
             // 
             this.label62.AutoSize = true;
             this.label62.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label62.Location = new System.Drawing.Point(262, 64);
-            this.label62.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label62.Location = new System.Drawing.Point(225, 52);
             this.label62.Name = "label62";
-            this.label62.Size = new System.Drawing.Size(68, 23);
+            this.label62.Size = new System.Drawing.Size(53, 17);
             this.label62.TabIndex = 69;
             this.label62.Text = "Crystals";
             // 
             // txtCast2
             // 
             this.txtCast2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtCast2.Location = new System.Drawing.Point(64, 57);
-            this.txtCast2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtCast2.Location = new System.Drawing.Point(55, 46);
             this.txtCast2.Name = "txtCast2";
-            this.txtCast2.Size = new System.Drawing.Size(164, 29);
+            this.txtCast2.Size = new System.Drawing.Size(141, 25);
             this.txtCast2.TabIndex = 68;
             // 
             // label63
             // 
             this.label63.AutoSize = true;
             this.label63.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label63.Location = new System.Drawing.Point(10, 60);
-            this.label63.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label63.Location = new System.Drawing.Point(9, 49);
             this.label63.Name = "label63";
-            this.label63.Size = new System.Drawing.Size(43, 23);
+            this.label63.Size = new System.Drawing.Size(33, 17);
             this.label63.TabIndex = 67;
             this.label63.Text = "Cast";
             // 
             // txtEpithCells2
             // 
             this.txtEpithCells2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtEpithCells2.Location = new System.Drawing.Point(615, 18);
-            this.txtEpithCells2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtEpithCells2.Location = new System.Drawing.Point(527, 15);
             this.txtEpithCells2.Name = "txtEpithCells2";
-            this.txtEpithCells2.Size = new System.Drawing.Size(128, 29);
+            this.txtEpithCells2.Size = new System.Drawing.Size(110, 25);
             this.txtEpithCells2.TabIndex = 66;
             // 
             // label67
             // 
             this.label67.AutoSize = true;
             this.label67.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label67.Location = new System.Drawing.Point(538, 22);
-            this.label67.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label67.Location = new System.Drawing.Point(461, 18);
             this.label67.Name = "label67";
-            this.label67.Size = new System.Drawing.Size(86, 23);
+            this.label67.Size = new System.Drawing.Size(66, 17);
             this.label67.TabIndex = 65;
             this.label67.Text = "Epith cells";
             // 
             // txtPuscells2
             // 
             this.txtPuscells2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtPuscells2.Location = new System.Drawing.Point(76, 18);
-            this.txtPuscells2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtPuscells2.Location = new System.Drawing.Point(65, 15);
             this.txtPuscells2.Name = "txtPuscells2";
-            this.txtPuscells2.Size = new System.Drawing.Size(152, 29);
+            this.txtPuscells2.Size = new System.Drawing.Size(131, 25);
             this.txtPuscells2.TabIndex = 64;
             // 
             // label68
             // 
             this.label68.AutoSize = true;
             this.label68.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label68.Location = new System.Drawing.Point(10, 22);
-            this.label68.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label68.Location = new System.Drawing.Point(9, 18);
             this.label68.Name = "label68";
-            this.label68.Size = new System.Drawing.Size(74, 23);
+            this.label68.Size = new System.Drawing.Size(57, 17);
             this.label68.TabIndex = 63;
             this.label68.Text = "Pus cells";
             // 
@@ -931,150 +872,135 @@
             this.pnl2.Controls.Add(this.label75);
             this.pnl2.Controls.Add(this.txtColor2);
             this.pnl2.Controls.Add(this.label76);
-            this.pnl2.Location = new System.Drawing.Point(779, 326);
-            this.pnl2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl2.Location = new System.Drawing.Point(668, 265);
             this.pnl2.Name = "pnl2";
-            this.pnl2.Size = new System.Drawing.Size(763, 137);
+            this.pnl2.Size = new System.Drawing.Size(654, 112);
             this.pnl2.TabIndex = 79;
             this.pnl2.Visible = false;
             // 
             // txtBilePigments2
             // 
             this.txtBilePigments2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtBilePigments2.Location = new System.Drawing.Point(117, 86);
-            this.txtBilePigments2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtBilePigments2.Location = new System.Drawing.Point(100, 70);
             this.txtBilePigments2.Name = "txtBilePigments2";
-            this.txtBilePigments2.Size = new System.Drawing.Size(100, 29);
+            this.txtBilePigments2.Size = new System.Drawing.Size(86, 25);
             this.txtBilePigments2.TabIndex = 66;
             // 
             // label70
             // 
             this.label70.AutoSize = true;
             this.label70.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label70.Location = new System.Drawing.Point(10, 90);
-            this.label70.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label70.Location = new System.Drawing.Point(9, 73);
             this.label70.Name = "label70";
-            this.label70.Size = new System.Drawing.Size(113, 23);
+            this.label70.Size = new System.Drawing.Size(85, 17);
             this.label70.TabIndex = 65;
             this.label70.Text = "Bile Pigments";
             // 
             // txtProtien2
             // 
             this.txtProtien2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtProtien2.Location = new System.Drawing.Point(523, 48);
-            this.txtProtien2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtProtien2.Location = new System.Drawing.Point(448, 39);
             this.txtProtien2.Name = "txtProtien2";
-            this.txtProtien2.Size = new System.Drawing.Size(152, 29);
+            this.txtProtien2.Size = new System.Drawing.Size(131, 25);
             this.txtProtien2.TabIndex = 64;
             // 
             // label71
             // 
             this.label71.AutoSize = true;
             this.label71.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label71.Location = new System.Drawing.Point(460, 52);
-            this.label71.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label71.Location = new System.Drawing.Point(394, 42);
             this.label71.Name = "label71";
-            this.label71.Size = new System.Drawing.Size(65, 23);
+            this.label71.Size = new System.Drawing.Size(49, 17);
             this.label71.TabIndex = 63;
             this.label71.Text = "Protien";
             // 
             // txtAcetone2
             // 
             this.txtAcetone2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtAcetone2.Location = new System.Drawing.Point(293, 48);
-            this.txtAcetone2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtAcetone2.Location = new System.Drawing.Point(251, 39);
             this.txtAcetone2.Name = "txtAcetone2";
-            this.txtAcetone2.Size = new System.Drawing.Size(152, 29);
+            this.txtAcetone2.Size = new System.Drawing.Size(131, 25);
             this.txtAcetone2.TabIndex = 62;
             // 
             // label72
             // 
             this.label72.AutoSize = true;
             this.label72.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label72.Location = new System.Drawing.Point(225, 52);
-            this.label72.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label72.Location = new System.Drawing.Point(193, 42);
             this.label72.Name = "label72";
-            this.label72.Size = new System.Drawing.Size(73, 23);
+            this.label72.Size = new System.Drawing.Size(55, 17);
             this.label72.TabIndex = 61;
             this.label72.Text = "Acetone";
             // 
             // txtSugar2
             // 
             this.txtSugar2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSugar2.Location = new System.Drawing.Point(64, 48);
-            this.txtSugar2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSugar2.Location = new System.Drawing.Point(55, 39);
             this.txtSugar2.Name = "txtSugar2";
-            this.txtSugar2.Size = new System.Drawing.Size(152, 29);
+            this.txtSugar2.Size = new System.Drawing.Size(131, 25);
             this.txtSugar2.TabIndex = 60;
             // 
             // label73
             // 
             this.label73.AutoSize = true;
             this.label73.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label73.Location = new System.Drawing.Point(10, 52);
-            this.label73.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label73.Location = new System.Drawing.Point(9, 42);
             this.label73.Name = "label73";
-            this.label73.Size = new System.Drawing.Size(54, 23);
+            this.label73.Size = new System.Drawing.Size(42, 17);
             this.label73.TabIndex = 59;
             this.label73.Text = "Sugar";
             // 
             // txtAlbumin2
             // 
             this.txtAlbumin2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtAlbumin2.Location = new System.Drawing.Point(523, 10);
-            this.txtAlbumin2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtAlbumin2.Location = new System.Drawing.Point(448, 8);
             this.txtAlbumin2.Name = "txtAlbumin2";
-            this.txtAlbumin2.Size = new System.Drawing.Size(152, 29);
+            this.txtAlbumin2.Size = new System.Drawing.Size(131, 25);
             this.txtAlbumin2.TabIndex = 58;
             // 
             // label74
             // 
             this.label74.AutoSize = true;
             this.label74.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label74.Location = new System.Drawing.Point(460, 14);
-            this.label74.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label74.Location = new System.Drawing.Point(394, 11);
             this.label74.Name = "label74";
-            this.label74.Size = new System.Drawing.Size(74, 23);
+            this.label74.Size = new System.Drawing.Size(55, 17);
             this.label74.TabIndex = 57;
             this.label74.Text = "Albumin";
             // 
             // txtReaction2
             // 
             this.txtReaction2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtReaction2.Location = new System.Drawing.Point(293, 10);
-            this.txtReaction2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtReaction2.Location = new System.Drawing.Point(251, 8);
             this.txtReaction2.Name = "txtReaction2";
-            this.txtReaction2.Size = new System.Drawing.Size(152, 29);
+            this.txtReaction2.Size = new System.Drawing.Size(131, 25);
             this.txtReaction2.TabIndex = 56;
             // 
             // label75
             // 
             this.label75.AutoSize = true;
             this.label75.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label75.Location = new System.Drawing.Point(225, 14);
-            this.label75.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label75.Location = new System.Drawing.Point(193, 11);
             this.label75.Name = "label75";
-            this.label75.Size = new System.Drawing.Size(76, 23);
+            this.label75.Size = new System.Drawing.Size(58, 17);
             this.label75.TabIndex = 55;
             this.label75.Text = "Reaction";
             // 
             // txtColor2
             // 
             this.txtColor2.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtColor2.Location = new System.Drawing.Point(64, 10);
-            this.txtColor2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtColor2.Location = new System.Drawing.Point(55, 8);
             this.txtColor2.Name = "txtColor2";
-            this.txtColor2.Size = new System.Drawing.Size(152, 29);
+            this.txtColor2.Size = new System.Drawing.Size(131, 25);
             this.txtColor2.TabIndex = 54;
             // 
             // label76
             // 
             this.label76.AutoSize = true;
             this.label76.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label76.Location = new System.Drawing.Point(10, 14);
-            this.label76.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label76.Location = new System.Drawing.Point(9, 11);
             this.label76.Name = "label76";
-            this.label76.Size = new System.Drawing.Size(51, 23);
+            this.label76.Size = new System.Drawing.Size(40, 17);
             this.label76.TabIndex = 53;
             this.label76.Text = "Color";
             // 
@@ -1087,70 +1013,63 @@
             this.pnl5.Controls.Add(this.label65);
             this.pnl5.Controls.Add(this.txtSO);
             this.pnl5.Controls.Add(this.label66);
-            this.pnl5.Location = new System.Drawing.Point(8, 642);
-            this.pnl5.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl5.Location = new System.Drawing.Point(7, 522);
             this.pnl5.Name = "pnl5";
-            this.pnl5.Size = new System.Drawing.Size(763, 151);
+            this.pnl5.Size = new System.Drawing.Size(654, 123);
             this.pnl5.TabIndex = 66;
             this.pnl5.Visible = false;
             // 
             // txtSBO
             // 
             this.txtSBO.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSBO.Location = new System.Drawing.Point(391, 15);
-            this.txtSBO.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSBO.Location = new System.Drawing.Point(335, 12);
             this.txtSBO.Name = "txtSBO";
-            this.txtSBO.Size = new System.Drawing.Size(152, 29);
+            this.txtSBO.Size = new System.Drawing.Size(131, 25);
             this.txtSBO.TabIndex = 54;
             // 
             // label64
             // 
             this.label64.AutoSize = true;
             this.label64.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label64.Location = new System.Drawing.Point(303, 18);
-            this.label64.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label64.Location = new System.Drawing.Point(260, 15);
             this.label64.Name = "label64";
-            this.label64.Size = new System.Drawing.Size(91, 23);
+            this.label64.Size = new System.Drawing.Size(69, 17);
             this.label64.TabIndex = 53;
             this.label64.Text = "S.Typhi BO";
             // 
             // txtTiter
             // 
             this.txtTiter.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtTiter.Location = new System.Drawing.Point(103, 53);
-            this.txtTiter.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtTiter.Location = new System.Drawing.Point(88, 43);
             this.txtTiter.Name = "txtTiter";
-            this.txtTiter.Size = new System.Drawing.Size(177, 29);
+            this.txtTiter.Size = new System.Drawing.Size(152, 25);
             this.txtTiter.TabIndex = 52;
             // 
             // label65
             // 
             this.label65.AutoSize = true;
             this.label65.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label65.Location = new System.Drawing.Point(12, 57);
-            this.label65.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label65.Location = new System.Drawing.Point(10, 46);
             this.label65.Name = "label65";
-            this.label65.Size = new System.Drawing.Size(93, 23);
+            this.label65.Size = new System.Drawing.Size(72, 17);
             this.label65.TabIndex = 51;
             this.label65.Text = "The Titer is";
             // 
             // txtSO
             // 
             this.txtSO.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSO.Location = new System.Drawing.Point(91, 15);
-            this.txtSO.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSO.Location = new System.Drawing.Point(78, 12);
             this.txtSO.Name = "txtSO";
-            this.txtSO.Size = new System.Drawing.Size(188, 29);
+            this.txtSO.Size = new System.Drawing.Size(162, 25);
             this.txtSO.TabIndex = 50;
             // 
             // label66
             // 
             this.label66.AutoSize = true;
             this.label66.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label66.Location = new System.Drawing.Point(12, 18);
-            this.label66.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label66.Location = new System.Drawing.Point(10, 15);
             this.label66.Name = "label66";
-            this.label66.Size = new System.Drawing.Size(81, 23);
+            this.label66.Size = new System.Drawing.Size(62, 17);
             this.label66.TabIndex = 49;
             this.label66.Text = "S.Typhi O";
             // 
@@ -1177,70 +1096,63 @@
             this.pnl3.Controls.Add(this.label44);
             this.pnl3.Controls.Add(this.txtPuscells);
             this.pnl3.Controls.Add(this.label45);
-            this.pnl3.Location = new System.Drawing.Point(8, 474);
-            this.pnl3.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl3.Location = new System.Drawing.Point(7, 385);
             this.pnl3.Name = "pnl3";
-            this.pnl3.Size = new System.Drawing.Size(763, 151);
+            this.pnl3.Size = new System.Drawing.Size(654, 123);
             this.pnl3.TabIndex = 63;
             this.pnl3.Visible = false;
             // 
             // txtOthers
             // 
             this.txtOthers.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtOthers.Location = new System.Drawing.Point(615, 95);
-            this.txtOthers.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtOthers.Location = new System.Drawing.Point(527, 77);
             this.txtOthers.Name = "txtOthers";
-            this.txtOthers.Size = new System.Drawing.Size(128, 29);
+            this.txtOthers.Size = new System.Drawing.Size(110, 25);
             this.txtOthers.TabIndex = 82;
             // 
             // label35
             // 
             this.label35.AutoSize = true;
             this.label35.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label35.Location = new System.Drawing.Point(551, 98);
-            this.label35.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label35.Location = new System.Drawing.Point(472, 80);
             this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(61, 23);
+            this.label35.Size = new System.Drawing.Size(47, 17);
             this.label35.TabIndex = 81;
             this.label35.Text = "Others";
             // 
             // txtWorms
             // 
             this.txtWorms.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtWorms.Location = new System.Drawing.Point(334, 98);
-            this.txtWorms.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtWorms.Location = new System.Drawing.Point(286, 80);
             this.txtWorms.Name = "txtWorms";
-            this.txtWorms.Size = new System.Drawing.Size(152, 29);
+            this.txtWorms.Size = new System.Drawing.Size(131, 25);
             this.txtWorms.TabIndex = 80;
             // 
             // label36
             // 
             this.label36.AutoSize = true;
             this.label36.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label36.Location = new System.Drawing.Point(262, 102);
-            this.label36.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label36.Location = new System.Drawing.Point(225, 83);
             this.label36.Name = "label36";
-            this.label36.Size = new System.Drawing.Size(63, 23);
+            this.label36.Size = new System.Drawing.Size(49, 17);
             this.label36.TabIndex = 79;
             this.label36.Text = "Worms";
             // 
             // txtOva
             // 
             this.txtOva.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtOva.Location = new System.Drawing.Point(64, 95);
-            this.txtOva.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtOva.Location = new System.Drawing.Point(55, 77);
             this.txtOva.Name = "txtOva";
-            this.txtOva.Size = new System.Drawing.Size(164, 29);
+            this.txtOva.Size = new System.Drawing.Size(141, 25);
             this.txtOva.TabIndex = 78;
             // 
             // label37
             // 
             this.label37.AutoSize = true;
             this.label37.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label37.Location = new System.Drawing.Point(10, 98);
-            this.label37.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label37.Location = new System.Drawing.Point(9, 80);
             this.label37.Name = "label37";
-            this.label37.Size = new System.Drawing.Size(40, 23);
+            this.label37.Size = new System.Drawing.Size(31, 17);
             this.label37.TabIndex = 77;
             this.label37.Text = "Ova";
             // 
@@ -1248,30 +1160,27 @@
             // 
             this.label38.AutoSize = true;
             this.label38.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label38.Location = new System.Drawing.Point(493, 22);
-            this.label38.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label38.Location = new System.Drawing.Point(423, 18);
             this.label38.Name = "label38";
-            this.label38.Size = new System.Drawing.Size(47, 23);
+            this.label38.Size = new System.Drawing.Size(35, 17);
             this.label38.TabIndex = 76;
             this.label38.Text = "/HBF";
             // 
             // txtRbcs
             // 
             this.txtRbcs.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtRbcs.Location = new System.Drawing.Point(334, 18);
-            this.txtRbcs.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtRbcs.Location = new System.Drawing.Point(286, 15);
             this.txtRbcs.Name = "txtRbcs";
-            this.txtRbcs.Size = new System.Drawing.Size(152, 29);
+            this.txtRbcs.Size = new System.Drawing.Size(131, 25);
             this.txtRbcs.TabIndex = 75;
             // 
             // label39
             // 
             this.label39.AutoSize = true;
             this.label39.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label39.Location = new System.Drawing.Point(272, 22);
-            this.label39.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label39.Location = new System.Drawing.Point(233, 18);
             this.label39.Name = "label39";
-            this.label39.Size = new System.Drawing.Size(62, 23);
+            this.label39.Size = new System.Drawing.Size(47, 17);
             this.label39.TabIndex = 74;
             this.label39.Text = "R.B.C.S";
             // 
@@ -1279,110 +1188,99 @@
             // 
             this.label40.AutoSize = true;
             this.label40.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label40.Location = new System.Drawing.Point(230, 22);
-            this.label40.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label40.Location = new System.Drawing.Point(197, 18);
             this.label40.Name = "label40";
-            this.label40.Size = new System.Drawing.Size(47, 23);
+            this.label40.Size = new System.Drawing.Size(35, 17);
             this.label40.TabIndex = 73;
             this.label40.Text = "/HBF";
             // 
             // txtCasts
             // 
             this.txtCasts.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtCasts.Location = new System.Drawing.Point(615, 57);
-            this.txtCasts.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtCasts.Location = new System.Drawing.Point(527, 46);
             this.txtCasts.Name = "txtCasts";
-            this.txtCasts.Size = new System.Drawing.Size(128, 29);
+            this.txtCasts.Size = new System.Drawing.Size(110, 25);
             this.txtCasts.TabIndex = 72;
             // 
             // label41
             // 
             this.label41.AutoSize = true;
             this.label41.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label41.Location = new System.Drawing.Point(551, 60);
-            this.label41.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label41.Location = new System.Drawing.Point(472, 49);
             this.label41.Name = "label41";
-            this.label41.Size = new System.Drawing.Size(50, 23);
+            this.label41.Size = new System.Drawing.Size(39, 17);
             this.label41.TabIndex = 71;
             this.label41.Text = "Casts";
             // 
             // txtCrystals
             // 
             this.txtCrystals.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtCrystals.Location = new System.Drawing.Point(334, 60);
-            this.txtCrystals.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtCrystals.Location = new System.Drawing.Point(286, 49);
             this.txtCrystals.Name = "txtCrystals";
-            this.txtCrystals.Size = new System.Drawing.Size(152, 29);
+            this.txtCrystals.Size = new System.Drawing.Size(131, 25);
             this.txtCrystals.TabIndex = 70;
             // 
             // label42
             // 
             this.label42.AutoSize = true;
             this.label42.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label42.Location = new System.Drawing.Point(262, 64);
-            this.label42.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label42.Location = new System.Drawing.Point(225, 52);
             this.label42.Name = "label42";
-            this.label42.Size = new System.Drawing.Size(68, 23);
+            this.label42.Size = new System.Drawing.Size(53, 17);
             this.label42.TabIndex = 69;
             this.label42.Text = "Crystals";
             // 
             // txtCast
             // 
             this.txtCast.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtCast.Location = new System.Drawing.Point(64, 57);
-            this.txtCast.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtCast.Location = new System.Drawing.Point(55, 46);
             this.txtCast.Name = "txtCast";
-            this.txtCast.Size = new System.Drawing.Size(164, 29);
+            this.txtCast.Size = new System.Drawing.Size(141, 25);
             this.txtCast.TabIndex = 68;
             // 
             // label43
             // 
             this.label43.AutoSize = true;
             this.label43.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label43.Location = new System.Drawing.Point(10, 60);
-            this.label43.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label43.Location = new System.Drawing.Point(9, 49);
             this.label43.Name = "label43";
-            this.label43.Size = new System.Drawing.Size(43, 23);
+            this.label43.Size = new System.Drawing.Size(33, 17);
             this.label43.TabIndex = 67;
             this.label43.Text = "Cast";
             // 
             // txtEpithCells
             // 
             this.txtEpithCells.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtEpithCells.Location = new System.Drawing.Point(615, 18);
-            this.txtEpithCells.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtEpithCells.Location = new System.Drawing.Point(527, 15);
             this.txtEpithCells.Name = "txtEpithCells";
-            this.txtEpithCells.Size = new System.Drawing.Size(128, 29);
+            this.txtEpithCells.Size = new System.Drawing.Size(110, 25);
             this.txtEpithCells.TabIndex = 66;
             // 
             // label44
             // 
             this.label44.AutoSize = true;
             this.label44.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label44.Location = new System.Drawing.Point(538, 22);
-            this.label44.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label44.Location = new System.Drawing.Point(461, 18);
             this.label44.Name = "label44";
-            this.label44.Size = new System.Drawing.Size(86, 23);
+            this.label44.Size = new System.Drawing.Size(66, 17);
             this.label44.TabIndex = 65;
             this.label44.Text = "Epith cells";
             // 
             // txtPuscells
             // 
             this.txtPuscells.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtPuscells.Location = new System.Drawing.Point(76, 18);
-            this.txtPuscells.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtPuscells.Location = new System.Drawing.Point(65, 15);
             this.txtPuscells.Name = "txtPuscells";
-            this.txtPuscells.Size = new System.Drawing.Size(152, 29);
+            this.txtPuscells.Size = new System.Drawing.Size(131, 25);
             this.txtPuscells.TabIndex = 64;
             // 
             // label45
             // 
             this.label45.AutoSize = true;
             this.label45.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label45.Location = new System.Drawing.Point(10, 22);
-            this.label45.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label45.Location = new System.Drawing.Point(9, 18);
             this.label45.Name = "label45";
-            this.label45.Size = new System.Drawing.Size(74, 23);
+            this.label45.Size = new System.Drawing.Size(57, 17);
             this.label45.TabIndex = 63;
             this.label45.Text = "Pus cells";
             // 
@@ -1403,150 +1301,135 @@
             this.pnl1.Controls.Add(this.label54);
             this.pnl1.Controls.Add(this.txtColor);
             this.pnl1.Controls.Add(this.label55);
-            this.pnl1.Location = new System.Drawing.Point(9, 326);
-            this.pnl1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl1.Location = new System.Drawing.Point(8, 265);
             this.pnl1.Name = "pnl1";
-            this.pnl1.Size = new System.Drawing.Size(763, 137);
+            this.pnl1.Size = new System.Drawing.Size(654, 112);
             this.pnl1.TabIndex = 71;
             this.pnl1.Visible = false;
             // 
             // txtBilePigments
             // 
             this.txtBilePigments.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtBilePigments.Location = new System.Drawing.Point(117, 86);
-            this.txtBilePigments.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtBilePigments.Location = new System.Drawing.Point(100, 70);
             this.txtBilePigments.Name = "txtBilePigments";
-            this.txtBilePigments.Size = new System.Drawing.Size(100, 29);
+            this.txtBilePigments.Size = new System.Drawing.Size(86, 25);
             this.txtBilePigments.TabIndex = 66;
             // 
             // label49
             // 
             this.label49.AutoSize = true;
             this.label49.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label49.Location = new System.Drawing.Point(10, 90);
-            this.label49.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label49.Location = new System.Drawing.Point(9, 73);
             this.label49.Name = "label49";
-            this.label49.Size = new System.Drawing.Size(113, 23);
+            this.label49.Size = new System.Drawing.Size(85, 17);
             this.label49.TabIndex = 65;
             this.label49.Text = "Bile Pigments";
             // 
             // txtProtien
             // 
             this.txtProtien.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtProtien.Location = new System.Drawing.Point(523, 48);
-            this.txtProtien.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtProtien.Location = new System.Drawing.Point(448, 39);
             this.txtProtien.Name = "txtProtien";
-            this.txtProtien.Size = new System.Drawing.Size(152, 29);
+            this.txtProtien.Size = new System.Drawing.Size(131, 25);
             this.txtProtien.TabIndex = 64;
             // 
             // label50
             // 
             this.label50.AutoSize = true;
             this.label50.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label50.Location = new System.Drawing.Point(460, 52);
-            this.label50.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label50.Location = new System.Drawing.Point(394, 42);
             this.label50.Name = "label50";
-            this.label50.Size = new System.Drawing.Size(65, 23);
+            this.label50.Size = new System.Drawing.Size(49, 17);
             this.label50.TabIndex = 63;
             this.label50.Text = "Protien";
             // 
             // txtAcetone
             // 
             this.txtAcetone.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtAcetone.Location = new System.Drawing.Point(293, 48);
-            this.txtAcetone.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtAcetone.Location = new System.Drawing.Point(251, 39);
             this.txtAcetone.Name = "txtAcetone";
-            this.txtAcetone.Size = new System.Drawing.Size(152, 29);
+            this.txtAcetone.Size = new System.Drawing.Size(131, 25);
             this.txtAcetone.TabIndex = 62;
             // 
             // label51
             // 
             this.label51.AutoSize = true;
             this.label51.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label51.Location = new System.Drawing.Point(225, 52);
-            this.label51.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label51.Location = new System.Drawing.Point(193, 42);
             this.label51.Name = "label51";
-            this.label51.Size = new System.Drawing.Size(73, 23);
+            this.label51.Size = new System.Drawing.Size(55, 17);
             this.label51.TabIndex = 61;
             this.label51.Text = "Acetone";
             // 
             // txtSugar
             // 
             this.txtSugar.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSugar.Location = new System.Drawing.Point(64, 48);
-            this.txtSugar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSugar.Location = new System.Drawing.Point(55, 39);
             this.txtSugar.Name = "txtSugar";
-            this.txtSugar.Size = new System.Drawing.Size(152, 29);
+            this.txtSugar.Size = new System.Drawing.Size(131, 25);
             this.txtSugar.TabIndex = 60;
             // 
             // label52
             // 
             this.label52.AutoSize = true;
             this.label52.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label52.Location = new System.Drawing.Point(10, 52);
-            this.label52.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label52.Location = new System.Drawing.Point(9, 42);
             this.label52.Name = "label52";
-            this.label52.Size = new System.Drawing.Size(54, 23);
+            this.label52.Size = new System.Drawing.Size(42, 17);
             this.label52.TabIndex = 59;
             this.label52.Text = "Sugar";
             // 
             // txtAlbumin
             // 
             this.txtAlbumin.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtAlbumin.Location = new System.Drawing.Point(523, 10);
-            this.txtAlbumin.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtAlbumin.Location = new System.Drawing.Point(448, 8);
             this.txtAlbumin.Name = "txtAlbumin";
-            this.txtAlbumin.Size = new System.Drawing.Size(152, 29);
+            this.txtAlbumin.Size = new System.Drawing.Size(131, 25);
             this.txtAlbumin.TabIndex = 58;
             // 
             // label53
             // 
             this.label53.AutoSize = true;
             this.label53.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label53.Location = new System.Drawing.Point(460, 14);
-            this.label53.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label53.Location = new System.Drawing.Point(394, 11);
             this.label53.Name = "label53";
-            this.label53.Size = new System.Drawing.Size(74, 23);
+            this.label53.Size = new System.Drawing.Size(55, 17);
             this.label53.TabIndex = 57;
             this.label53.Text = "Albumin";
             // 
             // txtReaction
             // 
             this.txtReaction.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtReaction.Location = new System.Drawing.Point(293, 10);
-            this.txtReaction.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtReaction.Location = new System.Drawing.Point(251, 8);
             this.txtReaction.Name = "txtReaction";
-            this.txtReaction.Size = new System.Drawing.Size(152, 29);
+            this.txtReaction.Size = new System.Drawing.Size(131, 25);
             this.txtReaction.TabIndex = 56;
             // 
             // label54
             // 
             this.label54.AutoSize = true;
             this.label54.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label54.Location = new System.Drawing.Point(225, 14);
-            this.label54.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label54.Location = new System.Drawing.Point(193, 11);
             this.label54.Name = "label54";
-            this.label54.Size = new System.Drawing.Size(76, 23);
+            this.label54.Size = new System.Drawing.Size(58, 17);
             this.label54.TabIndex = 55;
             this.label54.Text = "Reaction";
             // 
             // txtColor
             // 
             this.txtColor.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtColor.Location = new System.Drawing.Point(64, 10);
-            this.txtColor.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtColor.Location = new System.Drawing.Point(55, 8);
             this.txtColor.Name = "txtColor";
-            this.txtColor.Size = new System.Drawing.Size(152, 29);
+            this.txtColor.Size = new System.Drawing.Size(131, 25);
             this.txtColor.TabIndex = 54;
             // 
             // label55
             // 
             this.label55.AutoSize = true;
             this.label55.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label55.Location = new System.Drawing.Point(10, 14);
-            this.label55.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label55.Location = new System.Drawing.Point(9, 11);
             this.label55.Name = "label55";
-            this.label55.Size = new System.Drawing.Size(51, 23);
+            this.label55.Size = new System.Drawing.Size(40, 17);
             this.label55.TabIndex = 53;
             this.label55.Text = "Color";
             // 
@@ -1598,39 +1481,35 @@
             this.pnl_malaria.Controls.Add(this.label11);
             this.pnl_malaria.Controls.Add(this.label9);
             this.pnl_malaria.Controls.Add(this.label10);
-            this.pnl_malaria.Location = new System.Drawing.Point(8, 16);
-            this.pnl_malaria.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl_malaria.Location = new System.Drawing.Point(7, 13);
             this.pnl_malaria.Name = "pnl_malaria";
-            this.pnl_malaria.Size = new System.Drawing.Size(1031, 296);
+            this.pnl_malaria.Size = new System.Drawing.Size(884, 241);
             this.pnl_malaria.TabIndex = 88;
             this.pnl_malaria.Visible = false;
             // 
             // txtSerbatine
             // 
             this.txtSerbatine.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSerbatine.Location = new System.Drawing.Point(486, 244);
-            this.txtSerbatine.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSerbatine.Location = new System.Drawing.Point(417, 198);
             this.txtSerbatine.Name = "txtSerbatine";
-            this.txtSerbatine.Size = new System.Drawing.Size(117, 29);
+            this.txtSerbatine.Size = new System.Drawing.Size(101, 25);
             this.txtSerbatine.TabIndex = 70;
             // 
             // txtHpp
             // 
             this.txtHpp.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtHpp.Location = new System.Drawing.Point(722, 130);
-            this.txtHpp.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtHpp.Location = new System.Drawing.Point(619, 106);
             this.txtHpp.Name = "txtHpp";
-            this.txtHpp.Size = new System.Drawing.Size(241, 29);
+            this.txtHpp.Size = new System.Drawing.Size(207, 25);
             this.txtHpp.TabIndex = 37;
             // 
             // label25
             // 
             this.label25.AutoSize = true;
             this.label25.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label25.Location = new System.Drawing.Point(396, 245);
-            this.label25.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label25.Location = new System.Drawing.Point(339, 199);
             this.label25.Name = "label25";
-            this.label25.Size = new System.Drawing.Size(92, 25);
+            this.label25.Size = new System.Drawing.Size(72, 20);
             this.label25.TabIndex = 69;
             this.label25.Text = "Serbatine";
             // 
@@ -1638,39 +1517,35 @@
             // 
             this.lblMalaria.AutoSize = true;
             this.lblMalaria.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.lblMalaria.Location = new System.Drawing.Point(8, 10);
-            this.lblMalaria.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblMalaria.Location = new System.Drawing.Point(7, 8);
             this.lblMalaria.Name = "lblMalaria";
-            this.lblMalaria.Size = new System.Drawing.Size(123, 23);
+            this.lblMalaria.Size = new System.Drawing.Size(96, 17);
             this.lblMalaria.TabIndex = 14;
             this.lblMalaria.Text = "B.F. for Malaria";
             // 
             // txtRh
             // 
             this.txtRh.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtRh.Location = new System.Drawing.Point(298, 244);
-            this.txtRh.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtRh.Location = new System.Drawing.Point(255, 198);
             this.txtRh.Name = "txtRh";
-            this.txtRh.Size = new System.Drawing.Size(70, 29);
+            this.txtRh.Size = new System.Drawing.Size(61, 25);
             this.txtRh.TabIndex = 68;
             // 
             // txtBF
             // 
             this.txtBF.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtBF.Location = new System.Drawing.Point(127, 6);
-            this.txtBF.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtBF.Location = new System.Drawing.Point(109, 5);
             this.txtBF.Name = "txtBF";
-            this.txtBF.Size = new System.Drawing.Size(241, 29);
+            this.txtBF.Size = new System.Drawing.Size(207, 25);
             this.txtBF.TabIndex = 15;
             // 
             // label23
             // 
             this.label23.AutoSize = true;
             this.label23.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label23.Location = new System.Drawing.Point(257, 247);
-            this.label23.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label23.Location = new System.Drawing.Point(220, 201);
             this.label23.Name = "label23";
-            this.label23.Size = new System.Drawing.Size(36, 25);
+            this.label23.Size = new System.Drawing.Size(29, 20);
             this.label23.TabIndex = 67;
             this.label23.Text = "RH";
             // 
@@ -1678,39 +1553,35 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label1.Location = new System.Drawing.Point(8, 49);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(7, 40);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(126, 23);
+            this.label1.Size = new System.Drawing.Size(98, 17);
             this.label1.TabIndex = 16;
             this.label1.Text = "LCT for H.Pylori";
             // 
             // txtBlood
             // 
             this.txtBlood.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtBlood.Location = new System.Drawing.Point(140, 244);
-            this.txtBlood.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtBlood.Location = new System.Drawing.Point(120, 198);
             this.txtBlood.Name = "txtBlood";
-            this.txtBlood.Size = new System.Drawing.Size(112, 29);
+            this.txtBlood.Size = new System.Drawing.Size(97, 25);
             this.txtBlood.TabIndex = 66;
             // 
             // txtLCT
             // 
             this.txtLCT.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtLCT.Location = new System.Drawing.Point(127, 46);
-            this.txtLCT.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtLCT.Location = new System.Drawing.Point(109, 37);
             this.txtLCT.Name = "txtLCT";
-            this.txtLCT.Size = new System.Drawing.Size(241, 29);
+            this.txtLCT.Size = new System.Drawing.Size(207, 25);
             this.txtLCT.TabIndex = 17;
             // 
             // label21
             // 
             this.label21.AutoSize = true;
             this.label21.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label21.Location = new System.Drawing.Point(1, 245);
-            this.label21.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label21.Location = new System.Drawing.Point(1, 199);
             this.label21.Name = "label21";
-            this.label21.Size = new System.Drawing.Size(146, 25);
+            this.label21.Size = new System.Drawing.Size(115, 20);
             this.label21.TabIndex = 65;
             this.label21.Text = "Blood Grouping";
             // 
@@ -1718,59 +1589,53 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(8, 86);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Location = new System.Drawing.Point(7, 70);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(34, 28);
+            this.label2.Size = new System.Drawing.Size(27, 21);
             this.label2.TabIndex = 18;
             this.label2.Text = "нь";
             // 
             // txtHb
             // 
             this.txtHb.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtHb.Location = new System.Drawing.Point(43, 86);
-            this.txtHb.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtHb.Location = new System.Drawing.Point(37, 70);
             this.txtHb.Name = "txtHb";
-            this.txtHb.Size = new System.Drawing.Size(166, 29);
+            this.txtHb.Size = new System.Drawing.Size(143, 25);
             this.txtHb.TabIndex = 19;
             // 
             // txtHbPercent
             // 
             this.txtHbPercent.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtHbPercent.Location = new System.Drawing.Point(257, 86);
-            this.txtHbPercent.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtHbPercent.Location = new System.Drawing.Point(220, 70);
             this.txtHbPercent.Name = "txtHbPercent";
-            this.txtHbPercent.Size = new System.Drawing.Size(111, 29);
+            this.txtHbPercent.Size = new System.Drawing.Size(96, 25);
             this.txtHbPercent.TabIndex = 20;
             // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label3.Location = new System.Drawing.Point(370, 92);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Location = new System.Drawing.Point(317, 75);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(24, 23);
+            this.label3.Size = new System.Drawing.Size(19, 17);
             this.label3.TabIndex = 21;
             this.label3.Text = "%";
             // 
             // txtCreatinine
             // 
             this.txtCreatinine.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtCreatinine.Location = new System.Drawing.Point(760, 206);
-            this.txtCreatinine.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtCreatinine.Location = new System.Drawing.Point(651, 167);
             this.txtCreatinine.Name = "txtCreatinine";
-            this.txtCreatinine.Size = new System.Drawing.Size(204, 29);
+            this.txtCreatinine.Size = new System.Drawing.Size(175, 25);
             this.txtCreatinine.TabIndex = 48;
             // 
             // label4
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label4.Location = new System.Drawing.Point(398, 92);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Location = new System.Drawing.Point(341, 75);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(56, 23);
+            this.label4.Size = new System.Drawing.Size(42, 17);
             this.label4.TabIndex = 22;
             this.label4.Text = "TWBC";
             // 
@@ -1778,59 +1643,53 @@
             // 
             this.label24.AutoSize = true;
             this.label24.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label24.Location = new System.Drawing.Point(398, 171);
-            this.label24.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label24.Location = new System.Drawing.Point(341, 139);
             this.label24.Name = "label24";
-            this.label24.Size = new System.Drawing.Size(125, 23);
+            this.label24.Size = new System.Drawing.Size(96, 17);
             this.label24.TabIndex = 60;
             this.label24.Text = "Serum for HCG";
             // 
             // txtTWBC
             // 
             this.txtTWBC.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtTWBC.Location = new System.Drawing.Point(454, 89);
-            this.txtTWBC.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtTWBC.Location = new System.Drawing.Point(389, 72);
             this.txtTWBC.Name = "txtTWBC";
-            this.txtTWBC.Size = new System.Drawing.Size(135, 29);
+            this.txtTWBC.Size = new System.Drawing.Size(116, 25);
             this.txtTWBC.TabIndex = 23;
             // 
             // txtSerumHCG
             // 
             this.txtSerumHCG.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSerumHCG.Location = new System.Drawing.Point(517, 167);
-            this.txtSerumHCG.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSerumHCG.Location = new System.Drawing.Point(443, 136);
             this.txtSerumHCG.Name = "txtSerumHCG";
-            this.txtSerumHCG.Size = new System.Drawing.Size(216, 29);
+            this.txtSerumHCG.Size = new System.Drawing.Size(186, 25);
             this.txtSerumHCG.TabIndex = 53;
             // 
             // label5
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label5.Location = new System.Drawing.Point(590, 92);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label5.Location = new System.Drawing.Point(506, 75);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(66, 23);
+            this.label5.Size = new System.Drawing.Size(50, 17);
             this.label5.TabIndex = 24;
             this.label5.Text = "Co mm";
             // 
             // txtUrineHCG
             // 
             this.txtUrineHCG.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtUrineHCG.Location = new System.Drawing.Point(126, 167);
-            this.txtUrineHCG.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtUrineHCG.Location = new System.Drawing.Point(108, 136);
             this.txtUrineHCG.Name = "txtUrineHCG";
-            this.txtUrineHCG.Size = new System.Drawing.Size(242, 29);
+            this.txtUrineHCG.Size = new System.Drawing.Size(208, 25);
             this.txtUrineHCG.TabIndex = 52;
             // 
             // label6
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label6.Location = new System.Drawing.Point(673, 92);
-            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label6.Location = new System.Drawing.Point(577, 75);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(46, 23);
+            this.label6.Size = new System.Drawing.Size(36, 17);
             this.label6.TabIndex = 25;
             this.label6.Text = "E.S.R";
             // 
@@ -1838,30 +1697,27 @@
             // 
             this.label29.AutoSize = true;
             this.label29.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label29.Location = new System.Drawing.Point(1, 169);
-            this.label29.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label29.Location = new System.Drawing.Point(1, 137);
             this.label29.Name = "label29";
-            this.label29.Size = new System.Drawing.Size(129, 25);
+            this.label29.Size = new System.Drawing.Size(101, 20);
             this.label29.TabIndex = 51;
             this.label29.Text = "Urine for HCG";
             // 
             // txtEsr
             // 
             this.txtEsr.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtEsr.Location = new System.Drawing.Point(722, 89);
-            this.txtEsr.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtEsr.Location = new System.Drawing.Point(619, 72);
             this.txtEsr.Name = "txtEsr";
-            this.txtEsr.Size = new System.Drawing.Size(241, 29);
+            this.txtEsr.Size = new System.Drawing.Size(207, 25);
             this.txtEsr.TabIndex = 26;
             // 
             // label17
             // 
             this.label17.AutoSize = true;
             this.label17.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label17.Location = new System.Drawing.Point(208, 209);
-            this.label17.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label17.Location = new System.Drawing.Point(178, 170);
             this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(56, 23);
+            this.label17.Size = new System.Drawing.Size(43, 17);
             this.label17.TabIndex = 49;
             this.label17.Text = "mg/dl";
             // 
@@ -1869,10 +1725,9 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label7.Location = new System.Drawing.Point(216, 92);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label7.Location = new System.Drawing.Point(185, 75);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(41, 23);
+            this.label7.Size = new System.Drawing.Size(32, 17);
             this.label7.TabIndex = 27;
             this.label7.Text = "g/dl";
             // 
@@ -1880,10 +1735,9 @@
             // 
             this.label18.AutoSize = true;
             this.label18.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label18.Location = new System.Drawing.Point(673, 210);
-            this.label18.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label18.Location = new System.Drawing.Point(577, 171);
             this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(91, 23);
+            this.label18.Size = new System.Drawing.Size(68, 17);
             this.label18.TabIndex = 47;
             this.label18.Text = "cretatinine";
             // 
@@ -1891,10 +1745,9 @@
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label8.Location = new System.Drawing.Point(971, 92);
-            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label8.Location = new System.Drawing.Point(832, 75);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(56, 23);
+            this.label8.Size = new System.Drawing.Size(43, 17);
             this.label8.TabIndex = 28;
             this.label8.Text = "mg/dl";
             // 
@@ -1902,10 +1755,9 @@
             // 
             this.label19.AutoSize = true;
             this.label19.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label19.Location = new System.Drawing.Point(554, 209);
-            this.label19.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label19.Location = new System.Drawing.Point(475, 170);
             this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(56, 23);
+            this.label19.Size = new System.Drawing.Size(43, 17);
             this.label19.TabIndex = 46;
             this.label19.Text = "mg/dl";
             // 
@@ -1913,88 +1765,79 @@
             // 
             this.label14.AutoSize = true;
             this.label14.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(1, 130);
-            this.label14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label14.Location = new System.Drawing.Point(1, 106);
             this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(44, 25);
+            this.label14.Size = new System.Drawing.Size(35, 20);
             this.label14.TabIndex = 29;
             this.label14.Text = "RRS";
             // 
             // txtUrea
             // 
             this.txtUrea.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtUrea.Location = new System.Drawing.Point(446, 206);
-            this.txtUrea.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtUrea.Location = new System.Drawing.Point(382, 167);
             this.txtUrea.Name = "txtUrea";
-            this.txtUrea.Size = new System.Drawing.Size(101, 29);
+            this.txtUrea.Size = new System.Drawing.Size(87, 25);
             this.txtUrea.TabIndex = 45;
             // 
             // txtRss
             // 
             this.txtRss.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtRss.Location = new System.Drawing.Point(43, 128);
-            this.txtRss.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtRss.Location = new System.Drawing.Point(37, 104);
             this.txtRss.Name = "txtRss";
-            this.txtRss.Size = new System.Drawing.Size(166, 29);
+            this.txtRss.Size = new System.Drawing.Size(143, 25);
             this.txtRss.TabIndex = 30;
             // 
             // label20
             // 
             this.label20.AutoSize = true;
             this.label20.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label20.Location = new System.Drawing.Point(397, 209);
-            this.label20.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label20.Location = new System.Drawing.Point(340, 170);
             this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(46, 23);
+            this.label20.Size = new System.Drawing.Size(36, 17);
             this.label20.TabIndex = 44;
             this.label20.Text = "Urea";
             // 
             // txtRssPercent
             // 
             this.txtRssPercent.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtRssPercent.Location = new System.Drawing.Point(257, 128);
-            this.txtRssPercent.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtRssPercent.Location = new System.Drawing.Point(220, 104);
             this.txtRssPercent.Name = "txtRssPercent";
-            this.txtRssPercent.Size = new System.Drawing.Size(111, 29);
+            this.txtRssPercent.Size = new System.Drawing.Size(96, 25);
             this.txtRssPercent.TabIndex = 31;
             // 
             // txtUrineAcidAdd
             // 
             this.txtUrineAcidAdd.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtUrineAcidAdd.Location = new System.Drawing.Point(265, 206);
-            this.txtUrineAcidAdd.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtUrineAcidAdd.Location = new System.Drawing.Point(227, 167);
             this.txtUrineAcidAdd.Name = "txtUrineAcidAdd";
-            this.txtUrineAcidAdd.Size = new System.Drawing.Size(103, 29);
+            this.txtUrineAcidAdd.Size = new System.Drawing.Size(89, 25);
             this.txtUrineAcidAdd.TabIndex = 42;
             // 
             // label13
             // 
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label13.Location = new System.Drawing.Point(370, 134);
-            this.label13.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label13.Location = new System.Drawing.Point(317, 109);
             this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(24, 23);
+            this.label13.Size = new System.Drawing.Size(19, 17);
             this.label13.TabIndex = 32;
             this.label13.Text = "%";
             // 
             // txturineAcid
             // 
             this.txturineAcid.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txturineAcid.Location = new System.Drawing.Point(88, 206);
-            this.txturineAcid.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txturineAcid.Location = new System.Drawing.Point(75, 167);
             this.txturineAcid.Name = "txturineAcid";
-            this.txturineAcid.Size = new System.Drawing.Size(112, 29);
+            this.txturineAcid.Size = new System.Drawing.Size(97, 25);
             this.txturineAcid.TabIndex = 41;
             // 
             // label12
             // 
             this.label12.AutoSize = true;
             this.label12.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label12.Location = new System.Drawing.Point(398, 134);
-            this.label12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label12.Location = new System.Drawing.Point(341, 109);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(35, 23);
+            this.label12.Size = new System.Drawing.Size(27, 17);
             this.label12.TabIndex = 33;
             this.label12.Text = "FBs";
             // 
@@ -2002,30 +1845,27 @@
             // 
             this.label22.AutoSize = true;
             this.label22.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label22.Location = new System.Drawing.Point(1, 207);
-            this.label22.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label22.Location = new System.Drawing.Point(1, 168);
             this.label22.Name = "label22";
-            this.label22.Size = new System.Drawing.Size(88, 25);
+            this.label22.Size = new System.Drawing.Size(69, 20);
             this.label22.TabIndex = 40;
             this.label22.Text = "Uric Acid";
             // 
             // txtFbs
             // 
             this.txtFbs.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtFbs.Location = new System.Drawing.Point(454, 130);
-            this.txtFbs.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtFbs.Location = new System.Drawing.Point(389, 106);
             this.txtFbs.Name = "txtFbs";
-            this.txtFbs.Size = new System.Drawing.Size(135, 29);
+            this.txtFbs.Size = new System.Drawing.Size(116, 25);
             this.txtFbs.TabIndex = 34;
             // 
             // label15
             // 
             this.label15.AutoSize = true;
             this.label15.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label15.Location = new System.Drawing.Point(971, 134);
-            this.label15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label15.Location = new System.Drawing.Point(832, 109);
             this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(56, 23);
+            this.label15.Size = new System.Drawing.Size(43, 17);
             this.label15.TabIndex = 39;
             this.label15.Text = "mg/dl";
             // 
@@ -2033,10 +1873,9 @@
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label11.Location = new System.Drawing.Point(590, 134);
-            this.label11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label11.Location = new System.Drawing.Point(506, 109);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(56, 23);
+            this.label11.Size = new System.Drawing.Size(43, 17);
             this.label11.TabIndex = 35;
             this.label11.Text = "mg/dl";
             // 
@@ -2044,10 +1883,9 @@
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label9.Location = new System.Drawing.Point(216, 134);
-            this.label9.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label9.Location = new System.Drawing.Point(185, 109);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(41, 23);
+            this.label9.Size = new System.Drawing.Size(32, 17);
             this.label9.TabIndex = 38;
             this.label9.Text = "g/dl";
             // 
@@ -2055,10 +1893,9 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.label10.Location = new System.Drawing.Point(673, 134);
-            this.label10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label10.Location = new System.Drawing.Point(577, 109);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(49, 23);
+            this.label10.Size = new System.Drawing.Size(38, 17);
             this.label10.TabIndex = 36;
             this.label10.Text = "2hpp";
             // 
@@ -2068,9 +1905,8 @@
             this.panel1.Controls.Add(this.label26);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1603, 36);
+            this.panel1.Size = new System.Drawing.Size(1374, 29);
             this.panel1.TabIndex = 84;
             // 
             // label26
@@ -2078,23 +1914,22 @@
             this.label26.AutoSize = true;
             this.label26.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label26.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.label26.Location = new System.Drawing.Point(746, 5);
-            this.label26.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label26.Location = new System.Drawing.Point(639, 4);
             this.label26.Name = "label26";
-            this.label26.Size = new System.Drawing.Size(99, 28);
+            this.label26.Size = new System.Drawing.Size(79, 21);
             this.label26.TabIndex = 90;
             this.label26.Text = "الفحوصات";
             // 
             // frmTests
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.ClientSize = new System.Drawing.Size(1602, 1102);
+            this.ClientSize = new System.Drawing.Size(1373, 894);
             this.Controls.Add(this.pnl_container);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "frmTests";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmTests";
             this.Load += new System.EventHandler(this.frmTests_Load);
             this.panel2.ResumeLayout(false);

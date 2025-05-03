@@ -138,12 +138,86 @@ namespace ClinicProject2.UI
                 lbl6.Text = testName;
             }
         }
-        private void clearPanelMalaria()
+        private void clearMalariaPanel()
         {
-
+            foreach (Control control in pnl_malaria.Controls)
+            {
+                if (control is TextBox)
+                {
+                    control.Text = "";
+                }
+            }
         }
+        private void clearPnl1()
+        {
+            foreach (Control control in pnl1.Controls)
+            {
+                if (control is TextBox)
+                {
+                    control.Text = "";
+                }
+            }
+        }
+        private void clearPnl2()
+        {
+            foreach (Control control in pnl2.Controls)
+            {
+                if (control is TextBox)
+                {
+                    control.Text = "";
+                }
+            }
+        }
+        private void clearPnl3()
+        {
+            foreach (Control control in pnl3.Controls)
+            {
+                if (control is TextBox)
+                {
+                    control.Text = "";
+                }
+            }
+        }
+        private void clearPnl4()
+        {
+            foreach (Control control in pnl4.Controls)
+            {
+                if (control is TextBox)
+                {
+                    control.Text = "";
+                }
+            }
+        }
+        private void clearPnl5()
+        {
+            foreach (Control control in pnl5.Controls)
+            {
+                if (control is TextBox)
+                {
+                    control.Text = "";
+                }
+            }
+        }
+        private void clearPnl6()
+        {
+            foreach (Control control in pnl6.Controls)
+            {
+                if (control is TextBox)
+                {
+                    control.Text = "";
+                }
+            }
+        }
+
         private void clearTests()
         {
+            clearMalariaPanel();
+            clearPnl1();
+            clearPnl2();
+            clearPnl3();
+            clearPnl4();
+            clearPnl5();
+            clearPnl6();
             pnl_malaria.Visible = false;
             lbl_malaria.Visible = false;
             pnl1.Visible = false;
@@ -234,6 +308,7 @@ namespace ClinicProject2.UI
                 }
                 else
                 {
+                    
                     string strSelectedTests = string.Join("|", selectedTests);
                     result.result_type = strSelectedTests;
                     result.otherInvestigation = txtOther.Text;
@@ -288,6 +363,10 @@ namespace ClinicProject2.UI
                                     MessageBox.Show("خطأ في إدخال بيانات Malaria");
                                 }
                             }
+                            else
+                            {
+                                MessageBox.Show("Malariaقم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
                         }
                         else if (selectedTests[i] == lbl1.Text && lbl1.Visible == true)
                         {
@@ -303,6 +382,10 @@ namespace ClinicProject2.UI
                                 {
                                     MessageBox.Show("خطأ في إدخال بيانات " + lbl1.Text);
                                 }
+                            }
+                            else
+                            {
+                                MessageBox.Show($"{lbl1.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
                             }
                         }
                         else if (selectedTests[i] == lbl2.Text && lbl2.Visible == true)
@@ -320,6 +403,10 @@ namespace ClinicProject2.UI
                                     MessageBox.Show("خطأ في إدخال بيانات " + lbl2.Text);
                                 }
                             }
+                            else
+                            {
+                                MessageBox.Show($"{lbl2.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
                         }
                         else if (selectedTests[i] == lbl3.Text && lbl3.Visible == true)
                         {
@@ -335,6 +422,10 @@ namespace ClinicProject2.UI
                                 {
                                     MessageBox.Show("خطأ في إدخال بيانات " + lbl3.Text);
                                 }
+                            }
+                            else
+                            {
+                                MessageBox.Show($"{lbl3.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
                             }
                         }
                         else if (selectedTests[i] == lbl4.Text && lbl4.Visible == true)
@@ -352,6 +443,10 @@ namespace ClinicProject2.UI
                                     MessageBox.Show("خطأ في إدخال بيانات " + lbl4.Text);
                                 }
                             }
+                            else
+                            {
+                                MessageBox.Show($"{lbl4.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
                         }
                         else if (selectedTests[i] == lbl5.Text && lbl5.Visible == true)
                         {
@@ -368,6 +463,10 @@ namespace ClinicProject2.UI
                                     MessageBox.Show("خطأ في إدخال بيانات " + lbl5.Text);
                                 }
                             }
+                            else
+                            {
+                                MessageBox.Show($"{lbl5.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
                         }
                         else
                         {
@@ -383,6 +482,10 @@ namespace ClinicProject2.UI
                                 {
                                     MessageBox.Show("خطأ في إدخال بيانات " + lbl6.Text);
                                 }
+                            }
+                            else
+                            {
+                                MessageBox.Show($"{lbl6.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
                             }
                         }
                     }
