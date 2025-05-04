@@ -26,13 +26,14 @@ namespace ClinicProject2.DAL
             try
             {
                 //Writing the sql query to insert result
-                string sql = "INSERT INTO result (dea_cust_id,dea_cust_name,result_type,date,added_by) VALUES (@dea_cust_id,@dea_cust_name,@result_type,@date,@added_by); SELECT SCOPE_IDENTITY();";
+                string sql = "INSERT INTO result (dea_cust_id,dea_cust_name,result_type, other_investigation, date,added_by) VALUES (@dea_cust_id,@dea_cust_name,@result_type, @other_investigation,@date,@added_by); SELECT SCOPE_IDENTITY();";
                 //sql command to pass the value into sql query
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 //Passing the value to sql query using parameters
                 cmd.Parameters.AddWithValue("@dea_cust_id", r.dea_cust_id);
                 cmd.Parameters.AddWithValue("@dea_cust_name", r.dea_cust_name);
                 cmd.Parameters.AddWithValue("@result_type", r.result_type);
+                cmd.Parameters.AddWithValue("@other_investigation", r.otherInvestigation);
                 cmd.Parameters.AddWithValue("@date", r.date);
                 cmd.Parameters.AddWithValue("@added_by", r.added_by);
                 //Open database connection

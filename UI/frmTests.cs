@@ -308,11 +308,41 @@ namespace ClinicProject2.UI
                 }
                 else
                 {
-                    
-                    string strSelectedTests = string.Join("|", selectedTests);
-                    result.result_type = strSelectedTests;
-                    result.otherInvestigation = txtOther.Text;
-                    r = resultDAL.insertResult(result, out resultID);
+                    List<Panel> checkFilled = new List<Panel> { pnl_malaria, pnl1, pnl2, pnl3, pnl4, pnl5, pnl6};
+                    foreach (Panel panel in checkFilled)
+                    {
+                        if (panel.Visible && !isAnyTextBoxFilled(panel))
+                        {
+                            if (panel == pnl_malaria)
+                            {
+                                MessageBox.Show("Malaria قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
+                            else if (panel == pnl1)
+                            {
+                                MessageBox.Show($"{lbl1.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
+                            else if (panel == pnl2)
+                            {
+                                MessageBox.Show($"{lbl2.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
+                            else if (panel == pnl3)
+                            {
+                                MessageBox.Show($"{lbl3.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
+                            else if (panel == pnl4)
+                            {
+                                MessageBox.Show($"{lbl4.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
+                            else if (panel == pnl5)
+                            {
+                                MessageBox.Show($"{lbl5.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
+                            else
+                            {
+                                MessageBox.Show($"{lbl6.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
+                            }
+                        }
+                    }
                     bool x = false;
                     bool y = false;
                     bool z = false;
