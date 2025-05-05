@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Configuration;
+using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
@@ -62,6 +63,30 @@ namespace ClinicProject2.DAL
                 conn.Close();
             }
             return isSuccess;
+        }
+        #endregion
+        #region select result method
+        public DataTable selectResult(string resultID)
+        {
+            SqlConnection conn = new SqlConnection(myconnstrng);
+            DataTable dt = new DataTable();
+            try
+            {
+                string sql = "SELECT 'Malaria' AS TestSource, * FROM test_details_malaria WHERE result_id = @result_id UNION SELECT 'Urine General', * FROM test_details_urine WHERE ResultID = @result_id SELECT 'Stool General', * FROM test_details_stool WHERE result_id = @result_id";
+                SqlCommand cmd = new SqlCommand(sql,conn);
+                SqlDataAdapter adapter = new SqlDataAdapter(cmd);
+                conn.Open();
+                adapter.Fill(dt);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+            finally
+            {
+                conn.Close();
+            }
+            return dt;
         }
         #endregion
     }

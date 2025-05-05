@@ -286,260 +286,222 @@ namespace ClinicProject2.UI
             string username = frmLogin.loggedIn;
             userBLL u = uDAL.GetIDFromUsername(username);
             resultBLL result = new resultBLL();
+            result.dea_cust_id = dc.id;
+            result.dea_cust_name = deaCustName;
+            result.date = v;
+            result.added_by = u.id;
+            bool r = false;
+            List<string> selectedTests = new List<string>();
+            foreach (var test in clbSelected.CheckedItems)
+            {
+                selectedTests.Add(test.ToString());
+            }
             if (txtName.Text == "")
             {
                 MessageBox.Show("قم بكتابة اسم المريض, رقمه الوطني, أو رقم الهاتف");
             }
+            else if (selectedTests.Count == 0)
+            { 
+                MessageBox.Show("قم بإختيار فحص واحد على الأقل");
+            }
             else
             {
-                result.dea_cust_id = dc.id;
-                result.dea_cust_name = deaCustName;
-                result.date = v;
-                result.added_by = u.id;
-                bool r = false;
-                List<string> selectedTests = new List<string>();
-                foreach (var test in clbSelected.CheckedItems)
+                bool x = false;
+                bool y = false;
+                bool z = false;
+                bool a = false;
+                bool b = false;
+                bool c = false;
+                bool d = false;
+                int counter = 0;
+                for (int i = 0; i < selectedTests.Count; i++)
                 {
-                    selectedTests.Add(test.ToString());
-                }
-                if (selectedTests.Count == 0)
-                {
-                    MessageBox.Show("قم بإختيار فحص واحد على الأقل");
-                }
-                else
-                {
-                    List<Panel> checkFilled = new List<Panel> { pnl_malaria, pnl1, pnl2, pnl3, pnl4, pnl5, pnl6};
-                    foreach (Panel panel in checkFilled)
+                    if (selectedTests[i] == "Malaria")
                     {
-                        if (panel.Visible && !isAnyTextBoxFilled(panel))
+                        bool check = isAnyTextBoxFilled(pnl_malaria);
+                        if (check)
                         {
-                            if (panel == pnl_malaria)
+                            testDetailsMalariaBLL m = new testDetailsMalariaBLL();
+                            m.result_id = resultID;
+                            m.dea_cust_id = dc.id;
+                            m.dea_cust_name = deaCustName;
+                            m.BFMalaria = txtBF.Text;
+                            m.LCTHPylori = txtLCT.Text;
+                            m.hb = txtHb.Text;
+                            m.hbPercent = txtHbPercent.Text;
+                            m.twbc = txtTWBC.Text;
+                            m.esr = txtEsr.Text;
+                            m.rrs = txtRss.Text;
+                            m.rrsPercent = txtRssPercent.Text;
+                            m.fbs = txtFbs.Text;
+                            m.hpp = txtHpp.Text;
+                            m.urineforHCG = txtUrineHCG.Text;
+                            m.serumforHCG = txtSerumHCG.Text;
+                            m.uricAcid = txturineAcid.Text;
+                            m.uricAcidAdd = txtUrineAcidAdd.Text;
+                            m.urea = txtUrea.Text;
+                            m.cretatinine = txtCreatinine.Text;
+                            m.bloodGrouping = txtBlood.Text;
+                            m.rh = txtRh.Text;
+                            m.serbatine = txtSerbatine.Text;
+                            m.date = v;
+                            m.added_by = u.id;
+                            x = malariaDAL.insertMalaria(m);
+                            if (x)
                             {
-                                MessageBox.Show("Malaria قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                            else if (panel == pnl1)
-                            {
-                                MessageBox.Show($"{lbl1.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                            else if (panel == pnl2)
-                            {
-                                MessageBox.Show($"{lbl2.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                            else if (panel == pnl3)
-                            {
-                                MessageBox.Show($"{lbl3.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                            else if (panel == pnl4)
-                            {
-                                MessageBox.Show($"{lbl4.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                            else if (panel == pnl5)
-                            {
-                                MessageBox.Show($"{lbl5.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
+                                counter++;
                             }
                             else
                             {
-                                MessageBox.Show($"{lbl6.Text} قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                        }
-                    }
-                    bool x = false;
-                    bool y = false;
-                    bool z = false;
-                    bool a = false;
-                    bool b = false;
-                    bool c = false;
-                    bool d = false;
-                    int counter = 0;
-                    for (int i = 0; i < selectedTests.Count; i++)
-                    {
-                        if (selectedTests[i] == "Malaria")
-                        {
-                            bool check = isAnyTextBoxFilled(pnl_malaria);
-                            if (check)
-                            {
-                                testDetailsMalariaBLL m = new testDetailsMalariaBLL();
-                                m.result_id = resultID;
-                                m.dea_cust_id = dc.id;
-                                m.dea_cust_name = deaCustName;
-                                m.BFMalaria = txtBF.Text;
-                                m.LCTHPylori = txtLCT.Text;
-                                m.hb = txtHb.Text;
-                                m.hbPercent = txtHbPercent.Text;
-                                m.twbc = txtTWBC.Text;
-                                m.esr = txtEsr.Text;
-                                m.rrs = txtRss.Text;
-                                m.rrsPercent = txtRssPercent.Text;
-                                m.fbs = txtFbs.Text;
-                                m.hpp = txtHpp.Text;
-                                m.urineforHCG = txtUrineHCG.Text;
-                                m.serumforHCG = txtSerumHCG.Text;
-                                m.uricAcid = txturineAcid.Text;
-                                m.uricAcidAdd = txtUrineAcidAdd.Text;
-                                m.urea = txtUrea.Text;
-                                m.cretatinine = txtCreatinine.Text;
-                                m.bloodGrouping = txtBlood.Text;
-                                m.rh = txtRh.Text;
-                                m.serbatine = txtSerbatine.Text;
-                                m.date = v;
-                                m.added_by = u.id;
-                                x = malariaDAL.insertMalaria(m);
-                                if (x)
-                                {
-                                    counter++;
-                                }
-                                else
-                                {
-                                    MessageBox.Show("خطأ في إدخال بيانات Malaria");
-                                }
-                            }
-                            else
-                            {
-                                MessageBox.Show("Malariaقم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                        }
-                        else if (selectedTests[i] == lbl1.Text && lbl1.Visible == true)
-                        {
-                            bool check = isAnyTextBoxFilled(pnl1);
-                            if (check)
-                            {
-                                y = fPanel(u.id, dc.id, deaCustName, lbl1.Text, v);
-                                if (y)
-                                {
-                                    counter++;
-                                }
-                                else
-                                {
-                                    MessageBox.Show("خطأ في إدخال بيانات " + lbl1.Text);
-                                }
-                            }
-                            else
-                            {
-                                MessageBox.Show($"{lbl1.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                        }
-                        else if (selectedTests[i] == lbl2.Text && lbl2.Visible == true)
-                        {
-                            bool check = isAnyTextBoxFilled(pnl2);
-                            if (check)
-                            {
-                                z = sPanel(u.id, dc.id, deaCustName, lbl2.Text, v);
-                                if (z)
-                                {
-                                    counter++;
-                                }
-                                else
-                                {
-                                    MessageBox.Show("خطأ في إدخال بيانات " + lbl2.Text);
-                                }
-                            }
-                            else
-                            {
-                                MessageBox.Show($"{lbl2.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                        }
-                        else if (selectedTests[i] == lbl3.Text && lbl3.Visible == true)
-                        {
-                            bool check = isAnyTextBoxFilled(pnl3);
-                            if (check)
-                            {
-                                a = tPanel(u.id, dc.id, deaCustName, lbl3.Text, v);
-                                if (a)
-                                {
-                                    counter++;
-                                }
-                                else
-                                {
-                                    MessageBox.Show("خطأ في إدخال بيانات " + lbl3.Text);
-                                }
-                            }
-                            else
-                            {
-                                MessageBox.Show($"{lbl3.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                        }
-                        else if (selectedTests[i] == lbl4.Text && lbl4.Visible == true)
-                        {
-                            bool check = isAnyTextBoxFilled(pnl4);
-                            if (check)
-                            {
-                                b = foPanel(u.id, dc.id, deaCustName, lbl4.Text, v);
-                                if (b)
-                                {
-                                    counter++;
-                                }
-                                else
-                                {
-                                    MessageBox.Show("خطأ في إدخال بيانات " + lbl4.Text);
-                                }
-                            }
-                            else
-                            {
-                                MessageBox.Show($"{lbl4.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                            }
-                        }
-                        else if (selectedTests[i] == lbl5.Text && lbl5.Visible == true)
-                        {
-                            bool check = isAnyTextBoxFilled(pnl5);
-                            if (check)
-                            {
-                                c = fiPanel(u.id, dc.id, deaCustName, lbl5.Text, v);
-                                if (c)
-                                {
-                                    counter++;
-                                }
-                                else
-                                {
-                                    MessageBox.Show("خطأ في إدخال بيانات " + lbl5.Text);
-                                }
-                            }
-                            else
-                            {
-                                MessageBox.Show($"{lbl5.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                                MessageBox.Show("خطأ في إدخال بيانات Malaria");
                             }
                         }
                         else
                         {
-                            bool check = isAnyTextBoxFilled(pnl6);
-                            if (check)
+                            MessageBox.Show("Malariaقم بملء خانة واحدة على الأقل في لوحة الـ");
+                        }
+                    }
+                    else if (selectedTests[i] == lbl1.Text && lbl1.Visible == true)
+                    {
+                        bool check = isAnyTextBoxFilled(pnl1);
+                        if (check)
+                        {
+                            y = fPanel(u.id, dc.id, deaCustName, lbl1.Text, v);
+                            if (y)
                             {
-                                d = siPanel(u.id, dc.id, deaCustName, lbl6.Text, v);
-                                if (d)
-                                {
-                                    counter++;
-                                }
-                                else
-                                {
-                                    MessageBox.Show("خطأ في إدخال بيانات " + lbl6.Text);
-                                }
+                                counter++;
                             }
                             else
                             {
-                                MessageBox.Show($"{lbl6.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl1.Text);
                             }
                         }
-                    }
-                    if (counter == selectedTests.Count)
-                    {
-                        MessageBox.Show("تم إدخال البيانات بنجاح");
-                        for (int i = 0; i < clbSelected.Items.Count; i++)
+                        else
                         {
-                            clbSelected.SetItemChecked(i, false);
+                            MessageBox.Show($"{lbl1.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
                         }
-                        txtSearch.Text = "";
-                        clearTests();
-                        txtName.Text = "";
-                        txtEmail.Text = "";
-                        txtContact.Text = "";
-                        txtAddress.Text = "";
+                    }
+                    else if (selectedTests[i] == lbl2.Text && lbl2.Visible == true)
+                    {
+                        bool check = isAnyTextBoxFilled(pnl2);
+                        if (check)
+                        {
+                            z = sPanel(u.id, dc.id, deaCustName, lbl2.Text, v);
+                            if (z)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl2.Text);
+                            }
+                        }
+                        else
+                        {
+                            MessageBox.Show($"{lbl2.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                        }
+                    }
+                    else if (selectedTests[i] == lbl3.Text && lbl3.Visible == true)
+                    {
+                        bool check = isAnyTextBoxFilled(pnl3);
+                        if (check)
+                        {
+                            a = tPanel(u.id, dc.id, deaCustName, lbl3.Text, v);
+                            if (a)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl3.Text);
+                            }
+                        }
+                        else
+                        {
+                            MessageBox.Show($"{lbl3.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                        }
+                    }
+                    else if (selectedTests[i] == lbl4.Text && lbl4.Visible == true)
+                    {
+                        bool check = isAnyTextBoxFilled(pnl4);
+                        if (check)
+                        {
+                            b = foPanel(u.id, dc.id, deaCustName, lbl4.Text, v);
+                            if (b)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl4.Text);
+                            }
+                        }
+                        else
+                        {
+                            MessageBox.Show($"{lbl4.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                        }
+                    }
+                    else if (selectedTests[i] == lbl5.Text && lbl5.Visible == true)
+                    {
+                        bool check = isAnyTextBoxFilled(pnl5);
+                        if (check)
+                        {
+                            c = fiPanel(u.id, dc.id, deaCustName, lbl5.Text, v);
+                            if (c)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl5.Text);
+                            }
+                        }
+                        else
+                        {
+                            MessageBox.Show($"{lbl5.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                        }
                     }
                     else
                     {
-                        MessageBox.Show("خطأ في إدخال جميع البيانات");
+                        bool check = isAnyTextBoxFilled(pnl6);
+                        if (check)
+                        {
+                            d = siPanel(u.id, dc.id, deaCustName, lbl6.Text, v);
+                            if (d)
+                            {
+                                counter++;
+                            }
+                            else
+                            {
+                                MessageBox.Show("خطأ في إدخال بيانات " + lbl6.Text);
+                            }
+                        }
+                        else
+                        {
+                            MessageBox.Show($"{lbl6.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
+                        }
                     }
                 }
+                if (counter == selectedTests.Count)
+                {
+                    MessageBox.Show("تم إدخال البيانات بنجاح");
+                    for (int i = 0; i < clbSelected.Items.Count; i++)
+                    {
+                        clbSelected.SetItemChecked(i, false);
+                    }
+                    txtSearch.Text = "";
+                    clearTests();
+                    txtName.Text = "";
+                    txtEmail.Text = "";
+                    txtContact.Text = "";
+                    txtAddress.Text = "";
+                }
+                else
+                {
+                    MessageBox.Show("خطأ في إدخال جميع البيانات");
+                }
             }
-        }
+            }
         private bool fPanel (int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
