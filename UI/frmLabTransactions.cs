@@ -17,10 +17,12 @@ namespace ClinicProject2.UI
         {
             InitializeComponent();
         }
-        resultDAL resultDAL = new resultDAL();
+        resultDAL rDAL = new resultDAL();
         private void txtSearch_TextChanged(object sender, EventArgs e)
         {
-            DataTable dt = 
+            DataRow dr = rDAL.selectResult(txtSearch.Text);
+            dgvTransactions.Rows.Clear();
+            dgvTransactions.DataSource = dr;
         }
     }
 }

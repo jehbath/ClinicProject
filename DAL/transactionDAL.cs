@@ -108,9 +108,10 @@ namespace Billing_Management.DAL
             try
             {
                 //Write the sql query based on transaction type
-                string sql = "SELECT * FROM tbl_transactions WHERE type='"+type+"'";
+                string sql = "SELECT * FROM tbl_transactions WHERE type = @type";
                 //sql command to execute the query
                 SqlCommand cmd = new SqlCommand(sql, conn);
+                cmd.Parameters.AddWithValue("@type", type);
                 //Passing the value using adapter which is used to hold data
                 SqlDataAdapter adapter = new SqlDataAdapter(cmd);
                 //Open the connection 
