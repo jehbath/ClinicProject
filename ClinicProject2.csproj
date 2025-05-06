@@ -88,7 +88,6 @@
     <Compile Include="DAL\categoriesDAL.cs" />
     <Compile Include="DAL\DeaCustDAL.cs" />
     <Compile Include="DAL\depositMicroscopicDAL.cs" />
-    <Compile Include="DAL\DGVPrinter.cs" />
     <Compile Include="DAL\entericaBrucellaDAL.cs" />
     <Compile Include="DAL\loginDAL.cs" />
     <Compile Include="DAL\malariaDAL.cs" />

@@ -66,20 +66,18 @@ namespace ClinicProject2.DAL
         }
         #endregion
         #region select result method
-        public DataRow selectResult(string resultID)
+        public DataTable selectResult(int resultID)
         {
             SqlConnection conn = new SqlConnection(myconnstrng);
             DataTable dt = new DataTable();
-            DataRow dr = null;
             try
             {
-                string sql = "SELECT * FROM test_details_stool WHERE result_id = @result_id";
+                string sql = "SELECT * FROM test_details_result WHERE result_id = @result_id";
                 SqlCommand cmd = new SqlCommand(sql,conn);
                 cmd.Parameters.AddWithValue("@result_id", resultID);
                 SqlDataAdapter adapter = new SqlDataAdapter(cmd);
                 conn.Open();
                 adapter.Fill(dt);
-                dr = dt.Rows[0];
             }
             catch (Exception ex)
             {
@@ -89,7 +87,39 @@ namespace ClinicProject2.DAL
             {
                 conn.Close();
             }
-            return dr;
+            return dt;
+        }
+        #endregion
+        #region select all method 
+        public DataTable selectAll (int resultID)
+        {
+            /*Malaria
+Urine General
+Stool General
+Deposit Examination
+Microscopic Examination
+Widal Test for Enterica
+Widal Test for Brucella*/
+            SqlConnection conn = new SqlConnection(myconnstrng);
+            DataTable dt = new DataTable();
+            try
+            {
+                string sql = "SELECT * FROM test_details_result WHERE result_id = @result_id";
+                SqlCommand cmd = new SqlCommand(sql, conn);
+                cmd.Parameters.AddWithValue("@result_id", resultID);
+                SqlDataAdapter adapter = new SqlDataAdapter(cmd);
+                conn.Open();
+                adapter.Fill(dt);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+            finally
+            {
+                conn.Close();
+            }
+            return dt;
         }
         #endregion
     }

@@ -57,6 +57,7 @@
             this.cmbTransactionType.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.cmbTransactionType.FormattingEnabled = true;
             this.cmbTransactionType.Items.AddRange(new object[] {
+            "الكل",
             "Malaria",
             "Urine General",
             "Stool General",

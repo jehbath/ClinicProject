@@ -20,9 +20,20 @@ namespace ClinicProject2.UI
         resultDAL rDAL = new resultDAL();
         private void txtSearch_TextChanged(object sender, EventArgs e)
         {
-            DataRow dr = rDAL.selectResult(txtSearch.Text);
-            dgvTransactions.Rows.Clear();
-            dgvTransactions.DataSource = dr;
+            if (txtSearch.Text == "")
+            {
+                dgvTransactions.Rows.Clear();
+            }
+            else
+            {
+                if (cmbTransactionType.SelectedItem == "الكل")
+                {
+                    //s
+                }
+                else
+                {
+                }
+            }
         }
     }
 }
