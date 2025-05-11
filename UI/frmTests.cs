@@ -276,8 +276,7 @@ namespace ClinicProject2.UI
         depositMicroscopicDAL depositMicroscopicDAL = new depositMicroscopicDAL();
         entericaBrucellaDAL entericaBrucellaDAL = new entericaBrucellaDAL();
         resultDAL resultDAL = new resultDAL();
-
-        int resultID = 0;
+        int resultID;
         private void button1_Click_1(object sender, EventArgs e)
         {
             string v = DateTime.Now.ToString("dd/MM/yyyy HH:mm tt");
@@ -301,25 +300,68 @@ namespace ClinicProject2.UI
                 MessageBox.Show("قم بكتابة اسم المريض, رقمه الوطني, أو رقم الهاتف");
             }
             else if (selectedTests.Count == 0)
-            { 
+            {
                 MessageBox.Show("قم بإختيار فحص واحد على الأقل");
+            }
+            else if (rdOther.Checked && txtOther.Text == "")
+            {
+                MessageBox.Show("Other investigationقم بتعبئة خانة الـ");
             }
             else
             {
-                bool x = false;
-                bool y = false;
-                bool z = false;
-                bool a = false;
-                bool b = false;
-                bool c = false;
-                bool d = false;
-                int counter = 0;
-                for (int i = 0; i < selectedTests.Count; i++)
+                bool check = false;
+                for (int i =0; i < selectedTests.Count; i++)
                 {
                     if (selectedTests[i] == "Malaria")
                     {
-                        bool check = isAnyTextBoxFilled(pnl_malaria);
-                        if (check)
+                        check = isAnyTextBoxFilled(pnl_malaria);
+                    }
+                    else if (selectedTests[i] == lbl1.Text && lbl1.Visible == true)
+                    {
+                        check = isAnyTextBoxFilled(pnl1);
+                    }
+                    else if (selectedTests[i] == lbl2.Text && lbl2.Visible == true)
+                    {
+                        check = isAnyTextBoxFilled(pnl2);
+                    }
+                    else if (selectedTests[i] == lbl3.Text && lbl3.Visible == true)
+                    {
+                        check = isAnyTextBoxFilled(pnl3);
+                    }
+                    else if (selectedTests[i] == lbl4.Text && lbl4.Visible == true)
+                    {
+                        check = isAnyTextBoxFilled(pnl4);
+                    }
+                    else if (selectedTests[i] == lbl5.Text && lbl5.Visible == true)
+                    {
+                        check = isAnyTextBoxFilled(pnl5);
+                    }
+                    else if (selectedTests[i] == lbl6.Text && lbl6.Visible == true)
+                    {
+                        check = isAnyTextBoxFilled(pnl6);
+                    }
+                }
+                if (!check)
+                {
+                    MessageBox.Show("قم بملء خانة واحدة على الأقل في اللوحات الظاهرة");
+                    return;
+                }
+                else
+                {
+                    result.otherInvestigation = txtOther.Text;
+                    result.result_type = string.Join("|", selectedTests);
+                    r = resultDAL.insertResult(result, out resultID);
+                    bool x = false;
+                    bool y = false;
+                    bool z = false;
+                    bool a = false;
+                    bool b = false;
+                    bool c = false;
+                    bool d = false;
+                    int counter = 0;
+                    for (int i = 0; i < selectedTests.Count; i++)
+                    {
+                        if (selectedTests[i] == "Malaria")
                         {
                             testDetailsMalariaBLL m = new testDetailsMalariaBLL();
                             m.result_id = resultID;
@@ -356,15 +398,7 @@ namespace ClinicProject2.UI
                                 MessageBox.Show("خطأ في إدخال بيانات Malaria");
                             }
                         }
-                        else
-                        {
-                            MessageBox.Show("Malariaقم بملء خانة واحدة على الأقل في لوحة الـ");
-                        }
-                    }
-                    else if (selectedTests[i] == lbl1.Text && lbl1.Visible == true)
-                    {
-                        bool check = isAnyTextBoxFilled(pnl1);
-                        if (check)
+                        else if (selectedTests[i] == lbl1.Text && lbl1.Visible == true)
                         {
                             y = fPanel(u.id, dc.id, deaCustName, lbl1.Text, v);
                             if (y)
@@ -376,15 +410,7 @@ namespace ClinicProject2.UI
                                 MessageBox.Show("خطأ في إدخال بيانات " + lbl1.Text);
                             }
                         }
-                        else
-                        {
-                            MessageBox.Show($"{lbl1.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                        }
-                    }
-                    else if (selectedTests[i] == lbl2.Text && lbl2.Visible == true)
-                    {
-                        bool check = isAnyTextBoxFilled(pnl2);
-                        if (check)
+                        else if (selectedTests[i] == lbl2.Text && lbl2.Visible == true)
                         {
                             z = sPanel(u.id, dc.id, deaCustName, lbl2.Text, v);
                             if (z)
@@ -396,15 +422,7 @@ namespace ClinicProject2.UI
                                 MessageBox.Show("خطأ في إدخال بيانات " + lbl2.Text);
                             }
                         }
-                        else
-                        {
-                            MessageBox.Show($"{lbl2.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                        }
-                    }
-                    else if (selectedTests[i] == lbl3.Text && lbl3.Visible == true)
-                    {
-                        bool check = isAnyTextBoxFilled(pnl3);
-                        if (check)
+                        else if (selectedTests[i] == lbl3.Text && lbl3.Visible == true)
                         {
                             a = tPanel(u.id, dc.id, deaCustName, lbl3.Text, v);
                             if (a)
@@ -416,16 +434,9 @@ namespace ClinicProject2.UI
                                 MessageBox.Show("خطأ في إدخال بيانات " + lbl3.Text);
                             }
                         }
-                        else
+                        else if (selectedTests[i] == lbl4.Text && lbl4.Visible == true)
                         {
-                            MessageBox.Show($"{lbl3.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                        }
-                    }
-                    else if (selectedTests[i] == lbl4.Text && lbl4.Visible == true)
-                    {
-                        bool check = isAnyTextBoxFilled(pnl4);
-                        if (check)
-                        {
+
                             b = foPanel(u.id, dc.id, deaCustName, lbl4.Text, v);
                             if (b)
                             {
@@ -436,15 +447,7 @@ namespace ClinicProject2.UI
                                 MessageBox.Show("خطأ في إدخال بيانات " + lbl4.Text);
                             }
                         }
-                        else
-                        {
-                            MessageBox.Show($"{lbl4.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                        }
-                    }
-                    else if (selectedTests[i] == lbl5.Text && lbl5.Visible == true)
-                    {
-                        bool check = isAnyTextBoxFilled(pnl5);
-                        if (check)
+                        else if (selectedTests[i] == lbl5.Text && lbl5.Visible == true)
                         {
                             c = fiPanel(u.id, dc.id, deaCustName, lbl5.Text, v);
                             if (c)
@@ -456,15 +459,7 @@ namespace ClinicProject2.UI
                                 MessageBox.Show("خطأ في إدخال بيانات " + lbl5.Text);
                             }
                         }
-                        else
-                        {
-                            MessageBox.Show($"{lbl5.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                        }
-                    }
-                    else
-                    {
-                        bool check = isAnyTextBoxFilled(pnl6);
-                        if (check)
+                        else if (selectedTests[i] == lbl6.Text && lbl6.Visible == true)
                         {
                             d = siPanel(u.id, dc.id, deaCustName, lbl6.Text, v);
                             if (d)
@@ -476,33 +471,29 @@ namespace ClinicProject2.UI
                                 MessageBox.Show("خطأ في إدخال بيانات " + lbl6.Text);
                             }
                         }
-                        else
-                        {
-                            MessageBox.Show($"{lbl6.Text}قم بملء خانة واحدة على الأقل في لوحة الـ");
-                        }
                     }
-                }
-                if (counter == selectedTests.Count)
-                {
-                    MessageBox.Show("تم إدخال البيانات بنجاح");
-                    for (int i = 0; i < clbSelected.Items.Count; i++)
+                    if (counter == selectedTests.Count)
                     {
-                        clbSelected.SetItemChecked(i, false);
+                        MessageBox.Show("تم إدخال البيانات بنجاح");
+                        for (int i = 0; i < clbSelected.Items.Count; i++)
+                        {
+                            clbSelected.SetItemChecked(i, false);
+                        }
+                        txtSearch.Text = "";
+                        clearTests();
+                        txtName.Text = "";
+                        txtEmail.Text = "";
+                        txtContact.Text = "";
+                        txtAddress.Text = "";
                     }
-                    txtSearch.Text = "";
-                    clearTests();
-                    txtName.Text = "";
-                    txtEmail.Text = "";
-                    txtContact.Text = "";
-                    txtAddress.Text = "";
-                }
-                else
-                {
-                    MessageBox.Show("خطأ في إدخال جميع البيانات");
+                    else
+                    {
+                        MessageBox.Show("خطأ في إدخال جميع البيانات");
+                    }
                 }
             }
-            }
-        private bool fPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        }
+        private bool fPanel(int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
             testDetailsUrineBLL u = new testDetailsUrineBLL();
@@ -526,7 +517,7 @@ namespace ClinicProject2.UI
                 isSuccess = urineStoolDAL.insertStool(u);
             return isSuccess;
         }
-        private bool sPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        private bool sPanel(int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
             testDetailsUrineBLL u = new testDetailsUrineBLL();
@@ -550,7 +541,7 @@ namespace ClinicProject2.UI
                 isSuccess = urineStoolDAL.insertStool(u);
             return isSuccess;
         }
-        private bool tPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        private bool tPanel(int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
             testDetailDepositBLL d = new testDetailDepositBLL();
@@ -576,7 +567,7 @@ namespace ClinicProject2.UI
                 isSuccess = depositMicroscopicDAL.insertMicroscopic(d);
             return isSuccess;
         }
-        private bool foPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        private bool foPanel(int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
             testDetailDepositBLL d = new testDetailDepositBLL();
@@ -602,7 +593,7 @@ namespace ClinicProject2.UI
                 isSuccess = depositMicroscopicDAL.insertMicroscopic(d);
             return isSuccess;
         }
-        private bool fiPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        private bool fiPanel(int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
             testDetailEntericaBLL e = new testDetailEntericaBLL();
@@ -621,7 +612,8 @@ namespace ClinicProject2.UI
             else
                 isSuccess = entericaBrucellaDAL.insertBrucella(e);
             return isSuccess;
-        }private bool siPanel (int userID, int deaCustID, string deaCustName, string label, string date)
+        }
+        private bool siPanel(int userID, int deaCustID, string deaCustName, string label, string date)
         {
             bool isSuccess = false;
             testDetailEntericaBLL e = new testDetailEntericaBLL();
@@ -641,9 +633,9 @@ namespace ClinicProject2.UI
                 isSuccess = entericaBrucellaDAL.insertBrucella(e);
             return isSuccess;
         }
-        private bool isAnyTextBoxFilled (Panel panel)
+        private bool isAnyTextBoxFilled(Panel panel)
         {
-            
+
             foreach (Control control in panel.Controls)
             {
                 if (control is TextBox && !String.IsNullOrEmpty(control.Text))

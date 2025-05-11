@@ -54,10 +54,9 @@
             this.lblLoggedInUser7.AutoSize = true;
             this.lblLoggedInUser7.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.lblLoggedInUser7.ForeColor = System.Drawing.Color.ForestGreen;
-            this.lblLoggedInUser7.Location = new System.Drawing.Point(52, 30);
-            this.lblLoggedInUser7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblLoggedInUser7.Location = new System.Drawing.Point(45, 24);
             this.lblLoggedInUser7.Name = "lblLoggedInUser7";
-            this.lblLoggedInUser7.Size = new System.Drawing.Size(55, 23);
+            this.lblLoggedInUser7.Size = new System.Drawing.Size(43, 17);
             this.lblLoggedInUser7.TabIndex = 26;
             this.lblLoggedInUser7.Text = "label4";
             // 
@@ -65,39 +64,35 @@
             // 
             this.lblLoggedInUser1.AutoSize = true;
             this.lblLoggedInUser1.ForeColor = System.Drawing.Color.ForestGreen;
-            this.lblLoggedInUser1.Location = new System.Drawing.Point(52, 12);
-            this.lblLoggedInUser1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblLoggedInUser1.Location = new System.Drawing.Point(45, 10);
             this.lblLoggedInUser1.Name = "lblLoggedInUser1";
-            this.lblLoggedInUser1.Size = new System.Drawing.Size(0, 17);
+            this.lblLoggedInUser1.Size = new System.Drawing.Size(0, 13);
             this.lblLoggedInUser1.TabIndex = 25;
             // 
             // lblLoggedInUser3
             // 
             this.lblLoggedInUser3.AutoSize = true;
             this.lblLoggedInUser3.ForeColor = System.Drawing.Color.ForestGreen;
-            this.lblLoggedInUser3.Location = new System.Drawing.Point(52, 12);
-            this.lblLoggedInUser3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblLoggedInUser3.Location = new System.Drawing.Point(45, 10);
             this.lblLoggedInUser3.Name = "lblLoggedInUser3";
-            this.lblLoggedInUser3.Size = new System.Drawing.Size(0, 17);
+            this.lblLoggedInUser3.Size = new System.Drawing.Size(0, 13);
             this.lblLoggedInUser3.TabIndex = 24;
             // 
             // lblLoggedInUser2
             // 
             this.lblLoggedInUser2.AutoSize = true;
-            this.lblLoggedInUser2.Location = new System.Drawing.Point(52, 12);
-            this.lblLoggedInUser2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblLoggedInUser2.Location = new System.Drawing.Point(45, 10);
             this.lblLoggedInUser2.Name = "lblLoggedInUser2";
-            this.lblLoggedInUser2.Size = new System.Drawing.Size(0, 17);
+            this.lblLoggedInUser2.Size = new System.Drawing.Size(0, 13);
             this.lblLoggedInUser2.TabIndex = 23;
             // 
             // lblLName
             // 
             this.lblLName.AutoSize = true;
             this.lblLName.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold);
-            this.lblLName.Location = new System.Drawing.Point(582, 273);
-            this.lblLName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblLName.Location = new System.Drawing.Point(499, 222);
             this.lblLName.Name = "lblLName";
-            this.lblLName.Size = new System.Drawing.Size(87, 32);
+            this.lblLName.Size = new System.Drawing.Size(69, 25);
             this.lblLName.TabIndex = 22;
             this.lblLName.Text = "STORE";
             // 
@@ -105,10 +100,9 @@
             // 
             this.lblFName.AutoSize = true;
             this.lblFName.Font = new System.Drawing.Font("Segoe UI", 14.25F);
-            this.lblFName.Location = new System.Drawing.Point(541, 273);
-            this.lblFName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblFName.Location = new System.Drawing.Point(464, 222);
             this.lblFName.Name = "lblFName";
-            this.lblFName.Size = new System.Drawing.Size(60, 32);
+            this.lblFName.Size = new System.Drawing.Size(49, 25);
             this.lblFName.TabIndex = 21;
             this.lblFName.Text = "ANY";
             // 
@@ -117,10 +111,9 @@
             this.lblSHead.AutoSize = true;
             this.lblSHead.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
             this.lblSHead.ForeColor = System.Drawing.Color.ForestGreen;
-            this.lblSHead.Location = new System.Drawing.Point(451, 300);
-            this.lblSHead.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblSHead.Location = new System.Drawing.Point(387, 244);
             this.lblSHead.Name = "lblSHead";
-            this.lblSHead.Size = new System.Drawing.Size(343, 28);
+            this.lblSHead.Size = new System.Drawing.Size(278, 21);
             this.lblSHead.TabIndex = 20;
             this.lblSHead.Text = "Billing and Inventory Management";
             // 
@@ -128,10 +121,9 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.label2.Location = new System.Drawing.Point(12, 28);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Location = new System.Drawing.Point(10, 23);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(55, 23);
+            this.label2.Size = new System.Drawing.Size(43, 17);
             this.label2.TabIndex = 18;
             this.label2.Text = "User :";
             // 
@@ -140,10 +132,9 @@
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
             this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(5, 4);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Location = new System.Drawing.Point(4, 3);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(131, 23);
+            this.label3.Size = new System.Drawing.Size(101, 17);
             this.label3.TabIndex = 11;
             this.label3.Text = "Developed by :";
             // 
@@ -152,10 +143,9 @@
             this.lblFooter.AutoSize = true;
             this.lblFooter.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold);
             this.lblFooter.ForeColor = System.Drawing.Color.White;
-            this.lblFooter.Location = new System.Drawing.Point(104, 5);
-            this.lblFooter.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblFooter.Location = new System.Drawing.Point(89, 4);
             this.lblFooter.Name = "lblFooter";
-            this.lblFooter.Size = new System.Drawing.Size(107, 20);
+            this.lblFooter.Size = new System.Drawing.Size(89, 16);
             this.lblFooter.TabIndex = 0;
             this.lblFooter.Text = "therealsnoo";
             // 
@@ -165,10 +155,9 @@
             this.pnlFooter.Controls.Add(this.label3);
             this.pnlFooter.Controls.Add(this.lblFooter);
             this.pnlFooter.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.pnlFooter.Location = new System.Drawing.Point(0, 654);
-            this.pnlFooter.Margin = new System.Windows.Forms.Padding(4);
+            this.pnlFooter.Location = new System.Drawing.Point(0, 858);
             this.pnlFooter.Name = "pnlFooter";
-            this.pnlFooter.Size = new System.Drawing.Size(1216, 28);
+            this.pnlFooter.Size = new System.Drawing.Size(1384, 23);
             this.pnlFooter.TabIndex = 16;
             // 
             // MenuStripTop
@@ -179,22 +168,23 @@
             this.فحوصاتسابقةToolStripMenuItem});
             this.MenuStripTop.Location = new System.Drawing.Point(0, 0);
             this.MenuStripTop.Name = "MenuStripTop";
+            this.MenuStripTop.Padding = new System.Windows.Forms.Padding(5, 2, 0, 2);
             this.MenuStripTop.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.MenuStripTop.Size = new System.Drawing.Size(1216, 28);
+            this.MenuStripTop.Size = new System.Drawing.Size(1384, 24);
             this.MenuStripTop.TabIndex = 15;
             this.MenuStripTop.Text = "menuStrip1";
             // 
             // الفحوصاتToolStripMenuItem
             // 
             this.الفحوصاتToolStripMenuItem.Name = "الفحوصاتToolStripMenuItem";
-            this.الفحوصاتToolStripMenuItem.Size = new System.Drawing.Size(90, 24);
+            this.الفحوصاتToolStripMenuItem.Size = new System.Drawing.Size(71, 20);
             this.الفحوصاتToolStripMenuItem.Text = "الفحوصات";
             this.الفحوصاتToolStripMenuItem.Click += new System.EventHandler(this.الفحوصاتToolStripMenuItem_Click);
             // 
             // فحوصاتسابقةToolStripMenuItem
             // 
             this.فحوصاتسابقةToolStripMenuItem.Name = "فحوصاتسابقةToolStripMenuItem";
-            this.فحوصاتسابقةToolStripMenuItem.Size = new System.Drawing.Size(123, 24);
+            this.فحوصاتسابقةToolStripMenuItem.Size = new System.Drawing.Size(96, 20);
             this.فحوصاتسابقةToolStripMenuItem.Text = "فحوصات سابقة";
             this.فحوصاتسابقةToolStripMenuItem.Click += new System.EventHandler(this.فحوصاتسابقةToolStripMenuItem_Click);
             // 
@@ -203,10 +193,9 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
             this.label1.ForeColor = System.Drawing.Color.LimeGreen;
-            this.label1.Location = new System.Drawing.Point(52, 11);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(45, 9);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(0, 23);
+            this.label1.Size = new System.Drawing.Size(0, 17);
             this.label1.TabIndex = 19;
             // 
             // pnl_container
@@ -223,20 +212,21 @@
             this.pnl_container.Controls.Add(this.label2);
             this.pnl_container.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_container.Location = new System.Drawing.Point(0, 0);
-            this.pnl_container.Margin = new System.Windows.Forms.Padding(4);
             this.pnl_container.Name = "pnl_container";
-            this.pnl_container.Size = new System.Drawing.Size(1216, 682);
+            this.pnl_container.Size = new System.Drawing.Size(1384, 881);
             this.pnl_container.TabIndex = 17;
             // 
             // frmLabDashoard
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1216, 682);
+            this.ClientSize = new System.Drawing.Size(1384, 881);
             this.Controls.Add(this.pnlFooter);
             this.Controls.Add(this.MenuStripTop);
             this.Controls.Add(this.pnl_container);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "frmLabDashoard";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmLabDashoard";
             this.Load += new System.EventHandler(this.frmLabDashoard_Load);
             this.pnlFooter.ResumeLayout(false);

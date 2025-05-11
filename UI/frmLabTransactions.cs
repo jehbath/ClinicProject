@@ -39,21 +39,20 @@ namespace ClinicProject2.UI
                     dgvResult.DataSource = dtOne;
                     dgvResult.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
                     dgvResult.DefaultCellStyle.WrapMode = DataGridViewTriState.True;
+                    dtTwo = rDAL.selectTest(cmbTransactionType.SelectedItem.ToString(), result_id);
+                    if (dtTwo.Rows.Count > 0)
+                    {
+                        dgvTransactions.DataSource = dtTwo;
+                        dgvTransactions.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
+                        dgvTransactions.DefaultCellStyle.WrapMode = DataGridViewTriState.True;
+                    }
+                    else
+                        dgvTransactions.Rows.Clear();
                 }
                 else
                 {
-                    dgvResult.Rows.Clear();
+                    MessageBox.Show("لا توجد نتائج لهذا الفحص");
                 }
-                dtTwo = rDAL.selectTest(cmbTransactionType.SelectedItem.ToString(), result_id);
-                if (dtTwo.Rows.Count > 0)
-                {
-                    dgvTransactions.DataSource = dtTwo;
-                    dgvTransactions.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
-                    dgvTransactions.DefaultCellStyle.WrapMode = DataGridViewTriState.True;
-                }
-                else 
-                    dgvTransactions.Rows.Clear();
-
             }
             else if (!int.TryParse(keyword, out result_id))
             {
