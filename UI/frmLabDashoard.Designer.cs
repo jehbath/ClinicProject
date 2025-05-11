@@ -40,10 +40,10 @@
             this.lblFooter = new System.Windows.Forms.Label();
             this.pnlFooter = new System.Windows.Forms.Panel();
             this.MenuStripTop = new System.Windows.Forms.MenuStrip();
-            this.label1 = new System.Windows.Forms.Label();
-            this.pnl_container = new System.Windows.Forms.Panel();
             this.الفحوصاتToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.فحوصاتسابقةToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.label1 = new System.Windows.Forms.Label();
+            this.pnl_container = new System.Windows.Forms.Panel();
             this.pnlFooter.SuspendLayout();
             this.MenuStripTop.SuspendLayout();
             this.pnl_container.SuspendLayout();
@@ -184,6 +184,20 @@
             this.MenuStripTop.TabIndex = 15;
             this.MenuStripTop.Text = "menuStrip1";
             // 
+            // الفحوصاتToolStripMenuItem
+            // 
+            this.الفحوصاتToolStripMenuItem.Name = "الفحوصاتToolStripMenuItem";
+            this.الفحوصاتToolStripMenuItem.Size = new System.Drawing.Size(90, 24);
+            this.الفحوصاتToolStripMenuItem.Text = "الفحوصات";
+            this.الفحوصاتToolStripMenuItem.Click += new System.EventHandler(this.الفحوصاتToolStripMenuItem_Click);
+            // 
+            // فحوصاتسابقةToolStripMenuItem
+            // 
+            this.فحوصاتسابقةToolStripMenuItem.Name = "فحوصاتسابقةToolStripMenuItem";
+            this.فحوصاتسابقةToolStripMenuItem.Size = new System.Drawing.Size(123, 24);
+            this.فحوصاتسابقةToolStripMenuItem.Text = "فحوصات سابقة";
+            this.فحوصاتسابقةToolStripMenuItem.Click += new System.EventHandler(this.فحوصاتسابقةToolStripMenuItem_Click);
+            // 
             // label1
             // 
             this.label1.AutoSize = true;
@@ -213,19 +227,6 @@
             this.pnl_container.Name = "pnl_container";
             this.pnl_container.Size = new System.Drawing.Size(1216, 682);
             this.pnl_container.TabIndex = 17;
-            // 
-            // الفحوصاتToolStripMenuItem
-            // 
-            this.الفحوصاتToolStripMenuItem.Name = "الفحوصاتToolStripMenuItem";
-            this.الفحوصاتToolStripMenuItem.Size = new System.Drawing.Size(90, 24);
-            this.الفحوصاتToolStripMenuItem.Text = "الفحوصات";
-            this.الفحوصاتToolStripMenuItem.Click += new System.EventHandler(this.الفحوصاتToolStripMenuItem_Click);
-            // 
-            // فحوصاتسابقةToolStripMenuItem
-            // 
-            this.فحوصاتسابقةToolStripMenuItem.Name = "فحوصاتسابقةToolStripMenuItem";
-            this.فحوصاتسابقةToolStripMenuItem.Size = new System.Drawing.Size(123, 24);
-            this.فحوصاتسابقةToolStripMenuItem.Text = "فحوصات سابقة";
             // 
             // frmLabDashoard
             // 

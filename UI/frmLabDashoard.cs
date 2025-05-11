@@ -34,5 +34,12 @@ namespace ClinicProject2.UI
         {
             lblLoggedInUser7.Text = frmLogin.loggedIn;
         }
+
+        private void فحوصاتسابقةToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmLabTransactions transactions = new frmLabTransactions();
+            pnl_container.Controls.Clear();
+            pnl_container.Controls.Add(transactions.pnl_container);
+        }
     }
 }
