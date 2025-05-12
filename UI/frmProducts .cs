@@ -47,36 +47,6 @@ namespace Billing_Management.UI
             txtSearch.Text = "";
         }
 
-        private void dgvProducts_RowHeaderMouseClick(object sender, DataGridViewCellMouseEventArgs e)
-        {
-
-        }
-
-        private void btnUpdate_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnDelete_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void txtSearch_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblRate_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void dgvProducts_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
-        }
-
         private void btnAdd_Click_1(object sender, EventArgs e)
         {
             string CheckName = txtName.Text;
@@ -257,11 +227,6 @@ namespace Billing_Management.UI
                 DataTable dt = pdal.Select();
                 dgvProducts.DataSource = dt;
             }
-        }
-
-        private void pnl_container_Paint(object sender, PaintEventArgs e)
-        {
-            
         }
     }
 }

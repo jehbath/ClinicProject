@@ -31,94 +31,96 @@ namespace Billing_Management.UI
         /// </summary>
         private void InitializeComponent()
         {
-            pnl_container = new Panel();
-            panel2 = new Panel();
-            txtSearch = new TextBox();
-            lblSearch = new Label();
-            cmbTransactionType = new ComboBox();
-            dgvTransactions = new DataGridView();
-            pnl_container.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvTransactions).BeginInit();
-            SuspendLayout();
+            this.pnl_container = new System.Windows.Forms.Panel();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.txtSearch = new System.Windows.Forms.TextBox();
+            this.lblSearch = new System.Windows.Forms.Label();
+            this.cmbTransactionType = new System.Windows.Forms.ComboBox();
+            this.dgvTransactions = new System.Windows.Forms.DataGridView();
+            this.pnl_container.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvTransactions)).BeginInit();
+            this.SuspendLayout();
             // 
             // pnl_container
             // 
-            pnl_container.Controls.Add(panel2);
-            pnl_container.Controls.Add(txtSearch);
-            pnl_container.Controls.Add(lblSearch);
-            pnl_container.Controls.Add(cmbTransactionType);
-            pnl_container.Controls.Add(dgvTransactions);
-            pnl_container.Dock = DockStyle.Fill;
-            pnl_container.Location = new Point(0, 0);
-            pnl_container.Name = "pnl_container";
-            pnl_container.Size = new Size(844, 461);
-            pnl_container.TabIndex = 0;
-            pnl_container.Paint += pnl_container_Paint;
+            this.pnl_container.Controls.Add(this.panel2);
+            this.pnl_container.Controls.Add(this.txtSearch);
+            this.pnl_container.Controls.Add(this.lblSearch);
+            this.pnl_container.Controls.Add(this.cmbTransactionType);
+            this.pnl_container.Controls.Add(this.dgvTransactions);
+            this.pnl_container.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_container.Location = new System.Drawing.Point(0, 0);
+            this.pnl_container.Name = "pnl_container";
+            this.pnl_container.Size = new System.Drawing.Size(723, 400);
+            this.pnl_container.TabIndex = 0;
             // 
             // panel2
             // 
-            panel2.BackColor = Color.DarkCyan;
-            panel2.Dock = DockStyle.Top;
-            panel2.Location = new Point(0, 0);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(844, 30);
-            panel2.TabIndex = 82;
+            this.panel2.BackColor = System.Drawing.Color.DarkCyan;
+            this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel2.Location = new System.Drawing.Point(0, 0);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(723, 26);
+            this.panel2.TabIndex = 82;
             // 
             // txtSearch
             // 
-            txtSearch.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtSearch.Location = new Point(166, 57);
-            txtSearch.Name = "txtSearch";
-            txtSearch.Size = new Size(266, 25);
-            txtSearch.TabIndex = 40;
-            txtSearch.TextChanged += txtSearch_TextChanged_1;
+            this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtSearch.Location = new System.Drawing.Point(321, 49);
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.Size = new System.Drawing.Size(229, 25);
+            this.txtSearch.TabIndex = 40;
+            this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged_1);
             // 
             // lblSearch
             // 
-            lblSearch.AutoSize = true;
-            lblSearch.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblSearch.Location = new Point(12, 60);
-            lblSearch.Name = "lblSearch";
-            lblSearch.Size = new Size(47, 17);
-            lblSearch.TabIndex = 39;
-            lblSearch.Text = "Search";
+            this.lblSearch.AutoSize = true;
+            this.lblSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblSearch.Location = new System.Drawing.Point(644, 52);
+            this.lblSearch.Name = "lblSearch";
+            this.lblSearch.Size = new System.Drawing.Size(39, 17);
+            this.lblSearch.TabIndex = 39;
+            this.lblSearch.Text = "البحث";
             // 
             // cmbTransactionType
             // 
-            cmbTransactionType.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            cmbTransactionType.FormattingEnabled = true;
-            cmbTransactionType.Items.AddRange(new object[] { "All", "Purchase", "Sales" });
-            cmbTransactionType.Location = new Point(65, 57);
-            cmbTransactionType.Name = "cmbTransactionType";
-            cmbTransactionType.Size = new Size(95, 25);
-            cmbTransactionType.TabIndex = 38;
-            cmbTransactionType.SelectedIndexChanged += cmbTransactionType_SelectedIndexChanged_1;
+            this.cmbTransactionType.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.cmbTransactionType.FormattingEnabled = true;
+            this.cmbTransactionType.Items.AddRange(new object[] {
+            "All",
+            "Purchase",
+            "Sales"});
+            this.cmbTransactionType.Location = new System.Drawing.Point(556, 49);
+            this.cmbTransactionType.Name = "cmbTransactionType";
+            this.cmbTransactionType.Size = new System.Drawing.Size(82, 25);
+            this.cmbTransactionType.TabIndex = 38;
+            this.cmbTransactionType.SelectedIndexChanged += new System.EventHandler(this.cmbTransactionType_SelectedIndexChanged_1);
             // 
             // dgvTransactions
             // 
-            dgvTransactions.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvTransactions.Location = new Point(12, 102);
-            dgvTransactions.Name = "dgvTransactions";
-            dgvTransactions.RowTemplate.Height = 25;
-            dgvTransactions.Size = new Size(785, 347);
-            dgvTransactions.TabIndex = 37;
+            this.dgvTransactions.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvTransactions.Location = new System.Drawing.Point(10, 88);
+            this.dgvTransactions.Name = "dgvTransactions";
+            this.dgvTransactions.RowTemplate.Height = 25;
+            this.dgvTransactions.Size = new System.Drawing.Size(673, 301);
+            this.dgvTransactions.TabIndex = 37;
             // 
             // frmTransactions
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ScrollBar;
-            ClientSize = new Size(844, 461);
-            Controls.Add(pnl_container);
-            FormBorderStyle = FormBorderStyle.None;
-            Name = "frmTransactions";
-            StartPosition = FormStartPosition.CenterScreen;
-            Text = "Transactions";
-            Load += frmTransactions_Load;
-            pnl_container.ResumeLayout(false);
-            pnl_container.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvTransactions).EndInit();
-            ResumeLayout(false);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.ClientSize = new System.Drawing.Size(723, 400);
+            this.Controls.Add(this.pnl_container);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Name = "frmTransactions";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Transactions";
+            this.pnl_container.ResumeLayout(false);
+            this.pnl_container.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvTransactions)).EndInit();
+            this.ResumeLayout(false);
+
         }
 
         #endregion

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="tests" targetNamespace="http://tempuri.org/tests.xsd" xmlns:mstns="http://tempuri.org/tests.xsd" xmlns="http://tempuri.org/tests.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="tests" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="tests" msprop:Generator_DataSetName="tests">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="tests" msprop:Generator_RowEvHandlerName="testsRowChangeEventHandler" msprop:Generator_RowDeletedName="testsRowDeleted" msprop:Generator_RowDeletingName="testsRowDeleting" msprop:Generator_RowEvArgName="testsRowChangeEvent" msprop:Generator_TablePropName="_tests" msprop:Generator_RowChangedName="testsRowChanged" msprop:Generator_RowChangingName="testsRowChanging" msprop:Generator_TableClassName="testsDataTable" msprop:Generator_RowClassName="testsRow" msprop:Generator_TableVarName="tabletests" msprop:Generator_UserTableName="tests">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="dummy" msprop:Generator_ColumnPropNameInRow="dummy" msprop:Generator_ColumnPropNameInTable="dummyColumn" msprop:Generator_ColumnVarNameInTable="columndummy" msprop:Generator_UserColumnName="dummy" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

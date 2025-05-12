@@ -67,11 +67,11 @@ namespace Billing_Management.UI
             this.lblButton.BackColor = System.Drawing.Color.DarkSlateGray;
             this.lblButton.Font = new System.Drawing.Font("Segoe UI", 12F);
             this.lblButton.ForeColor = System.Drawing.Color.White;
-            this.lblButton.Location = new System.Drawing.Point(110, 244);
+            this.lblButton.Location = new System.Drawing.Point(97, 244);
             this.lblButton.Name = "lblButton";
-            this.lblButton.Size = new System.Drawing.Size(105, 41);
+            this.lblButton.Size = new System.Drawing.Size(118, 41);
             this.lblButton.TabIndex = 7;
-            this.lblButton.Text = "Login";
+            this.lblButton.Text = "تسجيل الدخول";
             this.lblButton.UseVisualStyleBackColor = false;
             this.lblButton.Click += new System.EventHandler(this.lblButton_Click);
             // 
@@ -80,8 +80,9 @@ namespace Billing_Management.UI
             this.cmbUserType.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.cmbUserType.FormattingEnabled = true;
             this.cmbUserType.Items.AddRange(new object[] {
-            "Admin",
-            "User"});
+            "أدمن",
+            "مستخدم",
+            "مختبر"});
             this.cmbUserType.Location = new System.Drawing.Point(40, 203);
             this.cmbUserType.Name = "cmbUserType";
             this.cmbUserType.Size = new System.Drawing.Size(236, 25);
@@ -110,41 +111,41 @@ namespace Billing_Management.UI
             // 
             this.lblUserType.AutoSize = true;
             this.lblUserType.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.lblUserType.Location = new System.Drawing.Point(40, 189);
+            this.lblUserType.Location = new System.Drawing.Point(203, 187);
             this.lblUserType.Name = "lblUserType";
-            this.lblUserType.Size = new System.Drawing.Size(56, 13);
+            this.lblUserType.Size = new System.Drawing.Size(71, 13);
             this.lblUserType.TabIndex = 3;
-            this.lblUserType.Text = "User Type";
+            this.lblUserType.Text = "نوع المستخدم";
             // 
             // lblPassword
             // 
             this.lblPassword.AutoSize = true;
             this.lblPassword.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.lblPassword.Location = new System.Drawing.Point(40, 133);
+            this.lblPassword.Location = new System.Drawing.Point(218, 131);
             this.lblPassword.Name = "lblPassword";
-            this.lblPassword.Size = new System.Drawing.Size(56, 13);
+            this.lblPassword.Size = new System.Drawing.Size(60, 13);
             this.lblPassword.TabIndex = 2;
-            this.lblPassword.Text = "Password";
+            this.lblPassword.Text = "كلمة المرور";
             // 
             // lblUsername
             // 
             this.lblUsername.AutoSize = true;
             this.lblUsername.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.lblUsername.Location = new System.Drawing.Point(40, 82);
+            this.lblUsername.Location = new System.Drawing.Point(202, 82);
             this.lblUsername.Name = "lblUsername";
-            this.lblUsername.Size = new System.Drawing.Size(58, 13);
+            this.lblUsername.Size = new System.Drawing.Size(72, 13);
             this.lblUsername.TabIndex = 1;
-            this.lblUsername.Text = "Username";
+            this.lblUsername.Text = "اسم المستخدم";
             // 
             // lblHeader
             // 
             this.lblHeader.AutoSize = true;
             this.lblHeader.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold);
-            this.lblHeader.Location = new System.Drawing.Point(129, 19);
+            this.lblHeader.Location = new System.Drawing.Point(105, 18);
             this.lblHeader.Name = "lblHeader";
-            this.lblHeader.Size = new System.Drawing.Size(71, 25);
+            this.lblHeader.Size = new System.Drawing.Size(124, 25);
             this.lblHeader.TabIndex = 0;
-            this.lblHeader.Text = "LOGIN";
+            this.lblHeader.Text = "تسجيل الدخول";
             // 
             // pbClose
             // 

@@ -41,5 +41,11 @@ namespace ClinicProject2.UI
             pnl_container.Controls.Clear();
             pnl_container.Controls.Add(transactions.pnl_container);
         }
+
+        private void frmLabDashoard_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            frmLogin login = new frmLogin();
+            login.Show();
+        }
     }
 }

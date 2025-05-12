@@ -12,33 +12,10 @@ namespace WinFormsApp1
         {
             InitializeComponent();
         }
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblSHead_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblFName_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void frmAdminDashboard_Load(object sender, EventArgs e)
-        {
-        }
 
         private void frmAdminDashboard_Load_1(object sender, EventArgs e)
         {
             lblLoggedInUser7.Text = frmLogin.loggedIn;
-        }
-
-        private void usersToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-
         }
 
         userDAL udal = new userDAL();
@@ -122,16 +99,6 @@ namespace WinFormsApp1
             frmTransactions.dgvTransactions.DataSource = dt;
             pnl_Container.Controls.Clear();
             pnl_Container.Controls.Add(frmTransactions.pnl_container);
-        }
-
-
-        private void menuStripTOP_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
-        {
-
-        }
-
-        private void panel1_Paint(object sender, PaintEventArgs e)
-        {
         }
     }
 }

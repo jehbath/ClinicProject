@@ -76,7 +76,6 @@ namespace Billing_Management.UI
         private void btnAdd_Click_1(object sender, EventArgs e)
         {
             //Get the value from form
-            dc.type = cmbDeaCust.Text;
             dc.name = txtName.Text;
             dc.email = txtEmail.Text;
             dc.contact = txtContact.Text;
@@ -87,21 +86,13 @@ namespace Billing_Management.UI
             userBLL usr = udal.GetIDFromUsername(loggedUsr);
             dc.added_by = usr.id;
             //Check wether the fields are filled or not
-            if (dc.type != "" && dc.name != "" && dc.contact != "")
+            if (dc.name != "" && dc.contact != "")
             {
                 //Creating boolean variable to check if the dealer or customer inserted or not
                 bool success = dcDal.Insert(dc);
                 if (success == true)
                 {
-                    //Dealer or Customer addedd successfully
-                    if (dc.type == "Dealer")
-                    {
-                        MessageBox.Show("Dealer added successfully.");
-                    }
-                    else
-                    {
-                        MessageBox.Show("Customer added successfully.");
-                    }
+                    MessageBox.Show("تم إضافة المريض بنجاح");
                     Clear();
                     //Refresh data grid view
                     DataTable dt = dcDal.Select();
@@ -109,20 +100,12 @@ namespace Billing_Management.UI
                 }
                 else
                 {
-                    //Failed to add the dealer or the customer
-                    if (dc.type == "Dealer")
-                    {
-                        MessageBox.Show("Failed to add the dealer.");
-                    }
-                    else
-                    {
-                        MessageBox.Show("Failed to add the customer.");
-                    }
+                    MessageBox.Show("فشل في إضافة المريض");
                 }
             }
             else
             {
-                MessageBox.Show("Fill the type, name, and contact fields");
+                MessageBox.Show("Fill the name, and contact fields");
             }
         }
 
@@ -137,7 +120,6 @@ namespace Billing_Management.UI
             {
                 //Get the values from the form
                 dc.id = int.Parse(txtDeaCustID.Text);
-                dc.type = cmbDeaCust.Text;
                 dc.name = txtName.Text;
                 dc.email = txtEmail.Text;
                 dc.contact = txtContact.Text;
@@ -158,15 +140,7 @@ namespace Billing_Management.UI
                     bool success = dcDal.Update(dc);
                     if (success == true)
                     {
-                        //Dealer or Customer updated successfully
-                        if (dc.type == "Dealer")
-                        {
-                            MessageBox.Show("Dealer updated successfully.");
-                        }
-                        else
-                        {
-                            MessageBox.Show("Customer updated successfully.");
-                        }
+                        MessageBox.Show("تم تحديث بيانات المريض بنجاح");
                         Clear();
                         //Refresh data grid view
                         DataTable dt = dcDal.Select();
@@ -174,15 +148,7 @@ namespace Billing_Management.UI
                     }
                     else
                     {
-                        //Failed to update the dealer or the customer
-                        if (dc.type == "Dealer")
-                        {
-                            MessageBox.Show("Failed to update the dealer.");
-                        }
-                        else
-                        {
-                            MessageBox.Show("Failed to update the customer.");
-                        }
+                        MessageBox.Show("فشل في تحديث بيانات المريض");
                     }
                 }
                 else
@@ -214,15 +180,7 @@ namespace Billing_Management.UI
                     bool success = dcDal.Delete(dc);
                     if (success == true)
                     {
-                        //Dealer or Customer deleted successfully
-                        if (dc.type == "Dealer")
-                        {
-                            MessageBox.Show("Dealer deleted successfully.");
-                        }
-                        else
-                        {
-                            MessageBox.Show("Customer deleted successfully.");
-                        }
+                        MessageBox.Show("تم حذف المريض بنجاح");
                         Clear();
                         //Refresh data grid view
                         DataTable dt = dcDal.Select();
@@ -230,15 +188,7 @@ namespace Billing_Management.UI
                     }
                     else
                     {
-                        //Failed to delete the dealer or the customer
-                        if (dc.type == "Dealer")
-                        {
-                            MessageBox.Show("Failed to delete the dealer.");
-                        }
-                        else
-                        {
-                            MessageBox.Show("Failed to delete the customer.");
-                        }
+                        MessageBox.Show("فشل في حذف المريض");
                     }
                 }
                 else
@@ -272,7 +222,6 @@ namespace Billing_Management.UI
             //int variable to get the identity of row header click
             int rowIndex = e.RowIndex;
             txtDeaCustID.Text = dgvDeaCust.Rows[rowIndex].Cells[0].Value.ToString();
-            cmbDeaCust.Text = dgvDeaCust.Rows[rowIndex].Cells[1].Value.ToString();
             txtName.Text = dgvDeaCust.Rows[rowIndex].Cells[2].Value.ToString();
             txtEmail.Text = dgvDeaCust.Rows[rowIndex].Cells[3].Value.ToString();
             txtContact.Text = dgvDeaCust.Rows[rowIndex].Cells[4].Value.ToString();
@@ -281,7 +230,7 @@ namespace Billing_Management.UI
 
         private void pnl_container_Paint(object sender, PaintEventArgs e)
         {
-            
+
         }
     }
 }

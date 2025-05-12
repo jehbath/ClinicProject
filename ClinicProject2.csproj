@@ -106,10 +106,15 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Report.cs">
+      <DependentUpon>Report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="tests.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>Report.rpt</DependentUpon>
-      <SubType>Component</SubType>
+      <DependentUpon>tests.xsd</DependentUpon>
     </Compile>
     <Compile Include="transactionDS.cs">
       <DependentUpon>transactionDS.xsd</DependentUpon>
@@ -307,6 +312,17 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <None Include="tests.xsc">
+      <DependentUpon>tests.xsd</DependentUpon>
+    </None>
+    <None Include="tests.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>tests.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="tests.xss">
+      <DependentUpon>tests.xsd</DependentUpon>
+    </None>
     <None Include="transactionDS.xsc">
       <DependentUpon>transactionDS.xsd</DependentUpon>
     </None>

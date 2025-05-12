@@ -20,24 +20,6 @@ namespace Billing_Management.UI
         categoriesDAL cdal = new categoriesDAL();
         productsDAL pdal = new productsDAL();
 
-        private void pictureBoxClose_Click(object sender, EventArgs e)
-        {
-        }
-
-        private void frmInventory_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void cmbCategory_SelectedIndexChanged(object sender, EventArgs e)
-        {
-        }
-
-        private void btnALL_Click(object sender, EventArgs e)
-        {
-
-        }
-
         private void cmbCategory_SelectedIndexChanged_1(object sender, EventArgs e)
         {
             //Get the category from combobox
@@ -51,11 +33,6 @@ namespace Billing_Management.UI
             //Display all the products when this button is clicked
             DataTable dt = pdal.Select();
             dgvInventory.DataSource = dt;
-        }
-
-        private void pnl_container_Paint(object sender, PaintEventArgs e)
-        {
-            
         }
     }
 }

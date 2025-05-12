@@ -31,198 +31,197 @@ namespace Billing_Management.UI
         /// </summary>
         private void InitializeComponent()
         {
-            pnl_Container = new Panel();
-            panel2 = new Panel();
-            txtSearch = new TextBox();
-            lblSearch = new Label();
-            dgvCategories = new DataGridView();
-            btnUpdate = new Button();
-            btnDelete = new Button();
-            btnAdd = new Button();
-            txtDescription = new TextBox();
-            txtTitle = new TextBox();
-            txtCategoryID = new TextBox();
-            lblDescription = new Label();
-            lblTitle = new Label();
-            lblCategoryID = new Label();
-            pnl_Container.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvCategories).BeginInit();
-            SuspendLayout();
+            this.pnl_Container = new System.Windows.Forms.Panel();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.txtSearch = new System.Windows.Forms.TextBox();
+            this.lblSearch = new System.Windows.Forms.Label();
+            this.dgvCategories = new System.Windows.Forms.DataGridView();
+            this.btnUpdate = new System.Windows.Forms.Button();
+            this.btnDelete = new System.Windows.Forms.Button();
+            this.btnAdd = new System.Windows.Forms.Button();
+            this.txtDescription = new System.Windows.Forms.TextBox();
+            this.txtTitle = new System.Windows.Forms.TextBox();
+            this.txtCategoryID = new System.Windows.Forms.TextBox();
+            this.lblDescription = new System.Windows.Forms.Label();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.lblCategoryID = new System.Windows.Forms.Label();
+            this.pnl_Container.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvCategories)).BeginInit();
+            this.SuspendLayout();
             // 
             // pnl_Container
             // 
-            pnl_Container.Controls.Add(panel2);
-            pnl_Container.Controls.Add(txtSearch);
-            pnl_Container.Controls.Add(lblSearch);
-            pnl_Container.Controls.Add(dgvCategories);
-            pnl_Container.Controls.Add(btnUpdate);
-            pnl_Container.Controls.Add(btnDelete);
-            pnl_Container.Controls.Add(btnAdd);
-            pnl_Container.Controls.Add(txtDescription);
-            pnl_Container.Controls.Add(txtTitle);
-            pnl_Container.Controls.Add(txtCategoryID);
-            pnl_Container.Controls.Add(lblDescription);
-            pnl_Container.Controls.Add(lblTitle);
-            pnl_Container.Controls.Add(lblCategoryID);
-            pnl_Container.Dock = DockStyle.Fill;
-            pnl_Container.Location = new Point(0, 0);
-            pnl_Container.Name = "pnl_Container";
-            pnl_Container.Size = new Size(808, 376);
-            pnl_Container.TabIndex = 0;
-            pnl_Container.Paint += pnl_Container_Paint;
+            this.pnl_Container.Controls.Add(this.panel2);
+            this.pnl_Container.Controls.Add(this.txtSearch);
+            this.pnl_Container.Controls.Add(this.lblSearch);
+            this.pnl_Container.Controls.Add(this.dgvCategories);
+            this.pnl_Container.Controls.Add(this.btnUpdate);
+            this.pnl_Container.Controls.Add(this.btnDelete);
+            this.pnl_Container.Controls.Add(this.btnAdd);
+            this.pnl_Container.Controls.Add(this.txtDescription);
+            this.pnl_Container.Controls.Add(this.txtTitle);
+            this.pnl_Container.Controls.Add(this.txtCategoryID);
+            this.pnl_Container.Controls.Add(this.lblDescription);
+            this.pnl_Container.Controls.Add(this.lblTitle);
+            this.pnl_Container.Controls.Add(this.lblCategoryID);
+            this.pnl_Container.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_Container.Location = new System.Drawing.Point(0, 0);
+            this.pnl_Container.Name = "pnl_Container";
+            this.pnl_Container.Size = new System.Drawing.Size(693, 326);
+            this.pnl_Container.TabIndex = 0;
             // 
             // panel2
             // 
-            panel2.BackColor = Color.DarkCyan;
-            panel2.Dock = DockStyle.Top;
-            panel2.Location = new Point(0, 0);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(808, 30);
-            panel2.TabIndex = 81;
+            this.panel2.BackColor = System.Drawing.Color.DarkCyan;
+            this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel2.Location = new System.Drawing.Point(0, 0);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(693, 26);
+            this.panel2.TabIndex = 81;
             // 
             // txtSearch
             // 
-            txtSearch.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtSearch.Location = new Point(420, 46);
-            txtSearch.Name = "txtSearch";
-            txtSearch.Size = new Size(351, 25);
-            txtSearch.TabIndex = 44;
-            txtSearch.TextChanged += txtSearch_TextChanged_1;
+            this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtSearch.Location = new System.Drawing.Point(13, 44);
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.Size = new System.Drawing.Size(301, 25);
+            this.txtSearch.TabIndex = 44;
             // 
             // lblSearch
             // 
-            lblSearch.AutoSize = true;
-            lblSearch.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblSearch.Location = new Point(367, 49);
-            lblSearch.Name = "lblSearch";
-            lblSearch.Size = new Size(47, 17);
-            lblSearch.TabIndex = 43;
-            lblSearch.Text = "Search";
+            this.lblSearch.AutoSize = true;
+            this.lblSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblSearch.Location = new System.Drawing.Point(320, 50);
+            this.lblSearch.Name = "lblSearch";
+            this.lblSearch.Size = new System.Drawing.Size(39, 17);
+            this.lblSearch.TabIndex = 43;
+            this.lblSearch.Text = "البحث";
             // 
             // dgvCategories
             // 
-            dgvCategories.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvCategories.Location = new Point(367, 89);
-            dgvCategories.Name = "dgvCategories";
-            dgvCategories.RowTemplate.Height = 25;
-            dgvCategories.Size = new Size(404, 185);
-            dgvCategories.TabIndex = 42;
-            dgvCategories.RowHeaderMouseClick += dgvCategories_RowHeaderMouseClick_1;
+            this.dgvCategories.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvCategories.Location = new System.Drawing.Point(13, 84);
+            this.dgvCategories.Name = "dgvCategories";
+            this.dgvCategories.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.dgvCategories.RowTemplate.Height = 25;
+            this.dgvCategories.Size = new System.Drawing.Size(354, 160);
+            this.dgvCategories.TabIndex = 42;
+            this.dgvCategories.RowHeaderMouseClick += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dgvCategories_RowHeaderMouseClick_1);
             // 
             // btnUpdate
             // 
-            btnUpdate.BackColor = Color.DarkGoldenrod;
-            btnUpdate.FlatStyle = FlatStyle.Popup;
-            btnUpdate.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            btnUpdate.ForeColor = Color.White;
-            btnUpdate.Location = new Point(191, 297);
-            btnUpdate.Name = "btnUpdate";
-            btnUpdate.Size = new Size(75, 27);
-            btnUpdate.TabIndex = 41;
-            btnUpdate.Text = "UPDATE";
-            btnUpdate.UseVisualStyleBackColor = false;
-            btnUpdate.Click += btnUpdate_Click_1;
+            this.btnUpdate.BackColor = System.Drawing.Color.DarkGoldenrod;
+            this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnUpdate.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.btnUpdate.ForeColor = System.Drawing.Color.White;
+            this.btnUpdate.Location = new System.Drawing.Point(466, 264);
+            this.btnUpdate.Name = "btnUpdate";
+            this.btnUpdate.Size = new System.Drawing.Size(64, 23);
+            this.btnUpdate.TabIndex = 41;
+            this.btnUpdate.Text = "تحديث";
+            this.btnUpdate.UseVisualStyleBackColor = false;
+            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click_1);
             // 
             // btnDelete
             // 
-            btnDelete.BackColor = Color.Red;
-            btnDelete.FlatStyle = FlatStyle.Popup;
-            btnDelete.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            btnDelete.ForeColor = Color.White;
-            btnDelete.Location = new Point(272, 297);
-            btnDelete.Name = "btnDelete";
-            btnDelete.Size = new Size(75, 27);
-            btnDelete.TabIndex = 40;
-            btnDelete.Text = "DELETE";
-            btnDelete.UseVisualStyleBackColor = false;
-            btnDelete.Click += btnDelete_Click_1;
+            this.btnDelete.BackColor = System.Drawing.Color.Red;
+            this.btnDelete.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnDelete.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.btnDelete.ForeColor = System.Drawing.Color.White;
+            this.btnDelete.Location = new System.Drawing.Point(535, 264);
+            this.btnDelete.Name = "btnDelete";
+            this.btnDelete.Size = new System.Drawing.Size(64, 23);
+            this.btnDelete.TabIndex = 40;
+            this.btnDelete.Text = "حذف";
+            this.btnDelete.UseVisualStyleBackColor = false;
+            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click_1);
             // 
             // btnAdd
             // 
-            btnAdd.BackColor = Color.DarkGreen;
-            btnAdd.FlatStyle = FlatStyle.Popup;
-            btnAdd.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            btnAdd.ForeColor = Color.White;
-            btnAdd.Location = new Point(110, 297);
-            btnAdd.Name = "btnAdd";
-            btnAdd.Size = new Size(75, 27);
-            btnAdd.TabIndex = 39;
-            btnAdd.Text = "ADD";
-            btnAdd.UseVisualStyleBackColor = false;
-            btnAdd.Click += btnAdd_Click_1;
+            this.btnAdd.BackColor = System.Drawing.Color.DarkGreen;
+            this.btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnAdd.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.btnAdd.ForeColor = System.Drawing.Color.White;
+            this.btnAdd.Location = new System.Drawing.Point(396, 264);
+            this.btnAdd.Name = "btnAdd";
+            this.btnAdd.Size = new System.Drawing.Size(64, 23);
+            this.btnAdd.TabIndex = 39;
+            this.btnAdd.Text = "إضافة";
+            this.btnAdd.UseVisualStyleBackColor = false;
+            this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click_1);
             // 
             // txtDescription
             // 
-            txtDescription.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtDescription.Location = new Point(109, 132);
-            txtDescription.Multiline = true;
-            txtDescription.Name = "txtDescription";
-            txtDescription.Size = new Size(238, 142);
-            txtDescription.TabIndex = 38;
+            this.txtDescription.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtDescription.Location = new System.Drawing.Point(395, 121);
+            this.txtDescription.Multiline = true;
+            this.txtDescription.Name = "txtDescription";
+            this.txtDescription.Size = new System.Drawing.Size(205, 124);
+            this.txtDescription.TabIndex = 38;
             // 
             // txtTitle
             // 
-            txtTitle.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtTitle.Location = new Point(109, 89);
-            txtTitle.Name = "txtTitle";
-            txtTitle.Size = new Size(238, 25);
-            txtTitle.TabIndex = 37;
+            this.txtTitle.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtTitle.Location = new System.Drawing.Point(395, 84);
+            this.txtTitle.Name = "txtTitle";
+            this.txtTitle.Size = new System.Drawing.Size(205, 25);
+            this.txtTitle.TabIndex = 37;
             // 
             // txtCategoryID
             // 
-            txtCategoryID.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtCategoryID.Location = new Point(109, 46);
-            txtCategoryID.Name = "txtCategoryID";
-            txtCategoryID.ReadOnly = true;
-            txtCategoryID.Size = new Size(238, 25);
-            txtCategoryID.TabIndex = 36;
+            this.txtCategoryID.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtCategoryID.Location = new System.Drawing.Point(395, 47);
+            this.txtCategoryID.Name = "txtCategoryID";
+            this.txtCategoryID.ReadOnly = true;
+            this.txtCategoryID.Size = new System.Drawing.Size(205, 25);
+            this.txtCategoryID.TabIndex = 36;
             // 
             // lblDescription
             // 
-            lblDescription.AutoSize = true;
-            lblDescription.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblDescription.Location = new Point(9, 132);
-            lblDescription.Name = "lblDescription";
-            lblDescription.Size = new Size(74, 17);
-            lblDescription.TabIndex = 35;
-            lblDescription.Text = "Description";
+            this.lblDescription.AutoSize = true;
+            this.lblDescription.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblDescription.Location = new System.Drawing.Point(626, 124);
+            this.lblDescription.Name = "lblDescription";
+            this.lblDescription.Size = new System.Drawing.Size(48, 17);
+            this.lblDescription.TabIndex = 35;
+            this.lblDescription.Text = "الوصف";
             // 
             // lblTitle
             // 
-            lblTitle.AutoSize = true;
-            lblTitle.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblTitle.Location = new Point(9, 92);
-            lblTitle.Name = "lblTitle";
-            lblTitle.Size = new Size(32, 17);
-            lblTitle.TabIndex = 34;
-            lblTitle.Text = "Title";
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblTitle.Location = new System.Drawing.Point(628, 87);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(46, 17);
+            this.lblTitle.TabIndex = 34;
+            this.lblTitle.Text = "العنوان";
             // 
             // lblCategoryID
             // 
-            lblCategoryID.AutoSize = true;
-            lblCategoryID.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblCategoryID.Location = new Point(9, 49);
-            lblCategoryID.Name = "lblCategoryID";
-            lblCategoryID.Size = new Size(77, 17);
-            lblCategoryID.TabIndex = 33;
-            lblCategoryID.Text = "Category ID";
+            this.lblCategoryID.AutoSize = true;
+            this.lblCategoryID.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblCategoryID.Location = new System.Drawing.Point(606, 52);
+            this.lblCategoryID.Name = "lblCategoryID";
+            this.lblCategoryID.Size = new System.Drawing.Size(68, 17);
+            this.lblCategoryID.TabIndex = 33;
+            this.lblCategoryID.Text = "رقم الصنف";
             // 
             // frmCategories
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ScrollBar;
-            ClientSize = new Size(808, 376);
-            Controls.Add(pnl_Container);
-            FormBorderStyle = FormBorderStyle.None;
-            Name = "frmCategories";
-            StartPosition = FormStartPosition.CenterScreen;
-            Text = "frmCategories";
-            Load += frmCategories_Load;
-            pnl_Container.ResumeLayout(false);
-            pnl_Container.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvCategories).EndInit();
-            ResumeLayout(false);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.ClientSize = new System.Drawing.Size(693, 326);
+            this.Controls.Add(this.pnl_Container);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Name = "frmCategories";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "frmCategories";
+            this.pnl_Container.ResumeLayout(false);
+            this.pnl_Container.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvCategories)).EndInit();
+            this.ResumeLayout(false);
+
         }
 
         #endregion

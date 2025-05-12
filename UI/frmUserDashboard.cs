@@ -41,23 +41,9 @@ namespace Billing_Management
             pnl_container.Controls.Add(frmDeaCust.pnl_container);
         }
 
-        private void purchaseToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            frmPurchaseAndSales frmPurchaseAndSales = new frmPurchaseAndSales();
-            frmPurchaseAndSales.lblTop2.Text = "Purchase";
-            //Specify the columns for our transaction data table
-            frmPurchaseAndSales.transactionDT.Columns.Add("Product Name");
-            frmPurchaseAndSales.transactionDT.Columns.Add("Price");
-            frmPurchaseAndSales.transactionDT.Columns.Add("Quantity");
-            frmPurchaseAndSales.transactionDT.Columns.Add("Total");
-            pnl_container.Controls.Clear();
-            pnl_container.Controls.Add(frmPurchaseAndSales.pnl_container);
-        }
-
         private void salesToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmPurchaseAndSales frmPurchaseAndSales = new frmPurchaseAndSales();
-            frmPurchaseAndSales.lblTop2.Text = "Sales";
             //Specify the columns for our transaction data table
             frmPurchaseAndSales.transactionDT.Columns.Add("Product Name");
             frmPurchaseAndSales.transactionDT.Columns.Add("Price");
@@ -83,20 +69,6 @@ namespace Billing_Management
             frmInventory.dgvInventory.DataSource = pDt;
             pnl_container.Controls.Clear();
             pnl_container.Controls.Add(frmInventory.pnl_container);
-        }
-
-        private void editTransactionToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            frmEditTransaction frmEditTransaction = new frmEditTransaction();
-            pnl_container.Controls.Clear();
-            pnl_container.Controls.Add(frmEditTransaction.pnl_container);
-        }
-
-        private void testToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            frmTests frmTests = new frmTests();
-            pnl_container.Controls.Clear();
-            pnl_container.Controls.Add(frmTests.pnl_container);
         }
     }
 }

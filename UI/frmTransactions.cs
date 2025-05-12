@@ -18,30 +18,6 @@ namespace Billing_Management.UI
             InitializeComponent();
         }
         transactionDAL tdal = new transactionDAL();
-
-        private void pictureBoxClose_Click(object sender, EventArgs e)
-        {
-        }
-
-        private void frmTransactions_Load(object sender, EventArgs e)
-        {
-        }
-
-        private void cmbTransactionType_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnALL_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void txtSearch_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
         private void dateTimePicker1_ValueChanged(object sender, EventArgs e)
         {
         }

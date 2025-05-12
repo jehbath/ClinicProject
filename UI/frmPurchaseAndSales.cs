@@ -205,7 +205,6 @@ namespace Billing_Management.UI
             //Check if the product selected or not 
             string CheckProduct = txtNameProduct.Text;
             string CheckQty = txtQuantity.Text;
-            string CheckPurchaseOrSales = lblTop2.Text;
             decimal CheckInventory;
             decimal checkQty2;
             if (CheckProduct == "")
@@ -222,7 +221,7 @@ namespace Billing_Management.UI
                 {
                     CheckInventory = decimal.Parse(txtInventory.Text);
                     checkQty2 = decimal.Parse(CheckQty);
-                    if (CheckInventory < checkQty2 && CheckPurchaseOrSales == "Sales")
+                    if (CheckInventory < checkQty2)
                         //Display an error message
                         MessageBox.Show("Out of this product !");
 
@@ -291,7 +290,7 @@ namespace Billing_Management.UI
         {
             //Get the values from purchase and sales form first
             transactionsBLL transaction = new transactionsBLL();
-            transaction.type = lblTop2.Text;
+            transaction.type = "Sales";
             //Get the id of dealer or customer
             //Lets get the name of the dealer or customer first
             string deaCustName = txtName.Text;
@@ -341,7 +340,7 @@ namespace Billing_Management.UI
                     transactionDetail.added_date = v;
                     transactionDetail.added_by = u.id;
                     //Here increase or decrease product quantity based on purchase or sales
-                    string transactionType = lblTop2.Text;
+                    string transactionType = "Sales";
                     //Lets check wether we are in purchase or sales
                     bool x = false;
                     if (transactionType == "Purchase")

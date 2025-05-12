@@ -31,98 +31,97 @@ namespace Billing_Management.UI
         /// </summary>
         private void InitializeComponent()
         {
-            pnl_container = new Panel();
-            panel2 = new Panel();
-            btnALL = new Button();
-            cmbCategory = new ComboBox();
-            lblCategory = new Label();
-            dgvInventory = new DataGridView();
-            pnl_container.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvInventory).BeginInit();
-            SuspendLayout();
+            this.pnl_container = new System.Windows.Forms.Panel();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.btnALL = new System.Windows.Forms.Button();
+            this.cmbCategory = new System.Windows.Forms.ComboBox();
+            this.lblCategory = new System.Windows.Forms.Label();
+            this.dgvInventory = new System.Windows.Forms.DataGridView();
+            this.pnl_container.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvInventory)).BeginInit();
+            this.SuspendLayout();
             // 
             // pnl_container
             // 
-            pnl_container.Controls.Add(panel2);
-            pnl_container.Controls.Add(btnALL);
-            pnl_container.Controls.Add(cmbCategory);
-            pnl_container.Controls.Add(lblCategory);
-            pnl_container.Controls.Add(dgvInventory);
-            pnl_container.Dock = DockStyle.Fill;
-            pnl_container.Location = new Point(0, 0);
-            pnl_container.Name = "pnl_container";
-            pnl_container.Size = new Size(813, 430);
-            pnl_container.TabIndex = 0;
-            pnl_container.Paint += pnl_container_Paint;
+            this.pnl_container.Controls.Add(this.panel2);
+            this.pnl_container.Controls.Add(this.btnALL);
+            this.pnl_container.Controls.Add(this.cmbCategory);
+            this.pnl_container.Controls.Add(this.lblCategory);
+            this.pnl_container.Controls.Add(this.dgvInventory);
+            this.pnl_container.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_container.Location = new System.Drawing.Point(0, 0);
+            this.pnl_container.Name = "pnl_container";
+            this.pnl_container.Size = new System.Drawing.Size(697, 373);
+            this.pnl_container.TabIndex = 0;
             // 
             // panel2
             // 
-            panel2.BackColor = Color.DarkCyan;
-            panel2.Dock = DockStyle.Top;
-            panel2.Location = new Point(0, 0);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(813, 27);
-            panel2.TabIndex = 82;
+            this.panel2.BackColor = System.Drawing.Color.DarkCyan;
+            this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel2.Location = new System.Drawing.Point(0, 0);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(697, 23);
+            this.panel2.TabIndex = 82;
             // 
             // btnALL
             // 
-            btnALL.BackColor = Color.DarkGoldenrod;
-            btnALL.FlatStyle = FlatStyle.Flat;
-            btnALL.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            btnALL.ForeColor = Color.White;
-            btnALL.Location = new Point(388, 41);
-            btnALL.Name = "btnALL";
-            btnALL.Size = new Size(130, 33);
-            btnALL.TabIndex = 41;
-            btnALL.Text = "Show ALL";
-            btnALL.UseVisualStyleBackColor = false;
-            btnALL.Click += btnALL_Click_1;
+            this.btnALL.BackColor = System.Drawing.Color.DarkGoldenrod;
+            this.btnALL.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnALL.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.btnALL.ForeColor = System.Drawing.Color.White;
+            this.btnALL.Location = new System.Drawing.Point(227, 36);
+            this.btnALL.Name = "btnALL";
+            this.btnALL.Size = new System.Drawing.Size(111, 29);
+            this.btnALL.TabIndex = 41;
+            this.btnALL.Text = "عرض الكل";
+            this.btnALL.UseVisualStyleBackColor = false;
+            this.btnALL.Click += new System.EventHandler(this.btnALL_Click_1);
             // 
             // cmbCategory
             // 
-            cmbCategory.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            cmbCategory.FormattingEnabled = true;
-            cmbCategory.Location = new Point(78, 46);
-            cmbCategory.Name = "cmbCategory";
-            cmbCategory.Size = new Size(303, 25);
-            cmbCategory.TabIndex = 40;
-            cmbCategory.SelectedIndexChanged += cmbCategory_SelectedIndexChanged_1;
+            this.cmbCategory.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.cmbCategory.FormattingEnabled = true;
+            this.cmbCategory.Location = new System.Drawing.Point(344, 40);
+            this.cmbCategory.Name = "cmbCategory";
+            this.cmbCategory.Size = new System.Drawing.Size(260, 25);
+            this.cmbCategory.TabIndex = 40;
+            this.cmbCategory.SelectedIndexChanged += new System.EventHandler(this.cmbCategory_SelectedIndexChanged_1);
             // 
             // lblCategory
             // 
-            lblCategory.AutoSize = true;
-            lblCategory.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblCategory.Location = new Point(11, 49);
-            lblCategory.Name = "lblCategory";
-            lblCategory.Size = new Size(61, 17);
-            lblCategory.TabIndex = 39;
-            lblCategory.Text = "Category";
+            this.lblCategory.AutoSize = true;
+            this.lblCategory.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblCategory.Location = new System.Drawing.Point(610, 43);
+            this.lblCategory.Name = "lblCategory";
+            this.lblCategory.Size = new System.Drawing.Size(53, 17);
+            this.lblCategory.TabIndex = 39;
+            this.lblCategory.Text = "التصنيف";
             // 
             // dgvInventory
             // 
-            dgvInventory.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvInventory.Location = new Point(11, 88);
-            dgvInventory.Name = "dgvInventory";
-            dgvInventory.RowTemplate.Height = 25;
-            dgvInventory.Size = new Size(772, 330);
-            dgvInventory.TabIndex = 38;
+            this.dgvInventory.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvInventory.Location = new System.Drawing.Point(9, 76);
+            this.dgvInventory.Name = "dgvInventory";
+            this.dgvInventory.RowTemplate.Height = 25;
+            this.dgvInventory.Size = new System.Drawing.Size(662, 286);
+            this.dgvInventory.TabIndex = 38;
             // 
             // frmInventory
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ScrollBar;
-            ClientSize = new Size(813, 430);
-            Controls.Add(pnl_container);
-            FormBorderStyle = FormBorderStyle.None;
-            Name = "frmInventory";
-            StartPosition = FormStartPosition.CenterScreen;
-            Text = "frmInventory";
-            Load += frmInventory_Load;
-            pnl_container.ResumeLayout(false);
-            pnl_container.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvInventory).EndInit();
-            ResumeLayout(false);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.ClientSize = new System.Drawing.Size(697, 373);
+            this.Controls.Add(this.pnl_container);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Name = "frmInventory";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "frmInventory";
+            this.pnl_container.ResumeLayout(false);
+            this.pnl_container.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvInventory)).EndInit();
+            this.ResumeLayout(false);
+
         }
 
         #endregion

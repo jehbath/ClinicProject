@@ -31,360 +31,363 @@ namespace Billing_Management.UI
         /// </summary>
         private void InitializeComponent()
         {
-            lblFirstName = new Label();
-            txtFirstName = new TextBox();
-            lblContact = new Label();
-            txtContact = new TextBox();
-            lblPassword = new Label();
-            txtPassword = new TextBox();
-            lblUsername = new Label();
-            txtUsername = new TextBox();
-            lblEmail = new Label();
-            txtEmail = new TextBox();
-            lblLastName = new Label();
-            txtLastName = new TextBox();
-            lblAddress = new Label();
-            txtAddress = new TextBox();
-            lblGender = new Label();
-            cmbGender = new ComboBox();
-            lblUserType = new Label();
-            cmbUserType = new ComboBox();
-            lblUserID = new Label();
-            txtUserID = new TextBox();
-            dgvUsers = new DataGridView();
-            lblSearch = new Label();
-            txtSearch = new TextBox();
-            btnAdd = new Button();
-            lblDelete = new Button();
-            lblUpdate = new Button();
-            panel1 = new Panel();
-            pnl_container = new Panel();
-            ((System.ComponentModel.ISupportInitialize)dgvUsers).BeginInit();
-            pnl_container.SuspendLayout();
-            SuspendLayout();
+            this.lblFirstName = new System.Windows.Forms.Label();
+            this.txtFirstName = new System.Windows.Forms.TextBox();
+            this.lblContact = new System.Windows.Forms.Label();
+            this.txtContact = new System.Windows.Forms.TextBox();
+            this.lblPassword = new System.Windows.Forms.Label();
+            this.txtPassword = new System.Windows.Forms.TextBox();
+            this.lblUsername = new System.Windows.Forms.Label();
+            this.txtUsername = new System.Windows.Forms.TextBox();
+            this.lblEmail = new System.Windows.Forms.Label();
+            this.txtEmail = new System.Windows.Forms.TextBox();
+            this.lblLastName = new System.Windows.Forms.Label();
+            this.txtLastName = new System.Windows.Forms.TextBox();
+            this.lblAddress = new System.Windows.Forms.Label();
+            this.txtAddress = new System.Windows.Forms.TextBox();
+            this.lblGender = new System.Windows.Forms.Label();
+            this.cmbGender = new System.Windows.Forms.ComboBox();
+            this.lblUserType = new System.Windows.Forms.Label();
+            this.cmbUserType = new System.Windows.Forms.ComboBox();
+            this.lblUserID = new System.Windows.Forms.Label();
+            this.txtUserID = new System.Windows.Forms.TextBox();
+            this.dgvUsers = new System.Windows.Forms.DataGridView();
+            this.lblSearch = new System.Windows.Forms.Label();
+            this.txtSearch = new System.Windows.Forms.TextBox();
+            this.btnAdd = new System.Windows.Forms.Button();
+            this.lblDelete = new System.Windows.Forms.Button();
+            this.lblUpdate = new System.Windows.Forms.Button();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.pnl_container = new System.Windows.Forms.Panel();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).BeginInit();
+            this.pnl_container.SuspendLayout();
+            this.SuspendLayout();
             // 
             // lblFirstName
             // 
-            lblFirstName.AutoSize = true;
-            lblFirstName.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblFirstName.Location = new Point(12, 84);
-            lblFirstName.Name = "lblFirstName";
-            lblFirstName.Size = new Size(71, 17);
-            lblFirstName.TabIndex = 54;
-            lblFirstName.Text = "First Name";
+            this.lblFirstName.AutoSize = true;
+            this.lblFirstName.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblFirstName.Location = new System.Drawing.Point(607, 81);
+            this.lblFirstName.Name = "lblFirstName";
+            this.lblFirstName.Size = new System.Drawing.Size(67, 17);
+            this.lblFirstName.TabIndex = 54;
+            this.lblFirstName.Text = "الإسم الأول";
             // 
             // txtFirstName
             // 
-            txtFirstName.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtFirstName.Location = new Point(87, 84);
-            txtFirstName.Name = "txtFirstName";
-            txtFirstName.Size = new Size(166, 25);
-            txtFirstName.TabIndex = 55;
+            this.txtFirstName.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtFirstName.Location = new System.Drawing.Point(441, 78);
+            this.txtFirstName.Name = "txtFirstName";
+            this.txtFirstName.Size = new System.Drawing.Size(143, 25);
+            this.txtFirstName.TabIndex = 55;
             // 
             // lblContact
             // 
-            lblContact.AutoSize = true;
-            lblContact.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblContact.Location = new Point(10, 257);
-            lblContact.Name = "lblContact";
-            lblContact.Size = new Size(52, 17);
-            lblContact.TabIndex = 56;
-            lblContact.Text = "Contact";
+            this.lblContact.AutoSize = true;
+            this.lblContact.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblContact.Location = new System.Drawing.Point(609, 235);
+            this.lblContact.Name = "lblContact";
+            this.lblContact.Size = new System.Drawing.Size(65, 17);
+            this.lblContact.TabIndex = 56;
+            this.lblContact.Text = "رقم الهاتف";
             // 
             // txtContact
             // 
-            txtContact.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtContact.Location = new Point(87, 254);
-            txtContact.Name = "txtContact";
-            txtContact.Size = new Size(166, 25);
-            txtContact.TabIndex = 57;
+            this.txtContact.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtContact.Location = new System.Drawing.Point(441, 232);
+            this.txtContact.Name = "txtContact";
+            this.txtContact.Size = new System.Drawing.Size(143, 25);
+            this.txtContact.TabIndex = 57;
             // 
             // lblPassword
             // 
-            lblPassword.AutoSize = true;
-            lblPassword.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblPassword.Location = new Point(10, 223);
-            lblPassword.Name = "lblPassword";
-            lblPassword.Size = new Size(64, 17);
-            lblPassword.TabIndex = 58;
-            lblPassword.Text = "Password";
+            this.lblPassword.AutoSize = true;
+            this.lblPassword.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblPassword.Location = new System.Drawing.Point(605, 205);
+            this.lblPassword.Name = "lblPassword";
+            this.lblPassword.Size = new System.Drawing.Size(69, 17);
+            this.lblPassword.TabIndex = 58;
+            this.lblPassword.Text = "كلمة المرور";
             // 
             // txtPassword
             // 
-            txtPassword.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtPassword.Location = new Point(87, 220);
-            txtPassword.Name = "txtPassword";
-            txtPassword.PasswordChar = '*';
-            txtPassword.Size = new Size(166, 25);
-            txtPassword.TabIndex = 59;
+            this.txtPassword.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtPassword.Location = new System.Drawing.Point(441, 202);
+            this.txtPassword.Name = "txtPassword";
+            this.txtPassword.PasswordChar = '*';
+            this.txtPassword.Size = new System.Drawing.Size(143, 25);
+            this.txtPassword.TabIndex = 59;
             // 
             // lblUsername
             // 
-            lblUsername.AutoSize = true;
-            lblUsername.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblUsername.Location = new Point(10, 189);
-            lblUsername.Name = "lblUsername";
-            lblUsername.Size = new Size(67, 17);
-            lblUsername.TabIndex = 60;
-            lblUsername.Text = "Username";
+            this.lblUsername.AutoSize = true;
+            this.lblUsername.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblUsername.Location = new System.Drawing.Point(587, 174);
+            this.lblUsername.Name = "lblUsername";
+            this.lblUsername.Size = new System.Drawing.Size(87, 17);
+            this.lblUsername.TabIndex = 60;
+            this.lblUsername.Text = "اسم المستخدم";
             // 
             // txtUsername
             // 
-            txtUsername.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtUsername.Location = new Point(87, 186);
-            txtUsername.Name = "txtUsername";
-            txtUsername.Size = new Size(166, 25);
-            txtUsername.TabIndex = 61;
+            this.txtUsername.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtUsername.Location = new System.Drawing.Point(440, 171);
+            this.txtUsername.Name = "txtUsername";
+            this.txtUsername.Size = new System.Drawing.Size(143, 25);
+            this.txtUsername.TabIndex = 61;
             // 
             // lblEmail
             // 
-            lblEmail.AutoSize = true;
-            lblEmail.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblEmail.Location = new Point(10, 152);
-            lblEmail.Name = "lblEmail";
-            lblEmail.Size = new Size(39, 17);
-            lblEmail.TabIndex = 62;
-            lblEmail.Text = "Email";
+            this.lblEmail.AutoSize = true;
+            this.lblEmail.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblEmail.Location = new System.Drawing.Point(583, 141);
+            this.lblEmail.Name = "lblEmail";
+            this.lblEmail.Size = new System.Drawing.Size(91, 17);
+            this.lblEmail.TabIndex = 62;
+            this.lblEmail.Text = "البريد الإلكتروني";
             // 
             // txtEmail
             // 
-            txtEmail.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtEmail.Location = new Point(87, 149);
-            txtEmail.Name = "txtEmail";
-            txtEmail.Size = new Size(166, 25);
-            txtEmail.TabIndex = 63;
+            this.txtEmail.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtEmail.Location = new System.Drawing.Point(440, 140);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(143, 25);
+            this.txtEmail.TabIndex = 63;
             // 
             // lblLastName
             // 
-            lblLastName.AutoSize = true;
-            lblLastName.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblLastName.Location = new Point(10, 121);
-            lblLastName.Name = "lblLastName";
-            lblLastName.Size = new Size(70, 17);
-            lblLastName.TabIndex = 64;
-            lblLastName.Text = "Last Name";
+            this.lblLastName.AutoSize = true;
+            this.lblLastName.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblLastName.Location = new System.Drawing.Point(606, 112);
+            this.lblLastName.Name = "lblLastName";
+            this.lblLastName.Size = new System.Drawing.Size(68, 17);
+            this.lblLastName.TabIndex = 64;
+            this.lblLastName.Text = "الإسم الأخير";
             // 
             // txtLastName
             // 
-            txtLastName.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtLastName.Location = new Point(87, 118);
-            txtLastName.Name = "txtLastName";
-            txtLastName.Size = new Size(166, 25);
-            txtLastName.TabIndex = 65;
+            this.txtLastName.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtLastName.Location = new System.Drawing.Point(440, 109);
+            this.txtLastName.Name = "txtLastName";
+            this.txtLastName.Size = new System.Drawing.Size(143, 25);
+            this.txtLastName.TabIndex = 65;
             // 
             // lblAddress
             // 
-            lblAddress.AutoSize = true;
-            lblAddress.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblAddress.Location = new Point(10, 288);
-            lblAddress.Name = "lblAddress";
-            lblAddress.Size = new Size(56, 17);
-            lblAddress.TabIndex = 66;
-            lblAddress.Text = "Address";
+            this.lblAddress.AutoSize = true;
+            this.lblAddress.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblAddress.Location = new System.Drawing.Point(629, 270);
+            this.lblAddress.Name = "lblAddress";
+            this.lblAddress.Size = new System.Drawing.Size(45, 17);
+            this.lblAddress.TabIndex = 66;
+            this.lblAddress.Text = "الموقع";
             // 
             // txtAddress
             // 
-            txtAddress.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtAddress.Location = new Point(87, 288);
-            txtAddress.Multiline = true;
-            txtAddress.Name = "txtAddress";
-            txtAddress.Size = new Size(166, 81);
-            txtAddress.TabIndex = 67;
+            this.txtAddress.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtAddress.Location = new System.Drawing.Point(441, 267);
+            this.txtAddress.Multiline = true;
+            this.txtAddress.Name = "txtAddress";
+            this.txtAddress.Size = new System.Drawing.Size(143, 71);
+            this.txtAddress.TabIndex = 67;
             // 
             // lblGender
             // 
-            lblGender.AutoSize = true;
-            lblGender.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblGender.Location = new Point(10, 386);
-            lblGender.Name = "lblGender";
-            lblGender.Size = new Size(51, 17);
-            lblGender.TabIndex = 68;
-            lblGender.Text = "Gender";
+            this.lblGender.AutoSize = true;
+            this.lblGender.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblGender.Location = new System.Drawing.Point(632, 350);
+            this.lblGender.Name = "lblGender";
+            this.lblGender.Size = new System.Drawing.Size(42, 17);
+            this.lblGender.TabIndex = 68;
+            this.lblGender.Text = "الجنس";
             // 
             // cmbGender
             // 
-            cmbGender.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            cmbGender.FormattingEnabled = true;
-            cmbGender.Items.AddRange(new object[] { "Male", "Female" });
-            cmbGender.Location = new Point(87, 386);
-            cmbGender.Name = "cmbGender";
-            cmbGender.Size = new Size(166, 25);
-            cmbGender.TabIndex = 69;
+            this.cmbGender.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.cmbGender.FormattingEnabled = true;
+            this.cmbGender.Items.AddRange(new object[] {
+            "Male",
+            "Female"});
+            this.cmbGender.Location = new System.Drawing.Point(440, 347);
+            this.cmbGender.Name = "cmbGender";
+            this.cmbGender.Size = new System.Drawing.Size(143, 25);
+            this.cmbGender.TabIndex = 69;
             // 
             // lblUserType
             // 
-            lblUserType.AutoSize = true;
-            lblUserType.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblUserType.Location = new Point(10, 420);
-            lblUserType.Name = "lblUserType";
-            lblUserType.Size = new Size(66, 17);
-            lblUserType.TabIndex = 70;
-            lblUserType.Text = "User Type";
+            this.lblUserType.AutoSize = true;
+            this.lblUserType.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblUserType.Location = new System.Drawing.Point(590, 379);
+            this.lblUserType.Name = "lblUserType";
+            this.lblUserType.Size = new System.Drawing.Size(84, 17);
+            this.lblUserType.TabIndex = 70;
+            this.lblUserType.Text = "نوع المستخدم";
             // 
             // cmbUserType
             // 
-            cmbUserType.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            cmbUserType.FormattingEnabled = true;
-            cmbUserType.Items.AddRange(new object[] { "Admin", "User" });
-            cmbUserType.Location = new Point(87, 420);
-            cmbUserType.Name = "cmbUserType";
-            cmbUserType.Size = new Size(166, 25);
-            cmbUserType.TabIndex = 71;
+            this.cmbUserType.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.cmbUserType.FormattingEnabled = true;
+            this.cmbUserType.Items.AddRange(new object[] {
+            "أدمن",
+            "مستخدم",
+            "مختبر"});
+            this.cmbUserType.Location = new System.Drawing.Point(441, 376);
+            this.cmbUserType.Name = "cmbUserType";
+            this.cmbUserType.Size = new System.Drawing.Size(143, 25);
+            this.cmbUserType.TabIndex = 71;
             // 
             // lblUserID
             // 
-            lblUserID.AutoSize = true;
-            lblUserID.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblUserID.Location = new Point(12, 54);
-            lblUserID.Name = "lblUserID";
-            lblUserID.Size = new Size(51, 17);
-            lblUserID.TabIndex = 72;
-            lblUserID.Text = "User ID";
+            this.lblUserID.AutoSize = true;
+            this.lblUserID.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblUserID.Location = new System.Drawing.Point(590, 54);
+            this.lblUserID.Name = "lblUserID";
+            this.lblUserID.Size = new System.Drawing.Size(84, 17);
+            this.lblUserID.TabIndex = 72;
+            this.lblUserID.Text = "رقم المستخدم";
             // 
             // txtUserID
             // 
-            txtUserID.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtUserID.Location = new Point(87, 51);
-            txtUserID.Name = "txtUserID";
-            txtUserID.ReadOnly = true;
-            txtUserID.Size = new Size(166, 25);
-            txtUserID.TabIndex = 73;
+            this.txtUserID.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtUserID.Location = new System.Drawing.Point(441, 47);
+            this.txtUserID.Name = "txtUserID";
+            this.txtUserID.ReadOnly = true;
+            this.txtUserID.Size = new System.Drawing.Size(143, 25);
+            this.txtUserID.TabIndex = 73;
             // 
             // dgvUsers
             // 
-            dgvUsers.BackgroundColor = Color.Snow;
-            dgvUsers.BorderStyle = BorderStyle.Fixed3D;
-            dgvUsers.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvUsers.Location = new Point(297, 84);
-            dgvUsers.Name = "dgvUsers";
-            dgvUsers.RowTemplate.Height = 25;
-            dgvUsers.Size = new Size(484, 327);
-            dgvUsers.TabIndex = 74;
-            dgvUsers.RowHeaderMouseClick += dgvUsers_RowHeaderMouseClick_1;
+            this.dgvUsers.BackgroundColor = System.Drawing.Color.Snow;
+            this.dgvUsers.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.dgvUsers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvUsers.Location = new System.Drawing.Point(8, 89);
+            this.dgvUsers.Name = "dgvUsers";
+            this.dgvUsers.RowTemplate.Height = 25;
+            this.dgvUsers.Size = new System.Drawing.Size(415, 283);
+            this.dgvUsers.TabIndex = 74;
+            this.dgvUsers.RowHeaderMouseClick += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dgvUsers_RowHeaderMouseClick_1);
             // 
             // lblSearch
             // 
-            lblSearch.AutoSize = true;
-            lblSearch.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblSearch.Location = new Point(299, 54);
-            lblSearch.Name = "lblSearch";
-            lblSearch.Size = new Size(47, 17);
-            lblSearch.TabIndex = 75;
-            lblSearch.Text = "Search";
+            this.lblSearch.AutoSize = true;
+            this.lblSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblSearch.Location = new System.Drawing.Point(384, 50);
+            this.lblSearch.Name = "lblSearch";
+            this.lblSearch.Size = new System.Drawing.Size(39, 17);
+            this.lblSearch.TabIndex = 75;
+            this.lblSearch.Text = "البحث";
             // 
             // txtSearch
             // 
-            txtSearch.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            txtSearch.Location = new Point(374, 51);
-            txtSearch.Name = "txtSearch";
-            txtSearch.Size = new Size(407, 25);
-            txtSearch.TabIndex = 76;
-            txtSearch.TextChanged += txtSearch_TextChanged_1;
+            this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtSearch.Location = new System.Drawing.Point(29, 47);
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.Size = new System.Drawing.Size(349, 25);
+            this.txtSearch.TabIndex = 76;
+            this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged_1);
             // 
             // btnAdd
             // 
-            btnAdd.BackColor = Color.DarkGreen;
-            btnAdd.FlatStyle = FlatStyle.Popup;
-            btnAdd.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            btnAdd.ForeColor = Color.White;
-            btnAdd.Location = new Point(87, 454);
-            btnAdd.Name = "btnAdd";
-            btnAdd.Size = new Size(75, 27);
-            btnAdd.TabIndex = 77;
-            btnAdd.Text = "ADD";
-            btnAdd.UseVisualStyleBackColor = false;
-            btnAdd.Click += btnAdd_Click_2;
+            this.btnAdd.BackColor = System.Drawing.Color.DarkGreen;
+            this.btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnAdd.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.btnAdd.ForeColor = System.Drawing.Color.White;
+            this.btnAdd.Location = new System.Drawing.Point(101, 378);
+            this.btnAdd.Name = "btnAdd";
+            this.btnAdd.Size = new System.Drawing.Size(64, 23);
+            this.btnAdd.TabIndex = 77;
+            this.btnAdd.Text = "إضافة";
+            this.btnAdd.UseVisualStyleBackColor = false;
             // 
             // lblDelete
             // 
-            lblDelete.BackColor = Color.Red;
-            lblDelete.FlatStyle = FlatStyle.Popup;
-            lblDelete.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblDelete.ForeColor = Color.White;
-            lblDelete.Location = new Point(249, 454);
-            lblDelete.Name = "lblDelete";
-            lblDelete.Size = new Size(75, 27);
-            lblDelete.TabIndex = 78;
-            lblDelete.Text = "DELETE";
-            lblDelete.UseVisualStyleBackColor = false;
-            lblDelete.Click += lblDelete_Click_2;
+            this.lblDelete.BackColor = System.Drawing.Color.Red;
+            this.lblDelete.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.lblDelete.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblDelete.ForeColor = System.Drawing.Color.White;
+            this.lblDelete.Location = new System.Drawing.Point(239, 378);
+            this.lblDelete.Name = "lblDelete";
+            this.lblDelete.Size = new System.Drawing.Size(64, 23);
+            this.lblDelete.TabIndex = 78;
+            this.lblDelete.Text = "حذف";
+            this.lblDelete.UseVisualStyleBackColor = false;
+            this.lblDelete.Click += new System.EventHandler(this.lblDelete_Click_2);
             // 
             // lblUpdate
             // 
-            lblUpdate.BackColor = Color.DarkGoldenrod;
-            lblUpdate.FlatStyle = FlatStyle.Popup;
-            lblUpdate.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            lblUpdate.ForeColor = Color.White;
-            lblUpdate.Location = new Point(168, 454);
-            lblUpdate.Name = "lblUpdate";
-            lblUpdate.Size = new Size(75, 27);
-            lblUpdate.TabIndex = 79;
-            lblUpdate.Text = "UPDATE";
-            lblUpdate.UseVisualStyleBackColor = false;
-            lblUpdate.Click += lblUpdate_Click_1;
+            this.lblUpdate.BackColor = System.Drawing.Color.DarkGoldenrod;
+            this.lblUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.lblUpdate.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.lblUpdate.ForeColor = System.Drawing.Color.White;
+            this.lblUpdate.Location = new System.Drawing.Point(170, 378);
+            this.lblUpdate.Name = "lblUpdate";
+            this.lblUpdate.Size = new System.Drawing.Size(64, 23);
+            this.lblUpdate.TabIndex = 79;
+            this.lblUpdate.Text = "تحديث";
+            this.lblUpdate.UseVisualStyleBackColor = false;
+            this.lblUpdate.Click += new System.EventHandler(this.lblUpdate_Click_1);
             // 
             // panel1
             // 
-            panel1.BackColor = Color.DarkCyan;
-            panel1.Dock = DockStyle.Top;
-            panel1.Location = new Point(0, 0);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(808, 30);
-            panel1.TabIndex = 80;
+            this.panel1.BackColor = System.Drawing.Color.DarkCyan;
+            this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(693, 26);
+            this.panel1.TabIndex = 80;
             // 
             // pnl_container
             // 
-            pnl_container.BackColor = SystemColors.ScrollBar;
-            pnl_container.Controls.Add(panel1);
-            pnl_container.Controls.Add(lblUpdate);
-            pnl_container.Controls.Add(lblDelete);
-            pnl_container.Controls.Add(btnAdd);
-            pnl_container.Controls.Add(txtSearch);
-            pnl_container.Controls.Add(lblSearch);
-            pnl_container.Controls.Add(dgvUsers);
-            pnl_container.Controls.Add(txtUserID);
-            pnl_container.Controls.Add(lblUserID);
-            pnl_container.Controls.Add(cmbUserType);
-            pnl_container.Controls.Add(lblUserType);
-            pnl_container.Controls.Add(cmbGender);
-            pnl_container.Controls.Add(lblGender);
-            pnl_container.Controls.Add(txtAddress);
-            pnl_container.Controls.Add(lblAddress);
-            pnl_container.Controls.Add(txtLastName);
-            pnl_container.Controls.Add(lblLastName);
-            pnl_container.Controls.Add(txtEmail);
-            pnl_container.Controls.Add(lblEmail);
-            pnl_container.Controls.Add(txtUsername);
-            pnl_container.Controls.Add(lblUsername);
-            pnl_container.Controls.Add(txtPassword);
-            pnl_container.Controls.Add(lblPassword);
-            pnl_container.Controls.Add(txtContact);
-            pnl_container.Controls.Add(lblContact);
-            pnl_container.Controls.Add(txtFirstName);
-            pnl_container.Controls.Add(lblFirstName);
-            pnl_container.Dock = DockStyle.Fill;
-            pnl_container.Location = new Point(0, 0);
-            pnl_container.Name = "pnl_container";
-            pnl_container.Size = new Size(808, 508);
-            pnl_container.TabIndex = 0;
-            pnl_container.Paint += pnl_container_Paint;
+            this.pnl_container.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.pnl_container.Controls.Add(this.panel1);
+            this.pnl_container.Controls.Add(this.lblUpdate);
+            this.pnl_container.Controls.Add(this.lblDelete);
+            this.pnl_container.Controls.Add(this.btnAdd);
+            this.pnl_container.Controls.Add(this.txtSearch);
+            this.pnl_container.Controls.Add(this.lblSearch);
+            this.pnl_container.Controls.Add(this.dgvUsers);
+            this.pnl_container.Controls.Add(this.txtUserID);
+            this.pnl_container.Controls.Add(this.lblUserID);
+            this.pnl_container.Controls.Add(this.cmbUserType);
+            this.pnl_container.Controls.Add(this.lblUserType);
+            this.pnl_container.Controls.Add(this.cmbGender);
+            this.pnl_container.Controls.Add(this.lblGender);
+            this.pnl_container.Controls.Add(this.txtAddress);
+            this.pnl_container.Controls.Add(this.lblAddress);
+            this.pnl_container.Controls.Add(this.txtLastName);
+            this.pnl_container.Controls.Add(this.lblLastName);
+            this.pnl_container.Controls.Add(this.txtEmail);
+            this.pnl_container.Controls.Add(this.lblEmail);
+            this.pnl_container.Controls.Add(this.txtUsername);
+            this.pnl_container.Controls.Add(this.lblUsername);
+            this.pnl_container.Controls.Add(this.txtPassword);
+            this.pnl_container.Controls.Add(this.lblPassword);
+            this.pnl_container.Controls.Add(this.txtContact);
+            this.pnl_container.Controls.Add(this.lblContact);
+            this.pnl_container.Controls.Add(this.txtFirstName);
+            this.pnl_container.Controls.Add(this.lblFirstName);
+            this.pnl_container.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_container.Location = new System.Drawing.Point(0, 0);
+            this.pnl_container.Name = "pnl_container";
+            this.pnl_container.Size = new System.Drawing.Size(693, 440);
+            this.pnl_container.TabIndex = 0;
             // 
             // frmUsers
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ScrollBar;
-            ClientSize = new Size(808, 508);
-            Controls.Add(pnl_container);
-            FormBorderStyle = FormBorderStyle.None;
-            Name = "frmUsers";
-            StartPosition = FormStartPosition.CenterScreen;
-            Text = "Users";
-            Load += frmUsers_Load;
-            ((System.ComponentModel.ISupportInitialize)dgvUsers).EndInit();
-            pnl_container.ResumeLayout(false);
-            pnl_container.PerformLayout();
-            ResumeLayout(false);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.ClientSize = new System.Drawing.Size(693, 440);
+            this.Controls.Add(this.pnl_container);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Name = "frmUsers";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Users";
+            ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).EndInit();
+            this.pnl_container.ResumeLayout(false);
+            this.pnl_container.PerformLayout();
+            this.ResumeLayout(false);
+
         }
 
         #endregion

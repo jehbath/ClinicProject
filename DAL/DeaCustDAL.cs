@@ -57,11 +57,10 @@ namespace Billing_Management.DAL
             try
             {
                 //Writing sql query to insert dealer or customer into database
-                string sql = "INSERT INTO tbl_dea_cust (type, name, email, contact, address, added_date, added_by) VALUES (@type, @name, @email, @contact, @address, @added_date, @added_by)";
+                string sql = "INSERT INTO tbl_dea_cust (name, email, contact, address, added_date, added_by) VALUES (@name, @email, @contact, @address, @added_date, @added_by)";
                 //sql command to pass the value to query and execute
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 //Passing the value using parameters
-                cmd.Parameters.AddWithValue("@type", dc.type);
                 cmd.Parameters.AddWithValue("@name", dc.name);
                 cmd.Parameters.AddWithValue("@email", dc.email);
                 cmd.Parameters.AddWithValue("@contact", dc.contact);
@@ -105,11 +104,10 @@ namespace Billing_Management.DAL
             try
             {
                 //Writing sql query to update the values of dealer or customer
-                string sql = "UPDATE tbl_dea_cust SET type=@type, name=@name, email=@email, contact=@contact, address=@address, added_date=@added_date, added_by=@added_by WHERE id=@id";
+                string sql = "UPDATE tbl_dea_cust SET name=@name, email=@email, contact=@contact, address=@address, added_date=@added_date, added_by=@added_by WHERE id=@id";
                 //Passing the value in the query and execute it
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 //Passing the value through parameters
-                cmd.Parameters.AddWithValue("@type", dc.type);
                 cmd.Parameters.AddWithValue("@name", dc.name);
                 cmd.Parameters.AddWithValue("@email", dc.email);
                 cmd.Parameters.AddWithValue("@contact", dc.contact);
@@ -195,7 +193,7 @@ namespace Billing_Management.DAL
             try
             {
                 //Writing the code to search for dealer or customer
-                string sql = "SELECT * FROM tbl_dea_cust WHERE id LIKE '%" + keyword + "%' OR type LIKE '%"+keyword+"%' OR name LIKE '%"+keyword+"%'";
+                string sql = "SELECT * FROM tbl_dea_cust WHERE id LIKE '%" + keyword + "%' OR name LIKE '%"+keyword+"%'";
                 //sql command t execute the query
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 //sql data adapter to hold data tmporarily

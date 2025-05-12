@@ -1,5 +1,6 @@
 ﻿using Billing_Management.BLL;
 using Billing_Management.DAL;
+using ClinicProject2.UI;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -38,7 +39,7 @@ namespace Billing_Management.UI
                 //Need to open respective forms based on user type
                 switch (l.user_type)
                 {
-                    case "Admin":
+                    case "أدمن":
                         {
                             //Display Admin dashboard
                             frmAdminDashboard admin = new frmAdminDashboard();
@@ -47,7 +48,7 @@ namespace Billing_Management.UI
                         }
                         break;
 
-                    case "User":
+                    case "مستخدم":
                         {
                             //Display User dashboard
                             frmUserDashboard user = new frmUserDashboard();
@@ -55,6 +56,11 @@ namespace Billing_Management.UI
                             this.Hide();
 
                         }
+                        break;
+                    case "مختبر":
+                        frmLabDashoard dashboard = new frmLabDashoard();
+                        dashboard.Show();
+                        this.Hide();
                         break;
                     default:
                         {

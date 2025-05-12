@@ -6,6 +6,7 @@ using System.Windows.Forms;
 using Billing_Management;
 using Billing_Management.UI;
 using ClinicProject2.UI;
+using WinFormsApp1;
 
 namespace ClinicProject2
 {
@@ -19,7 +20,7 @@ namespace ClinicProject2
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmProducts());
+            Application.Run(new frmAdminDashboard());
         }
     }
 }

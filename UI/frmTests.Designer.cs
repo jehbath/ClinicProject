@@ -435,7 +435,7 @@
             this.btnAll.BackColor = System.Drawing.Color.Peru;
             this.btnAll.Font = new System.Drawing.Font("Tahoma", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAll.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnAll.Location = new System.Drawing.Point(1133, 137);
+            this.btnAll.Location = new System.Drawing.Point(1133, 138);
             this.btnAll.Name = "btnAll";
             this.btnAll.Size = new System.Drawing.Size(54, 33);
             this.btnAll.TabIndex = 90;
@@ -470,7 +470,7 @@
             this.btnDel.BackColor = System.Drawing.Color.Firebrick;
             this.btnDel.Font = new System.Drawing.Font("Tahoma", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDel.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnDel.Location = new System.Drawing.Point(1080, 137);
+            this.btnDel.Location = new System.Drawing.Point(1080, 138);
             this.btnDel.Name = "btnDel";
             this.btnDel.Size = new System.Drawing.Size(54, 33);
             this.btnDel.TabIndex = 86;
@@ -538,7 +538,7 @@
             this.btnChoose.BackColor = System.Drawing.Color.DarkCyan;
             this.btnChoose.Font = new System.Drawing.Font("Tahoma", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnChoose.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnChoose.Location = new System.Drawing.Point(1186, 137);
+            this.btnChoose.Location = new System.Drawing.Point(1186, 138);
             this.btnChoose.Name = "btnChoose";
             this.btnChoose.Size = new System.Drawing.Size(92, 33);
             this.btnChoose.TabIndex = 85;
@@ -559,10 +559,10 @@
             "Microscopic Examination",
             "Widal Test for Enterica",
             "Widal Test for Brucella"});
-            this.clbSelected.Location = new System.Drawing.Point(1126, 26);
+            this.clbSelected.Location = new System.Drawing.Point(1080, 26);
             this.clbSelected.Name = "clbSelected";
             this.clbSelected.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.clbSelected.Size = new System.Drawing.Size(152, 75);
+            this.clbSelected.Size = new System.Drawing.Size(198, 105);
             this.clbSelected.TabIndex = 84;
             // 
             // label78
