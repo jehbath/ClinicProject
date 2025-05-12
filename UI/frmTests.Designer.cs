@@ -350,7 +350,7 @@
             this.pnl_container.Controls.Add(this.panel1);
             this.pnl_container.Location = new System.Drawing.Point(0, 0);
             this.pnl_container.Name = "pnl_container";
-            this.pnl_container.Size = new System.Drawing.Size(1374, 910);
+            this.pnl_container.Size = new System.Drawing.Size(1374, 940);
             this.pnl_container.TabIndex = 0;
             this.pnl_container.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_container_Paint);
             // 
@@ -391,7 +391,7 @@
             this.panel3.Controls.Add(this.pnl_malaria);
             this.panel3.Location = new System.Drawing.Point(3, 143);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(1364, 764);
+            this.panel3.Size = new System.Drawing.Size(1364, 794);
             this.panel3.TabIndex = 87;
             // 
             // txtOther
@@ -422,7 +422,7 @@
             this.button1.BackColor = System.Drawing.Color.DarkCyan;
             this.button1.Font = new System.Drawing.Font("Tahoma", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.button1.Location = new System.Drawing.Point(1177, 184);
+            this.button1.Location = new System.Drawing.Point(1186, 658);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(109, 45);
             this.button1.TabIndex = 91;
@@ -1925,7 +1925,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.ClientSize = new System.Drawing.Size(1373, 894);
+            this.ClientSize = new System.Drawing.Size(1374, 977);
             this.Controls.Add(this.pnl_container);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "frmTests";

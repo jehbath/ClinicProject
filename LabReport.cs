@@ -538,7 +538,7 @@ namespace ClinicProject2 {
         
         [Browsable(false)]
         [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
-        public CrystalDecisions.Shared.IParameterField Parameter_styphio2 {
+        public CrystalDecisions.Shared.IParameterField Parameter_baborus {
             get {
                 return this.DataDefinition.ParameterFields[56];
             }
@@ -546,7 +546,7 @@ namespace ClinicProject2 {
         
         [Browsable(false)]
         [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
-        public CrystalDecisions.Shared.IParameterField Parameter_styphibo2 {
+        public CrystalDecisions.Shared.IParameterField Parameter_bmeitensis {
             get {
                 return this.DataDefinition.ParameterFields[57];
             }
