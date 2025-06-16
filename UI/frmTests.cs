@@ -482,7 +482,7 @@ namespace ClinicProject2.UI
                         {
                             clbSelected.SetItemChecked(i, false);
                         }
-                        /*try
+                        try
                         {
                             string reportPath = Path.Combine(System.Windows.Forms.Application.StartupPath, "LabReport.rpt");
                             ReportDocument report = new ReportDocument();
@@ -667,7 +667,7 @@ namespace ClinicProject2.UI
                         catch (Exception ex)
                         {
                             MessageBox.Show(ex.Message);
-                        }*/
+                        }
                         txtSearch.Text = "";
                         clearTests();
                         txtName.Text = "";

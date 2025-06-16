@@ -34,7 +34,7 @@ namespace Billing_Management.UI
             if (success == true)
             {
                 //Login Successful
-                MessageBox.Show("Login Successful.");
+                MessageBox.Show("تم تسجيل الدخول بنجاح !");
                 loggedIn = l.username;
                 //Need to open respective forms based on user type
                 switch (l.user_type)
@@ -65,7 +65,7 @@ namespace Billing_Management.UI
                     default:
                         {
                             //Display an error Message !
-                            MessageBox.Show("Invalid User Type.");
+                            MessageBox.Show("نوع مستخدم خاطئ !");
                         }
                         break;
                 }
@@ -73,15 +73,15 @@ namespace Billing_Management.UI
             else
             {
                 //Login Failed
-                MessageBox.Show("Login Failed. Try Again");
+                MessageBox.Show("لم يتم تسجيل الدخول. حاول مجددا !");
             }
         }
 
         private void pictureBoxClose_Click_1(object sender, EventArgs e)
         {
             //Message to confirm the close
-            string Message = "Are you sure you want to close the program ?";
-            string Title = "Close program";
+            string Message = "أتريد حقا إغلاق البرنامج ؟";
+            string Title = "إغلاق البرنامج";
             MessageBoxButtons Buttons = MessageBoxButtons.YesNo;
             DialogResult result = MessageBox.Show(Message, Title, Buttons, MessageBoxIcon.Question);
             if (result == DialogResult.Yes)

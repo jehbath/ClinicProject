@@ -62,7 +62,7 @@ namespace Billing_Management.UI
                 if (success == true)
                 {
                     //New category inserted successfully
-                    MessageBox.Show("Category added successfully.");
+                    MessageBox.Show("تم إضافة التصنيف بنجاج !");
                     Clear();
                     //Refresh data grid view
                     DataTable dt = dal.Select();
@@ -71,12 +71,12 @@ namespace Billing_Management.UI
                 else
                 {
                     //Failed to insert new category
-                    MessageBox.Show("Failed to add the category.");
+                    MessageBox.Show("لم تتم إضافة التصنيف بنجاح !");
                 }
             }
             else
             {
-                MessageBox.Show("Fill the title and description fields");
+                MessageBox.Show("قم بإضافة بيانات في حقول العنوان والوصف");
             }
 
         }
@@ -95,7 +95,7 @@ namespace Billing_Management.UI
             string CheckIfCategorySelected = txtCategoryID.Text;
             if (CheckIfCategorySelected == "")
             {
-                MessageBox.Show("Select the category you want to update from the table");
+                MessageBox.Show("قم بإختيار التصنيف المراد تحديثه من الجدول");
             }
             else
             {
@@ -110,8 +110,8 @@ namespace Billing_Management.UI
                 //Passing the ID of logged in user in added by field
                 c.added_by = usr.id;
                 //Display a message to confirm the update
-                string Message = "Are you sure about the update ?";
-                string Title = "Update category";
+                string Message = "أتريد حقا تحديث هذا التصنيف ؟";
+                string Title = "تحديث تصنيف";
                 MessageBoxButtons Buttons = MessageBoxButtons.YesNo;
                 DialogResult result = MessageBox.Show(Message, Title, Buttons, MessageBoxIcon.Question);
                 if (result == DialogResult.Yes)
@@ -122,7 +122,7 @@ namespace Billing_Management.UI
                     if (success == true)
                     {
                         //Category updated successfully
-                        MessageBox.Show("Category updated successfully.");
+                        MessageBox.Show("تم تحديث التصنيف بنجاج !");
                         Clear();
                         //Refresh data grid view
                         DataTable dt = dal.Select();
@@ -131,7 +131,7 @@ namespace Billing_Management.UI
                     else
                     {
                         //Failed to update category
-                        MessageBox.Show("Failed to update the category.");
+                        MessageBox.Show("لم يتم تحديث التصنيف بنجاح !");
                     }
                 }
                 else
@@ -146,15 +146,15 @@ namespace Billing_Management.UI
             string CheckIfCategorySelected = txtCategoryID.Text;
             if (CheckIfCategorySelected == "")
             {
-                MessageBox.Show("Select the category you want to delete from the table");
+                MessageBox.Show("قم بإختيار التصنيف المراد حذفه من الجدول");
             }
             else
             {
                 //Get the id of category that we want to delete it
                 c.id = int.Parse(txtCategoryID.Text);
                 //Display a message to confirm the update
-                string Message = "Are you sure about the delete ?";
-                string Title = "Delete category";
+                string Message = "هل أنت متأكد من حذف هذا التصنيف ؟";
+                string Title = "حذف التصنيف";
                 MessageBoxButtons Buttons = MessageBoxButtons.YesNo;
                 DialogResult result = MessageBox.Show(Message, Title, Buttons, MessageBoxIcon.Warning);
                 if (result == DialogResult.Yes)
@@ -165,7 +165,7 @@ namespace Billing_Management.UI
                     if (success == true)
                     {
                         //Category deleted successfully
-                        MessageBox.Show("Category deleted successfully.");
+                        MessageBox.Show("تم حذف التصنيف بنجاح");
                         Clear();
                         //Refreshing data grid view
                         DataTable dt = dal.Select();
@@ -174,7 +174,7 @@ namespace Billing_Management.UI
                     else
                     {
                         //Failed to delete category
-                        MessageBox.Show("Failed to delete the category.");
+                        MessageBox.Show("فشل في حذف التصنيف !");
                     }
                 }
                 else

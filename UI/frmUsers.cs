@@ -55,7 +55,7 @@ namespace Billing_Management.UI
             string CheckIfUserSelected = txtUserID.Text;
             if (CheckIfUserSelected == "")
             {
-                MessageBox.Show("Select the user you want to update from the table");
+                MessageBox.Show("اختر المستخدم الذي تريد تحديثه من الجدول");
             }
             else
             {
@@ -76,8 +76,8 @@ namespace Billing_Management.UI
                 userBLL usr = dal.GetIDFromUsername(loggedUser);
                 u.added_by = usr.id;
                 //Display a message to confirm the update
-                string Message = "Are you sure about the update ?";
-                string Title = "Update user";
+                string Message = "هل أنت متأكد بشأن التحديث ؟";
+                string Title = "تحديث مستخدم";
                 MessageBoxButtons Buttons = MessageBoxButtons.YesNo;
                 DialogResult result = MessageBox.Show(Message, Title, Buttons, MessageBoxIcon.Question);
                 if (result == DialogResult.Yes)
@@ -109,15 +109,15 @@ namespace Billing_Management.UI
             string CheckIfUserSelected = txtUserID.Text;
             if (CheckIfUserSelected == "")
             {
-                MessageBox.Show("Select the user you want to delete from the table");
+                MessageBox.Show("اختر المستخدم الذي تريد حذفه من الجدول");
             }
             else
             {
                 //Getting user ID from the form
                 u.id = int.Parse((txtUserID.Text));
                 //Display a message to confirm the update
-                string Message = "Are you sure about the delete ?";
-                string Title = "Delete user";
+                string Message = "هل أنت متأكد من حذفك للمستخدم ؟";
+                string Title = "حذف مستخدم";
                 MessageBoxButtons Buttons = MessageBoxButtons.YesNo;
                 DialogResult result = MessageBox.Show(Message, Title, Buttons, MessageBoxIcon.Warning);
                 if (result == DialogResult.Yes)
