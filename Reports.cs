@@ -16,14 +16,14 @@ namespace ClinicProject2 {
     using CrystalDecisions.CrystalReports.Engine;
     
     
-    public class Report : ReportClass {
+    public class Reports : ReportClass {
         
-        public Report() {
+        public Reports() {
         }
         
         public override string ResourceName {
             get {
-                return "Report.rpt";
+                return "Reports.rpt";
             }
             set {
                 // Do nothing
@@ -41,7 +41,7 @@ namespace ClinicProject2 {
         
         public override string FullResourceName {
             get {
-                return "ClinicProject2.Report.rpt";
+                return "ClinicProject2.Reports.rpt";
             }
             set {
                 // Do nothing
@@ -98,7 +98,7 @@ namespace ClinicProject2 {
         
         [Browsable(false)]
         [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
-        public CrystalDecisions.Shared.IParameterField Parameter_total {
+        public CrystalDecisions.Shared.IParameterField Parameter_subtotal {
             get {
                 return this.DataDefinition.ParameterFields[1];
             }
@@ -106,7 +106,7 @@ namespace ClinicProject2 {
         
         [Browsable(false)]
         [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
-        public CrystalDecisions.Shared.IParameterField Parameter_discount {
+        public CrystalDecisions.Shared.IParameterField Parameter_paid {
             get {
                 return this.DataDefinition.ParameterFields[2];
             }
@@ -114,7 +114,7 @@ namespace ClinicProject2 {
         
         [Browsable(false)]
         [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
-        public CrystalDecisions.Shared.IParameterField Parameter_vat {
+        public CrystalDecisions.Shared.IParameterField Parameter_return {
             get {
                 return this.DataDefinition.ParameterFields[3];
             }
@@ -122,7 +122,7 @@ namespace ClinicProject2 {
         
         [Browsable(false)]
         [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
-        public CrystalDecisions.Shared.IParameterField Parameter_subtotal {
+        public CrystalDecisions.Shared.IParameterField Parameter_vat {
             get {
                 return this.DataDefinition.ParameterFields[4];
             }
@@ -130,7 +130,7 @@ namespace ClinicProject2 {
         
         [Browsable(false)]
         [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
-        public CrystalDecisions.Shared.IParameterField Parameter_paid {
+        public CrystalDecisions.Shared.IParameterField Parameter_discount {
             get {
                 return this.DataDefinition.ParameterFields[5];
             }
@@ -138,7 +138,7 @@ namespace ClinicProject2 {
         
         [Browsable(false)]
         [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
-        public CrystalDecisions.Shared.IParameterField Parameter_return {
+        public CrystalDecisions.Shared.IParameterField Parameter_total {
             get {
                 return this.DataDefinition.ParameterFields[6];
             }
@@ -146,9 +146,9 @@ namespace ClinicProject2 {
     }
     
     [System.Drawing.ToolboxBitmapAttribute(typeof(CrystalDecisions.Shared.ExportOptions), "report.bmp")]
-    public class CachedReport : Component, ICachedReport {
+    public class CachedReports : Component, ICachedReport {
         
-        public CachedReport() {
+        public CachedReports() {
         }
         
         [Browsable(false)]
@@ -185,7 +185,7 @@ namespace ClinicProject2 {
         }
         
         public virtual CrystalDecisions.CrystalReports.Engine.ReportDocument CreateReport() {
-            Report rpt = new Report();
+            Reports rpt = new Reports();
             rpt.Site = this.Site;
             return rpt;
         }

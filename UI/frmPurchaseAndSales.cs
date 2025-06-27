@@ -30,91 +30,6 @@ namespace Billing_Management.UI
         transactionDAL tDAL = new transactionDAL();
         transactionDetailDAL tdDAL = new transactionDetailDAL();
         public DataTable transactionDT = new DataTable();
-        private void frmPurchaseAndSales_Load(object sender, EventArgs e)
-        {
-            
-        }
-
-        private void txtSearch_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnAdd_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void txtDiscount_TextChanged(object sender, EventArgs e)
-        {
-        }
-
-        private void txtVat_TextChanged(object sender, EventArgs e)
-        {
-        }
-
-        private void txtPaidAmount_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnSave_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void cmbSearchProduct_TextChanged(object sender, EventArgs e)
-        {
-        }
-
-        private void cmbSearchProduct_SelectedIndexChanged(object sender, EventArgs e)
-        {
-        }
-
-        private void txtSubTotal_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void dgvAddedProducts_RowHeaderMouseClick(object sender, DataGridViewCellMouseEventArgs e)
-        {
-
-        }
-
-        private void btnDiscount_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnVat_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void dgvAddedProducts_RowDividerDoubleClick(object sender, DataGridViewRowDividerDoubleClickEventArgs e)
-        {
-        }
-
-        private void dgvAddedProducts_RowHeaderMouseDoubleClick(object sender, DataGridViewCellMouseEventArgs e)
-        {
-
-        }
-
-        private void txtReturnAmount_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void txtProductsearch_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void pictureBox1_Click(object sender, EventArgs e)
-        {
-
-        }
-
 
         private void btnVat_Click_1(object sender, EventArgs e)
         {
@@ -160,16 +75,6 @@ namespace Billing_Management.UI
             }
         }
 
-        private void pnl_container_Paint(object sender, PaintEventArgs e)
-        {
-            
-        }
-
-        private void lblTop2_Click(object sender, EventArgs e)
-        {
-
-        }
-
         private void txtSearch_TextChanged_2(object sender, EventArgs e)
         {
             //Get the keyword from the textbox
@@ -195,13 +100,13 @@ namespace Billing_Management.UI
         private void btnAdd_Click_1(object sender, EventArgs e)
         {
             //Created in frmuserdashboard
-            /* if (transactionDT.Columns.Count == 0) 
+            if (transactionDT.Columns.Count == 0)
             {
-                transactionDT.Columns.Add("ProductName", typeof(string));
-                transactionDT.Columns.Add("Rate", typeof(decimal));
-                transactionDT.Columns.Add("Qty", typeof(decimal));
-                transactionDT.Columns.Add("Total", typeof(decimal));
-            }*/
+                transactionDT.Columns.Add("اسم المنتج", typeof(string));
+                transactionDT.Columns.Add("السعر", typeof(decimal));
+                transactionDT.Columns.Add("الكمية", typeof(decimal));
+                transactionDT.Columns.Add("المجموع", typeof(decimal));
+            }
             //Check if the product selected or not 
             string CheckProduct = txtNameProduct.Text;
             string CheckQty = txtQuantity.Text;
@@ -362,7 +267,8 @@ namespace Billing_Management.UI
                 {
                     transactionDT.TableName = "transactionDT";
                     // 1. تحميل التقرير من مجلد المشروع
-                    string reportPath = "C:\\Users\\DELL\\source\\repos\\ClinicProject2\\Report.rpt";
+                    string reportPath = "C:\\Users\\Wolf2\\source\\repos\\therealsnoo\\ClinicProject\\Reports.rpt";
+                    MessageBox.Show(reportPath);
                     // 2. إنشاء تقرير جديد
                     ReportDocument report = new ReportDocument();
                     // 3. تحميل التقرير من المسار

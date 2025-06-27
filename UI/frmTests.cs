@@ -221,20 +221,15 @@ namespace ClinicProject2.UI
             clearPnl4();
             clearPnl5();
             clearPnl6();
-            pnl_malaria.Visible = false;
-            lbl_malaria.Visible = false;
-            pnl1.Visible = false;
-            pnl2.Visible = false;
-            pnl3.Visible = false;
-            pnl4.Visible = false;
-            pnl5.Visible = false;
-            pnl6.Visible = false;
-            lbl1.Visible = false;
-            lbl2.Visible = false;
-            lbl3.Visible = false;
-            lbl4.Visible = false;
-            lbl5.Visible = false;
-            lbl6.Visible = false;
+            foreach (Control control in panel3.Controls)
+            {
+                if ((control is Label || control is Panel) && control.Name != "label78")
+                {
+                    control.Visible = false;
+                }
+            }
+            txtOther.Visible = false;
+            rdOther.Checked = false;
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -280,8 +275,14 @@ namespace ClinicProject2.UI
         entericaBrucellaDAL entericaBrucellaDAL = new entericaBrucellaDAL();
         resultDAL resultDAL = new resultDAL();
         int resultID;
+        DataTable dummyDT = new DataTable();
         private void button1_Click_1(object sender, EventArgs e)
         {
+            if (dummyDT.Columns.Count == 0)
+            {
+                dummyDT.Columns.Add("T1", typeof(string));
+                dummyDT.Rows.Add("T1");
+            }
             string v = DateTime.Now.ToString("dd/MM/yyyy HH:mm tt");
             string deaCustName = txtName.Text;
             DeaCustBLL dc = dcDAL.GetdeacustIDfromname(deaCustName);
@@ -484,12 +485,15 @@ namespace ClinicProject2.UI
                         }
                         try
                         {
-                            string reportPath = Path.Combine(System.Windows.Forms.Application.StartupPath, "LabReport.rpt");
+                            // قم بوضع اعمدة للجدول الوهمي واضف بيانات وهمية 
+                            string reportPath = "C:\\Users\\Wolf2\\source\\repos\\therealsnoo\\ClinicProject\\LabReport.rpt";
                             ReportDocument report = new ReportDocument();
                             report.Load(reportPath);
+                            report.SetDataSource(dummyDT);
                             report.SetParameterValue("date", v);
                             report.SetParameterValue("Patient", txtName.Text);
                             report.SetParameterValue("billnumber", resultID);
+                            report.SetParameterValue("otherinvestigation", result.otherInvestigation);
                             for (int i = 0; i < selectedTests.Count; i++)
                             {
                                 if (pnl_malaria.Visible == true)
@@ -513,6 +517,7 @@ namespace ClinicProject2.UI
                                     report.SetParameterValue("blood grouping", txtBlood.Text);
                                     report.SetParameterValue("rh", txtRh.Text);
                                     report.SetParameterValue("serbatine", txtSerbatine.Text);
+                                    pnl_malaria.Visible = false;
                                 }
                                 else if (pnl1.Visible == true)
                                 {
@@ -524,30 +529,31 @@ namespace ClinicProject2.UI
                                         report.SetParameterValue("sugar1", txtSugar.Text);
                                         report.SetParameterValue("acetone1", txtAcetone.Text);
                                         report.SetParameterValue("protein1", txtProtien.Text);
-                                        report.SetParameterValue("bilepigments1", txtBilePigments.Text);
+                                        report.SetParameterValue("bilepigements1", txtBilePigments.Text);
                                     }
                                     else if (lbl1.Text == "Stool General")
                                     {
-                                        report.SetParameterValue("color2", txtColor2.Text);
-                                        report.SetParameterValue("reaction2", txtReaction2.Text);
-                                        report.SetParameterValue("albumin2", txtAlbumin2.Text);
-                                        report.SetParameterValue("sugar2", txtSugar2.Text);
-                                        report.SetParameterValue("acetone2", txtAcetone2.Text);
-                                        report.SetParameterValue("protein2", txtProtien2.Text);
-                                        report.SetParameterValue("bilepigments2", txtBilePigments2.Text);
+                                        report.SetParameterValue("color2", txtColor.Text);
+                                        report.SetParameterValue("reaction2", txtReaction.Text);
+                                        report.SetParameterValue("albumin2", txtAlbumin.Text);
+                                        report.SetParameterValue("sugar2", txtSugar.Text);
+                                        report.SetParameterValue("acetone2", txtAcetone.Text);
+                                        report.SetParameterValue("protein2", txtProtien.Text);
+                                        report.SetParameterValue("bilepigements2", txtBilePigments.Text);
                                     }
+                                    pnl1.Visible = false;
                                 }
                                 else if (pnl2.Visible == true)
                                 {
                                     if (lbl2.Text == "Urine General")
                                     {
-                                        report.SetParameterValue("color1", txtColor.Text);
-                                        report.SetParameterValue("reaction1", txtReaction.Text);
-                                        report.SetParameterValue("albumin1", txtAlbumin.Text);
-                                        report.SetParameterValue("sugar1", txtSugar.Text);
-                                        report.SetParameterValue("acetone1", txtAcetone.Text);
-                                        report.SetParameterValue("protein1", txtProtien.Text);
-                                        report.SetParameterValue("bilepigments1", txtBilePigments.Text);
+                                        report.SetParameterValue("color1", txtColor2.Text);
+                                        report.SetParameterValue("reaction1", txtReaction2.Text);
+                                        report.SetParameterValue("albumin1", txtAlbumin2.Text);
+                                        report.SetParameterValue("sugar1", txtSugar2.Text);
+                                        report.SetParameterValue("acetone1", txtAcetone2.Text);
+                                        report.SetParameterValue("protein1", txtProtien2.Text);
+                                        report.SetParameterValue("bilepigements1", txtBilePigments2.Text);
                                     }
                                     else if (lbl2.Text == "Stool General")
                                     {
@@ -557,94 +563,99 @@ namespace ClinicProject2.UI
                                         report.SetParameterValue("sugar2", txtSugar2.Text);
                                         report.SetParameterValue("acetone2", txtAcetone2.Text);
                                         report.SetParameterValue("protein2", txtProtien2.Text);
-                                        report.SetParameterValue("bilepigments2", txtBilePigments2.Text);
+                                        report.SetParameterValue("bilepigements2", txtBilePigments2.Text);
                                     }
-                                    else if (pnl3.Visible == true)
-                                    {
-                                        if (lbl3.Text == "Deposit Examination")
-                                        {
-                                            report.SetParameterValue("pscells1", txtPuscells.Text);
-                                            report.SetParameterValue("rbcs1", txtRbcs.Text);
-                                            report.SetParameterValue("epithcells1", txtEpithCells.Text);
-                                            report.SetParameterValue("cast1", txtCast.Text);
-                                            report.SetParameterValue("crystal1", txtCrystals.Text);
-                                            report.SetParameterValue("casts1", txtCasts.Text);
-                                            report.SetParameterValue("ova1", txtOva.Text);
-                                            report.SetParameterValue("worms1", txtWorms.Text);
-                                            report.SetParameterValue("others1", txtOthers.Text);
-                                        }
-                                        else
-                                        {
-                                            report.SetParameterValue("pscells2", txtPuscells2.Text);
-                                            report.SetParameterValue("rbcs2", txtRbcs2.Text);
-                                            report.SetParameterValue("epithcells2", txtEpithCells2.Text);
-                                            report.SetParameterValue("cast2", txtCast2.Text);
-                                            report.SetParameterValue("crystal2", txtCrystals2.Text);
-                                            report.SetParameterValue("casts2", txtCasts2.Text);
-                                            report.SetParameterValue("ova2", txtOva2.Text);
-                                            report.SetParameterValue("worms2", txtWorms2.Text);
-                                            report.SetParameterValue("others2", txtOthers2.Text);
-                                        }
-                                    }
-                                    else if (pnl4.Visible == true)
-                                    {
-                                        if (lbl4.Text == "Deposit Examination")
-                                        {
-                                            report.SetParameterValue("pscells1", txtPuscells.Text);
-                                            report.SetParameterValue("rbcs1", txtRbcs.Text);
-                                            report.SetParameterValue("epithcells1", txtEpithCells.Text);
-                                            report.SetParameterValue("cast1", txtCast.Text);
-                                            report.SetParameterValue("crystal1", txtCrystals.Text);
-                                            report.SetParameterValue("casts1", txtCasts.Text);
-                                            report.SetParameterValue("ova1", txtOva.Text);
-                                            report.SetParameterValue("worms1", txtWorms.Text);
-                                            report.SetParameterValue("others1", txtOthers.Text);
-                                        }
-                                        else
-                                        {
-                                            report.SetParameterValue("pscells2", txtPuscells2.Text);
-                                            report.SetParameterValue("rbcs2", txtRbcs2.Text);
-                                            report.SetParameterValue("epithcells2", txtEpithCells2.Text);
-                                            report.SetParameterValue("cast2", txtCast2.Text);
-                                            report.SetParameterValue("crystal2", txtCrystals2.Text);
-                                            report.SetParameterValue("casts2", txtCasts2.Text);
-                                            report.SetParameterValue("ova2", txtOva2.Text);
-                                            report.SetParameterValue("worms2", txtWorms2.Text);
-                                            report.SetParameterValue("others2", txtOthers2.Text);
-                                        }
-                                    }
-                                    else if (pnl5.Visible == true)
-                                    {
-                                        if (lbl5.Text == "Widal Test for Enterica")
-                                        {
-                                            MessageBox.Show("Widal Test for Enterica");
-                                            report.SetParameterValue("styphio1", txtSO.Text);
-                                            report.SetParameterValue("styphibo1", txtSBO.Text);
-                                            report.SetParameterValue("titer1", txtTiter.Text);
-                                        }
-                                        else
-                                        {
-                                            report.SetParameterValue("baborus", txtSO2.Text);
-                                            report.SetParameterValue("bmeitensis", txtSBO2.Text);
-                                            report.SetParameterValue("titer2", txtTiter2.Text);
-                                        }
-                                    }
-                                    else if (pnl6.Visible == true)
-                                    {
-                                        if (lbl6.Text == "Widal Test for Enterica")
-                                        {
-                                            report.SetParameterValue("styphio1", txtSO.Text);
-                                            report.SetParameterValue("styphibo1", txtSBO.Text);
-                                            report.SetParameterValue("titer1", txtTiter.Text);
-                                        }
-                                        else
-                                        {
-                                            report.SetParameterValue("baborus", txtSO2.Text);
-                                            report.SetParameterValue("bmeitensis", txtSBO2.Text);
-                                            report.SetParameterValue("titer2", txtTiter2.Text);
-                                        }
-                                    }
+                                    pnl2.Visible = false;
                                 }
+                                else if (pnl3.Visible == true)
+                                {
+                                    if (lbl3.Text == "Deposit Examination")
+                                    {
+                                        report.SetParameterValue("pscells1", txtPuscells.Text);
+                                        report.SetParameterValue("rbcs1", txtRbcs.Text);
+                                        report.SetParameterValue("epithcells1", txtEpithCells.Text);
+                                        report.SetParameterValue("cast1", txtCast.Text);
+                                        report.SetParameterValue("crystal1", txtCrystals.Text);
+                                        report.SetParameterValue("casts1", txtCasts.Text);
+                                        report.SetParameterValue("ova1", txtOva.Text);
+                                        report.SetParameterValue("worms1", txtWorms.Text);
+                                        report.SetParameterValue("others1", txtOthers.Text);
+                                    }
+                                    else
+                                    {
+                                        report.SetParameterValue("pscells2", txtPuscells.Text);
+                                        report.SetParameterValue("rbcs2", txtRbcs.Text);
+                                        report.SetParameterValue("epithcells2", txtEpithCells.Text);
+                                        report.SetParameterValue("cast2", txtCast.Text);
+                                        report.SetParameterValue("crystals2", txtCrystals.Text);
+                                        report.SetParameterValue("casts2", txtCasts.Text);
+                                        report.SetParameterValue("ova2", txtOva.Text);
+                                        report.SetParameterValue("worms2", txtWorms.Text);
+                                        report.SetParameterValue("others2", txtOthers.Text);
+                                    }
+                                    pnl3.Visible = false;
+                                }
+                                else if (pnl4.Visible == true)
+                                {
+                                    if (lbl4.Text == "Deposit Examination")
+                                    {
+                                        report.SetParameterValue("pscells1", txtPuscells2.Text);
+                                        report.SetParameterValue("rbcs1", txtRbcs2.Text);
+                                        report.SetParameterValue("epithcells1", txtEpithCells2.Text);
+                                        report.SetParameterValue("cast1", txtCast2.Text);
+                                        report.SetParameterValue("crystal1", txtCrystals2.Text);
+                                        report.SetParameterValue("casts1", txtCasts2.Text);
+                                        report.SetParameterValue("ova1", txtOva2.Text);
+                                        report.SetParameterValue("worms1", txtWorms2.Text);
+                                        report.SetParameterValue("others1", txtOthers2.Text);
+                                    }
+                                    else
+                                    {
+                                        report.SetParameterValue("pscells2", txtPuscells2.Text);
+                                        report.SetParameterValue("rbcs2", txtRbcs2.Text);
+                                        report.SetParameterValue("epithcells2", txtEpithCells2.Text);
+                                        report.SetParameterValue("cast2", txtCast2.Text);
+                                        report.SetParameterValue("crystals2", txtCrystals2.Text);
+                                        report.SetParameterValue("casts2", txtCasts2.Text);
+                                        report.SetParameterValue("ova2", txtOva2.Text);
+                                        report.SetParameterValue("worms2", txtWorms2.Text);
+                                        report.SetParameterValue("others2", txtOthers2.Text);
+                                    }
+                                    pnl4.Visible = false;
+                                }
+                                else if (pnl5.Visible == true)
+                                {
+                                    if (lbl5.Text == "Widal Test for Enterica")
+                                    {
+                                        report.SetParameterValue("styphio1", txtSO.Text);
+                                        report.SetParameterValue("styphibo1", txtSBO.Text);
+                                        report.SetParameterValue("titer1", txtTiter.Text);
+                                    }
+                                    else
+                                    {
+                                        report.SetParameterValue("baborus", txtSO.Text);
+                                        report.SetParameterValue("bmeitensis", txtSBO.Text);
+                                        report.SetParameterValue("titer2", txtTiter.Text);
+                                    }
+                                    pnl5.Visible = false;
+                                }
+                                else if (pnl6.Visible == true)
+                                {
+                                    if (lbl6.Text == "Widal Test for Enterica")
+                                    {
+                                        report.SetParameterValue("styphio1", txtSO2.Text);
+                                        report.SetParameterValue("styphibo1", txtSBO2.Text);
+                                        report.SetParameterValue("titer1", txtTiter2.Text);
+                                    }
+                                    else
+                                    {
+                                        report.SetParameterValue("baborus", txtSO2.Text);
+                                        report.SetParameterValue("bmeitensis", txtSBO2.Text);
+                                        report.SetParameterValue("titer2", txtTiter2.Text);
+                                    }
+                                    pnl6.Visible = false;
+                                }
+                            }
 
                                 // 6. إنشاء نافذة جديدة لعرض التقرير (معاينة)
                                 Form previewForm = new Form();
@@ -662,7 +673,6 @@ namespace ClinicProject2.UI
 
                                 // 9. عرض النافذة
                                 previewForm.ShowDialog();
-                            }
                         }
                         catch (Exception ex)
                         {
@@ -674,6 +684,9 @@ namespace ClinicProject2.UI
                         txtEmail.Text = "";
                         txtContact.Text = "";
                         txtAddress.Text = "";
+                        txtOther.Text = "";
+                        txtOther.Visible = false;
+                        rdOther.Checked = false;
                     }
                     else
                     {

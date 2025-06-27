@@ -279,13 +279,13 @@ namespace ClinicProject2 {
         [global::System.Xml.Serialization.XmlSchemaProviderAttribute("GetTypedTableSchema")]
         public partial class transactionsDataTable : global::System.Data.TypedTableBase<transactionsRow> {
             
-            private global::System.Data.DataColumn columnProduct_Name;
+            private global::System.Data.DataColumn columnاسم_المنتج;
             
-            private global::System.Data.DataColumn columnPrice;
+            private global::System.Data.DataColumn columnالسعر;
             
-            private global::System.Data.DataColumn columnQuantity;
+            private global::System.Data.DataColumn columnالكمية;
             
-            private global::System.Data.DataColumn columnTotal;
+            private global::System.Data.DataColumn columnالمجموع;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
@@ -322,33 +322,33 @@ namespace ClinicProject2 {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public global::System.Data.DataColumn Product_NameColumn {
+            public global::System.Data.DataColumn اسم_المنتجColumn {
                 get {
-                    return this.columnProduct_Name;
+                    return this.columnاسم_المنتج;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public global::System.Data.DataColumn PriceColumn {
+            public global::System.Data.DataColumn السعرColumn {
                 get {
-                    return this.columnPrice;
+                    return this.columnالسعر;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public global::System.Data.DataColumn QuantityColumn {
+            public global::System.Data.DataColumn الكميةColumn {
                 get {
-                    return this.columnQuantity;
+                    return this.columnالكمية;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public global::System.Data.DataColumn TotalColumn {
+            public global::System.Data.DataColumn المجموعColumn {
                 get {
-                    return this.columnTotal;
+                    return this.columnالمجموع;
                 }
             }
             
@@ -389,13 +389,13 @@ namespace ClinicProject2 {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public transactionsRow AddtransactionsRow(string Product_Name, string Price, string Quantity, string Total) {
+            public transactionsRow AddtransactionsRow(string اسم_المنتج, string السعر, string الكمية, string المجموع) {
                 transactionsRow rowtransactionsRow = ((transactionsRow)(this.NewRow()));
                 object[] columnValuesArray = new object[] {
-                        Product_Name,
-                        Price,
-                        Quantity,
-                        Total};
+                        اسم_المنتج,
+                        السعر,
+                        الكمية,
+                        المجموع};
                 rowtransactionsRow.ItemArray = columnValuesArray;
                 this.Rows.Add(rowtransactionsRow);
                 return rowtransactionsRow;
@@ -418,23 +418,23 @@ namespace ClinicProject2 {
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             internal void InitVars() {
-                this.columnProduct_Name = base.Columns["Product Name"];
-                this.columnPrice = base.Columns["Price"];
-                this.columnQuantity = base.Columns["Quantity"];
-                this.columnTotal = base.Columns["Total"];
+                this.columnاسم_المنتج = base.Columns["اسم المنتج"];
+                this.columnالسعر = base.Columns["السعر"];
+                this.columnالكمية = base.Columns["الكمية"];
+                this.columnالمجموع = base.Columns["المجموع"];
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             private void InitClass() {
-                this.columnProduct_Name = new global::System.Data.DataColumn("Product Name", typeof(string), null, global::System.Data.MappingType.Element);
-                base.Columns.Add(this.columnProduct_Name);
-                this.columnPrice = new global::System.Data.DataColumn("Price", typeof(string), null, global::System.Data.MappingType.Element);
-                base.Columns.Add(this.columnPrice);
-                this.columnQuantity = new global::System.Data.DataColumn("Quantity", typeof(string), null, global::System.Data.MappingType.Element);
-                base.Columns.Add(this.columnQuantity);
-                this.columnTotal = new global::System.Data.DataColumn("Total", typeof(string), null, global::System.Data.MappingType.Element);
-                base.Columns.Add(this.columnTotal);
+                this.columnاسم_المنتج = new global::System.Data.DataColumn("اسم المنتج", typeof(string), null, global::System.Data.MappingType.Element);
+                base.Columns.Add(this.columnاسم_المنتج);
+                this.columnالسعر = new global::System.Data.DataColumn("السعر", typeof(string), null, global::System.Data.MappingType.Element);
+                base.Columns.Add(this.columnالسعر);
+                this.columnالكمية = new global::System.Data.DataColumn("الكمية", typeof(string), null, global::System.Data.MappingType.Element);
+                base.Columns.Add(this.columnالكمية);
+                this.columnالمجموع = new global::System.Data.DataColumn("المجموع", typeof(string), null, global::System.Data.MappingType.Element);
+                base.Columns.Add(this.columnالمجموع);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -577,114 +577,114 @@ namespace ClinicProject2 {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public string Product_Name {
+            public string اسم_المنتج {
                 get {
                     try {
-                        return ((string)(this[this.tabletransactions.Product_NameColumn]));
+                        return ((string)(this[this.tabletransactions.اسم_المنتجColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'Product Name\' in table \'transactions\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'اسم المنتج\' in table \'transactions\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tabletransactions.Product_NameColumn] = value;
+                    this[this.tabletransactions.اسم_المنتجColumn] = value;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public string Price {
+            public string السعر {
                 get {
                     try {
-                        return ((string)(this[this.tabletransactions.PriceColumn]));
+                        return ((string)(this[this.tabletransactions.السعرColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'Price\' in table \'transactions\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'السعر\' in table \'transactions\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tabletransactions.PriceColumn] = value;
+                    this[this.tabletransactions.السعرColumn] = value;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public string Quantity {
+            public string الكمية {
                 get {
                     try {
-                        return ((string)(this[this.tabletransactions.QuantityColumn]));
+                        return ((string)(this[this.tabletransactions.الكميةColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'Quantity\' in table \'transactions\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'الكمية\' in table \'transactions\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tabletransactions.QuantityColumn] = value;
+                    this[this.tabletransactions.الكميةColumn] = value;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public string Total {
+            public string المجموع {
                 get {
                     try {
-                        return ((string)(this[this.tabletransactions.TotalColumn]));
+                        return ((string)(this[this.tabletransactions.المجموعColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'Total\' in table \'transactions\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'المجموع\' in table \'transactions\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tabletransactions.TotalColumn] = value;
+                    this[this.tabletransactions.المجموعColumn] = value;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public bool IsProduct_NameNull() {
-                return this.IsNull(this.tabletransactions.Product_NameColumn);
+            public bool Isاسم_المنتجNull() {
+                return this.IsNull(this.tabletransactions.اسم_المنتجColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void SetProduct_NameNull() {
-                this[this.tabletransactions.Product_NameColumn] = global::System.Convert.DBNull;
+            public void Setاسم_المنتجNull() {
+                this[this.tabletransactions.اسم_المنتجColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public bool IsPriceNull() {
-                return this.IsNull(this.tabletransactions.PriceColumn);
+            public bool IsالسعرNull() {
+                return this.IsNull(this.tabletransactions.السعرColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void SetPriceNull() {
-                this[this.tabletransactions.PriceColumn] = global::System.Convert.DBNull;
+            public void SetالسعرNull() {
+                this[this.tabletransactions.السعرColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public bool IsQuantityNull() {
-                return this.IsNull(this.tabletransactions.QuantityColumn);
+            public bool IsالكميةNull() {
+                return this.IsNull(this.tabletransactions.الكميةColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void SetQuantityNull() {
-                this[this.tabletransactions.QuantityColumn] = global::System.Convert.DBNull;
+            public void SetالكميةNull() {
+                this[this.tabletransactions.الكميةColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public bool IsTotalNull() {
-                return this.IsNull(this.tabletransactions.TotalColumn);
+            public bool IsالمجموعNull() {
+                return this.IsNull(this.tabletransactions.المجموعColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void SetTotalNull() {
-                this[this.tabletransactions.TotalColumn] = global::System.Convert.DBNull;
+            public void SetالمجموعNull() {
+                this[this.tabletransactions.المجموعColumn] = global::System.Convert.DBNull;
             }
         }
         

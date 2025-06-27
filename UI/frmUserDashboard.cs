@@ -44,11 +44,6 @@ namespace Billing_Management
         private void salesToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmPurchaseAndSales frmPurchaseAndSales = new frmPurchaseAndSales();
-            //Specify the columns for our transaction data table
-            frmPurchaseAndSales.transactionDT.Columns.Add("Product Name");
-            frmPurchaseAndSales.transactionDT.Columns.Add("Price");
-            frmPurchaseAndSales.transactionDT.Columns.Add("Quantity");
-            frmPurchaseAndSales.transactionDT.Columns.Add("Total");
             pnl_container.Controls.Clear();
             pnl_container.Controls.Add(frmPurchaseAndSales.pnl_container);
         }

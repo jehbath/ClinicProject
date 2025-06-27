@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="malariaDT" targetNamespace="http://tempuri.org/malariaDT.xsd" xmlns:mstns="http://tempuri.org/malariaDT.xsd" xmlns="http://tempuri.org/malariaDT.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="malariaDT" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="malariaDT" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="malariaDT">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dummy" msprop:Generator_RowEvHandlerName="dummyRowChangeEventHandler" msprop:Generator_RowDeletedName="dummyRowDeleted" msprop:Generator_RowDeletingName="dummyRowDeleting" msprop:Generator_RowEvArgName="dummyRowChangeEvent" msprop:Generator_TablePropName="dummy" msprop:Generator_RowChangedName="dummyRowChanged" msprop:Generator_UserTableName="dummy" msprop:Generator_RowChangingName="dummyRowChanging" msprop:Generator_RowClassName="dummyRow" msprop:Generator_TableClassName="dummyDataTable" msprop:Generator_TableVarName="tabledummy">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="T1" msprop:Generator_ColumnPropNameInTable="T1Column" msprop:Generator_ColumnPropNameInRow="T1" msprop:Generator_UserColumnName="T1" msprop:Generator_ColumnVarNameInTable="columnT1" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

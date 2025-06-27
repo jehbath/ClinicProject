@@ -29,7 +29,9 @@
         private void InitializeComponent()
         {
             this.panel2 = new System.Windows.Forms.Panel();
+            this.txtOther = new System.Windows.Forms.TextBox();
             this.dtpBillDate = new System.Windows.Forms.DateTimePicker();
+            this.rdOther = new System.Windows.Forms.RadioButton();
             this.txtEmail = new System.Windows.Forms.TextBox();
             this.txtContact = new System.Windows.Forms.TextBox();
             this.txtAddress = new System.Windows.Forms.TextBox();
@@ -44,8 +46,6 @@
             this.pnl_container = new System.Windows.Forms.Panel();
             this.label69 = new System.Windows.Forms.Label();
             this.panel3 = new System.Windows.Forms.Panel();
-            this.txtOther = new System.Windows.Forms.TextBox();
-            this.rdOther = new System.Windows.Forms.RadioButton();
             this.button1 = new System.Windows.Forms.Button();
             this.btnAll = new System.Windows.Forms.Button();
             this.lbl_malaria = new System.Windows.Forms.Label();
@@ -193,7 +193,6 @@
             this.label10 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label26 = new System.Windows.Forms.Label();
-            this.cachedReport1 = new ClinicProject2.CachedReport();
             this.panel2.SuspendLayout();
             this.pnl_container.SuspendLayout();
             this.panel3.SuspendLayout();
@@ -210,7 +209,9 @@
             // panel2
             // 
             this.panel2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel2.Controls.Add(this.txtOther);
             this.panel2.Controls.Add(this.dtpBillDate);
+            this.panel2.Controls.Add(this.rdOther);
             this.panel2.Controls.Add(this.txtEmail);
             this.panel2.Controls.Add(this.txtContact);
             this.panel2.Controls.Add(this.txtAddress);
@@ -227,6 +228,17 @@
             this.panel2.Size = new System.Drawing.Size(1585, 99);
             this.panel2.TabIndex = 85;
             // 
+            // txtOther
+            // 
+            this.txtOther.Font = new System.Drawing.Font("Segoe UI", 9.75F);
+            this.txtOther.Location = new System.Drawing.Point(175, -8);
+            this.txtOther.Margin = new System.Windows.Forms.Padding(4);
+            this.txtOther.Multiline = true;
+            this.txtOther.Name = "txtOther";
+            this.txtOther.Size = new System.Drawing.Size(356, 106);
+            this.txtOther.TabIndex = 55;
+            this.txtOther.Visible = false;
+            // 
             // dtpBillDate
             // 
             this.dtpBillDate.Font = new System.Drawing.Font("Segoe UI", 9.75F);
@@ -235,6 +247,20 @@
             this.dtpBillDate.Name = "dtpBillDate";
             this.dtpBillDate.Size = new System.Drawing.Size(199, 29);
             this.dtpBillDate.TabIndex = 86;
+            // 
+            // rdOther
+            // 
+            this.rdOther.AutoSize = true;
+            this.rdOther.Font = new System.Drawing.Font("Tahoma", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rdOther.Location = new System.Drawing.Point(11, 32);
+            this.rdOther.Margin = new System.Windows.Forms.Padding(4);
+            this.rdOther.Name = "rdOther";
+            this.rdOther.Size = new System.Drawing.Size(172, 25);
+            this.rdOther.TabIndex = 87;
+            this.rdOther.TabStop = true;
+            this.rdOther.Text = "Other investigation";
+            this.rdOther.UseVisualStyleBackColor = true;
+            this.rdOther.CheckedChanged += new System.EventHandler(this.rdOther_CheckedChanged);
             // 
             // txtEmail
             // 
@@ -382,8 +408,6 @@
             // panel3
             // 
             this.panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel3.Controls.Add(this.txtOther);
-            this.panel3.Controls.Add(this.rdOther);
             this.panel3.Controls.Add(this.button1);
             this.panel3.Controls.Add(this.btnAll);
             this.panel3.Controls.Add(this.lbl_malaria);
@@ -409,31 +433,6 @@
             this.panel3.Name = "panel3";
             this.panel3.Size = new System.Drawing.Size(1591, 977);
             this.panel3.TabIndex = 87;
-            // 
-            // txtOther
-            // 
-            this.txtOther.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtOther.Location = new System.Drawing.Point(180, 803);
-            this.txtOther.Margin = new System.Windows.Forms.Padding(4);
-            this.txtOther.Multiline = true;
-            this.txtOther.Name = "txtOther";
-            this.txtOther.Size = new System.Drawing.Size(356, 106);
-            this.txtOther.TabIndex = 55;
-            this.txtOther.Visible = false;
-            // 
-            // rdOther
-            // 
-            this.rdOther.AutoSize = true;
-            this.rdOther.Font = new System.Drawing.Font("Tahoma", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rdOther.Location = new System.Drawing.Point(9, 826);
-            this.rdOther.Margin = new System.Windows.Forms.Padding(4);
-            this.rdOther.Name = "rdOther";
-            this.rdOther.Size = new System.Drawing.Size(172, 25);
-            this.rdOther.TabIndex = 87;
-            this.rdOther.TabStop = true;
-            this.rdOther.Text = "Other investigation";
-            this.rdOther.UseVisualStyleBackColor = true;
-            this.rdOther.CheckedChanged += new System.EventHandler(this.rdOther_CheckedChanged);
             // 
             // button1
             // 
@@ -2238,7 +2237,6 @@
         internal System.Windows.Forms.CheckedListBox clbSelected;
         private System.Windows.Forms.Label label78;
         private System.Windows.Forms.Button btnChoose;
-        private CachedReport cachedReport1;
         private System.Windows.Forms.Button btnDel;
         private System.Windows.Forms.TextBox txtOther;
         private System.Windows.Forms.RadioButton rdOther;

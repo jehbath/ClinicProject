@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Configuration;
+using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
@@ -12,6 +13,7 @@ namespace ClinicProject2.DAL
 {
     internal class malariaDAL
     {
+        DataTable dt = new DataTable();
         static string connectionString = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
         #region Insert Malaria method
         public bool insertMalaria(testDetailsMalariaBLL m)
