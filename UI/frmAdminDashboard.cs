@@ -78,7 +78,7 @@ namespace WinFormsApp1
             pnl_Container.Controls.Add(frmProducts.pnl_container);
         }
         DeaCustDAL dcDal = new DeaCustDAL();
-
+        
         private void dealerAndCustomerToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmDeaCust frmDeaCust = new frmDeaCust();

@@ -1,19 +1,23 @@
 ﻿using Billing_Management.BLL;
 using Billing_Management.DAL;
+using ClinicProject2;
+using ClinicProject2.DAL;
+using CrystalDecisions.CrystalReports.Engine;
+using CrystalDecisions.Windows.Forms;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Configuration;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
+using System.IO;
 using System.Linq;
+using System.Runtime.Remoting.Messaging;
 using System.Text;
 using System.Threading.Tasks;
 using System.Transactions;
 using System.Windows.Forms;
-using CrystalDecisions.CrystalReports.Engine;
-using CrystalDecisions.Windows.Forms;
-using System.IO;
-using ClinicProject2;
 
 namespace Billing_Management.UI
 {
@@ -30,13 +34,35 @@ namespace Billing_Management.UI
         transactionDAL tDAL = new transactionDAL();
         transactionDetailDAL tdDAL = new transactionDetailDAL();
         public DataTable transactionDT = new DataTable();
-
+        waitingDAL waitingDAL = new waitingDAL();
+        private int waitngNumber ()
+        {
+            int waitingNumber = 0;
+            DataTable dt = new DataTable();
+            dt = waitingDAL.waitingNumber(DateTime.Today);
+            bool success = false;
+            if (dt.Rows.Count <= 0)
+            {
+                waitingNumber = 1;
+                success = waitingDAL.InsertWaitingNumber(waitingNumber);
+            }
+            else
+            {
+                // Update the number in the table
+                waitingNumber = Convert.ToInt32(dt.Rows[0][0]) + 1;
+                success = waitingDAL.updateWaitingNumber(waitingNumber, DateTime.Today);
+            }
+            if (success)
+                return waitingNumber;
+            else
+                return -1;
+        }
         private void btnVat_Click_1(object sender, EventArgs e)
         {
             string value = txtVat.Text;
             if (value == "")
             {
-                MessageBox.Show("Enter the VAT first. Try Again");
+                MessageBox.Show("قم بكتابة نسبة الضريبة أولا");
             }
             else
             {
@@ -114,21 +140,21 @@ namespace Billing_Management.UI
             decimal checkQty2;
             if (CheckProduct == "")
             {
-                MessageBox.Show("Select the product first. Try again.");
+                MessageBox.Show("اختر المنتج أولا");
             }
             else
             {
-                if (CheckQty == "" || CheckQty == "0" || CheckQty == "0.0" || CheckQty == "0.00")
+                if (!int.TryParse(CheckQty, out int QtyP) || QtyP == 0)
                 {
-                    MessageBox.Show("Enter the quantity.");
+                    MessageBox.Show("أدخل رقم الكمية, لحجز الدكتور وأمثالها اكتب رقم واحد");
                 }
                 else
                 {
                     CheckInventory = decimal.Parse(txtInventory.Text);
-                    checkQty2 = decimal.Parse(CheckQty);
+                    checkQty2 = QtyP;
                     if (CheckInventory < checkQty2)
                         //Display an error message
-                        MessageBox.Show("Out of this product !");
+                        MessageBox.Show("انتهى المنتج المطلوب !");
 
                     else
                     {
@@ -169,7 +195,7 @@ namespace Billing_Management.UI
             {
                 if (txtGrandTotal.Text == "")
                 {
-                    MessageBox.Show("Add product first to calculate the return amount.");
+                    MessageBox.Show("قم بإضافة منتج لحساب المبلغ المتبقي");
                 }
                 else
                 {
@@ -185,7 +211,7 @@ namespace Billing_Management.UI
                     }
                     else
                     {
-                        MessageBox.Show("Enter a number.");
+                        MessageBox.Show("اكتب رقم");
                     }
                 }
             }
@@ -205,11 +231,11 @@ namespace Billing_Management.UI
             string CheckProductAdded = txtGrandTotal.Text;
             string CheckDiscuont = txtDiscount.Text;
             string CheckVat = txtVat.Text;
-            string v = DateTime.Now.ToString("dd/MM/yyyy HH:mm tt");
+            string v = DateTime.Now.ToString("dd/MM/yyyy hh:mm tt");
             //Make sure that the dealer or customer and products added.
-            if (deaCustName == "" || CheckProductAdded == "" || CheckVat == "" || CheckDiscuont == "")
+            if (deaCustName == "" || CheckProductAdded == "" || CheckVat == "" || CheckDiscuont == ""|| txtPaidAmount.Text == "")
             {
-                MessageBox.Show("Make sure that you select a dealer or customer, added a product, discount, and VAT. Try again.");
+                MessageBox.Show("تأكد أن خانات اسم المريض, المنتجات, الضريبة, الخصم, والمبلغ المدفوع معبأة !");
             }
             else
             {
@@ -227,6 +253,12 @@ namespace Billing_Management.UI
                 //Actual code to insert transaction and transaction detail
                 int transactionID = -1;
                 //Create boolean value and insert transaction
+                int waitingNumber = waitngNumber();
+                if (waitingNumber == -1)
+                {
+                    MessageBox.Show("فشل في الحصول على رقم الإنتظار !");
+                    return;
+                }
                 bool w = tDAL.Insert_Transaction(transaction, out transactionID);
                 //Using for loop to insert transaction detail
                 for (int i = 0; i < transactionDT.Rows.Count; i++)
@@ -246,6 +278,7 @@ namespace Billing_Management.UI
                     transactionDetail.added_by = u.id;
                     //Here increase or decrease product quantity based on purchase or sales
                     string transactionType = "Sales";
+                    /*
                     //Lets check wether we are in purchase or sales
                     bool x = false;
                     if (transactionType == "Purchase")
@@ -258,9 +291,10 @@ namespace Billing_Management.UI
                         //Decrease the product
                         x = pDAL.DecreaseProduct(p.id, transactionDetail.qty);
                     }
+                    */
                     //Insert transaction details inside the database
                     bool y = tdDAL.InsertTransactionDetail(transactionDetail);
-                    success = w && x && y;
+                    success = w && y;
                 }
 
                 if (success == true)
@@ -268,7 +302,6 @@ namespace Billing_Management.UI
                     transactionDT.TableName = "transactionDT";
                     // 1. تحميل التقرير من مجلد المشروع
                     string reportPath = "C:\\Users\\Wolf2\\source\\repos\\therealsnoo\\ClinicProject\\Reports.rpt";
-                    MessageBox.Show(reportPath);
                     // 2. إنشاء تقرير جديد
                     ReportDocument report = new ReportDocument();
                     // 3. تحميل التقرير من المسار
@@ -276,6 +309,7 @@ namespace Billing_Management.UI
 
                     // 4. ربط التقرير بـ DataTable (DT)
                     report.SetDataSource(transactionDT);
+                    report.SetParameterValue("waitingNumber", waitingNumber);
                     report.SetParameterValue("date", v);
                     report.SetParameterValue("subtotal", txtSubTotal.Text);
                     report.SetParameterValue("discount", txtDiscount.Text);
@@ -283,6 +317,8 @@ namespace Billing_Management.UI
                     report.SetParameterValue("paid", txtPaidAmount.Text);
                     report.SetParameterValue("return", txtReturnAmount.Text);
                     report.SetParameterValue("total", txtGrandTotal.Text);
+                    // PAID must be written
+                    // paid and return amount must be written in the database
                     // 6. إنشاء نافذة جديدة لعرض التقرير (معاينة)
                     Form previewForm = new Form();
 
@@ -323,7 +359,7 @@ namespace Billing_Management.UI
                 else
                 {
                     //Transaction failed
-                    MessageBox.Show("Transaction failed.");
+                    MessageBox.Show("فشل في طباعة الفاتورة !");
                 }
             }
         }
@@ -345,7 +381,7 @@ namespace Billing_Management.UI
             string ProductInventory = p.qty.ToString();
             if (ProductName == "")
             {
-                MessageBox.Show("There is no product to edit !");
+                MessageBox.Show("لايوجد منتج لتعديله !");
             }
             else
             {
@@ -371,7 +407,7 @@ namespace Billing_Management.UI
             string value = txtDiscount.Text;
             if (value == "")
             {
-                MessageBox.Show("Enter the discount first. Try Again");
+                MessageBox.Show("قم بكتابة نسبة الخصم");
             }
             else
             {
@@ -404,6 +440,11 @@ namespace Billing_Management.UI
             txtNameProduct.Text = p.name;
             txtInventory.Text = p.qty.ToString();
             txtRate.Text = p.price.ToString();
+        }
+
+        private void pnl_container_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

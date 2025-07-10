@@ -67,6 +67,7 @@ namespace Billing_Management.UI
             this.lblRate = new System.Windows.Forms.Label();
             this.lblProductSearch = new System.Windows.Forms.Label();
             this.pnlDeaCust = new System.Windows.Forms.Panel();
+            this.lblDeaCust = new System.Windows.Forms.Label();
             this.dtpBillDate = new System.Windows.Forms.DateTimePicker();
             this.txtName = new System.Windows.Forms.TextBox();
             this.txtEmail = new System.Windows.Forms.TextBox();
@@ -79,7 +80,6 @@ namespace Billing_Management.UI
             this.lblName = new System.Windows.Forms.Label();
             this.lblEmail = new System.Windows.Forms.Label();
             this.lblSearch = new System.Windows.Forms.Label();
-            this.lblDeaCust = new System.Windows.Forms.Label();
             this.pnl_container.SuspendLayout();
             this.pnlCalculation.SuspendLayout();
             this.pnlDataGridView.SuspendLayout();
@@ -100,10 +100,11 @@ namespace Billing_Management.UI
             this.pnl_container.Controls.Add(this.pnlDeaCust);
             this.pnl_container.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_container.Location = new System.Drawing.Point(0, 0);
-            this.pnl_container.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnl_container.Margin = new System.Windows.Forms.Padding(4);
             this.pnl_container.Name = "pnl_container";
             this.pnl_container.Size = new System.Drawing.Size(1230, 626);
             this.pnl_container.TabIndex = 0;
+            this.pnl_container.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_container_Paint);
             // 
             // lblCalculationTitle
             // 
@@ -143,7 +144,7 @@ namespace Billing_Management.UI
             this.panel1.BackColor = System.Drawing.Color.DarkCyan;
             this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1230, 36);
             this.panel1.TabIndex = 83;
@@ -166,7 +167,7 @@ namespace Billing_Management.UI
             this.pnlCalculation.Controls.Add(this.lblPaidAmount);
             this.pnlCalculation.Controls.Add(this.lblSubTotal);
             this.pnlCalculation.Location = new System.Drawing.Point(620, 252);
-            this.pnlCalculation.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlCalculation.Margin = new System.Windows.Forms.Padding(4);
             this.pnlCalculation.Name = "pnlCalculation";
             this.pnlCalculation.Size = new System.Drawing.Size(594, 359);
             this.pnlCalculation.TabIndex = 11;
@@ -178,7 +179,7 @@ namespace Billing_Management.UI
             this.btnVat.Font = new System.Drawing.Font("Segoe UI", 8.25F);
             this.btnVat.ForeColor = System.Drawing.Color.White;
             this.btnVat.Location = new System.Drawing.Point(20, 123);
-            this.btnVat.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnVat.Margin = new System.Windows.Forms.Padding(4);
             this.btnVat.Name = "btnVat";
             this.btnVat.Size = new System.Drawing.Size(80, 33);
             this.btnVat.TabIndex = 32;
@@ -193,7 +194,7 @@ namespace Billing_Management.UI
             this.btnDiscount.Font = new System.Drawing.Font("Segoe UI", 8.25F);
             this.btnDiscount.ForeColor = System.Drawing.Color.White;
             this.btnDiscount.Location = new System.Drawing.Point(19, 80);
-            this.btnDiscount.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnDiscount.Margin = new System.Windows.Forms.Padding(4);
             this.btnDiscount.Name = "btnDiscount";
             this.btnDiscount.Size = new System.Drawing.Size(80, 33);
             this.btnDiscount.TabIndex = 31;
@@ -208,7 +209,7 @@ namespace Billing_Management.UI
             this.btnSave.Font = new System.Drawing.Font("Segoe UI", 12F);
             this.btnSave.ForeColor = System.Drawing.Color.White;
             this.btnSave.Location = new System.Drawing.Point(288, 304);
-            this.btnSave.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnSave.Margin = new System.Windows.Forms.Padding(4);
             this.btnSave.Name = "btnSave";
             this.btnSave.Size = new System.Drawing.Size(88, 44);
             this.btnSave.TabIndex = 29;
@@ -220,8 +221,9 @@ namespace Billing_Management.UI
             // 
             this.txtPaidAmount.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtPaidAmount.Location = new System.Drawing.Point(106, 210);
-            this.txtPaidAmount.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtPaidAmount.Margin = new System.Windows.Forms.Padding(4);
             this.txtPaidAmount.Name = "txtPaidAmount";
+            this.txtPaidAmount.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtPaidAmount.Size = new System.Drawing.Size(364, 29);
             this.txtPaidAmount.TabIndex = 13;
             this.txtPaidAmount.TextChanged += new System.EventHandler(this.txtPaidAmount_TextChanged_1);
@@ -230,9 +232,10 @@ namespace Billing_Management.UI
             // 
             this.txtGrandTotal.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtGrandTotal.Location = new System.Drawing.Point(106, 167);
-            this.txtGrandTotal.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtGrandTotal.Margin = new System.Windows.Forms.Padding(4);
             this.txtGrandTotal.Name = "txtGrandTotal";
             this.txtGrandTotal.ReadOnly = true;
+            this.txtGrandTotal.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtGrandTotal.Size = new System.Drawing.Size(354, 29);
             this.txtGrandTotal.TabIndex = 12;
             // 
@@ -242,9 +245,10 @@ namespace Billing_Management.UI
             this.txtReturnAmount.Font = new System.Drawing.Font("Segoe UI", 21F);
             this.txtReturnAmount.ForeColor = System.Drawing.SystemColors.WindowText;
             this.txtReturnAmount.Location = new System.Drawing.Point(106, 244);
-            this.txtReturnAmount.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtReturnAmount.Margin = new System.Windows.Forms.Padding(4);
             this.txtReturnAmount.Name = "txtReturnAmount";
             this.txtReturnAmount.ReadOnly = true;
+            this.txtReturnAmount.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtReturnAmount.Size = new System.Drawing.Size(364, 54);
             this.txtReturnAmount.TabIndex = 11;
             this.txtReturnAmount.TextChanged += new System.EventHandler(this.txtReturnAmount_TextChanged_1);
@@ -253,8 +257,9 @@ namespace Billing_Management.UI
             // 
             this.txtVat.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtVat.Location = new System.Drawing.Point(106, 124);
-            this.txtVat.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtVat.Margin = new System.Windows.Forms.Padding(4);
             this.txtVat.Name = "txtVat";
+            this.txtVat.ReadOnly = true;
             this.txtVat.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtVat.Size = new System.Drawing.Size(333, 29);
             this.txtVat.TabIndex = 10;
@@ -264,8 +269,9 @@ namespace Billing_Management.UI
             // 
             this.txtDiscount.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtDiscount.Location = new System.Drawing.Point(106, 81);
-            this.txtDiscount.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtDiscount.Margin = new System.Windows.Forms.Padding(4);
             this.txtDiscount.Name = "txtDiscount";
+            this.txtDiscount.ReadOnly = true;
             this.txtDiscount.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtDiscount.Size = new System.Drawing.Size(381, 29);
             this.txtDiscount.TabIndex = 9;
@@ -275,7 +281,7 @@ namespace Billing_Management.UI
             // 
             this.txtSubTotal.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtSubTotal.Location = new System.Drawing.Point(70, 39);
-            this.txtSubTotal.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSubTotal.Margin = new System.Windows.Forms.Padding(4);
             this.txtSubTotal.Name = "txtSubTotal";
             this.txtSubTotal.ReadOnly = true;
             this.txtSubTotal.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
@@ -354,7 +360,7 @@ namespace Billing_Management.UI
             // 
             this.pnlDataGridView.Controls.Add(this.dgvAddedProducts);
             this.pnlDataGridView.Location = new System.Drawing.Point(7, 252);
-            this.pnlDataGridView.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlDataGridView.Margin = new System.Windows.Forms.Padding(4);
             this.pnlDataGridView.Name = "pnlDataGridView";
             this.pnlDataGridView.Size = new System.Drawing.Size(586, 350);
             this.pnlDataGridView.TabIndex = 10;
@@ -363,10 +369,11 @@ namespace Billing_Management.UI
             // 
             this.dgvAddedProducts.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvAddedProducts.Location = new System.Drawing.Point(7, 21);
-            this.dgvAddedProducts.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dgvAddedProducts.Margin = new System.Windows.Forms.Padding(4);
             this.dgvAddedProducts.MultiSelect = false;
             this.dgvAddedProducts.Name = "dgvAddedProducts";
             this.dgvAddedProducts.ReadOnly = true;
+            this.dgvAddedProducts.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.dgvAddedProducts.RowHeadersWidth = 51;
             this.dgvAddedProducts.RowTemplate.Height = 25;
             this.dgvAddedProducts.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
@@ -388,7 +395,7 @@ namespace Billing_Management.UI
             this.panel2.Controls.Add(this.lblRate);
             this.panel2.Controls.Add(this.lblProductSearch);
             this.panel2.Location = new System.Drawing.Point(7, 167);
-            this.panel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel2.Margin = new System.Windows.Forms.Padding(4);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(1206, 68);
             this.panel2.TabIndex = 9;
@@ -397,8 +404,9 @@ namespace Billing_Management.UI
             // 
             this.txtProductsearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtProductsearch.Location = new System.Drawing.Point(957, 26);
-            this.txtProductsearch.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtProductsearch.Margin = new System.Windows.Forms.Padding(4);
             this.txtProductsearch.Name = "txtProductsearch";
+            this.txtProductsearch.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtProductsearch.Size = new System.Drawing.Size(195, 29);
             this.txtProductsearch.TabIndex = 29;
             this.txtProductsearch.TextChanged += new System.EventHandler(this.txtProductsearch_TextChanged_1);
@@ -410,7 +418,7 @@ namespace Billing_Management.UI
             this.btnAdd.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.btnAdd.ForeColor = System.Drawing.Color.White;
             this.btnAdd.Location = new System.Drawing.Point(15, 17);
-            this.btnAdd.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnAdd.Margin = new System.Windows.Forms.Padding(4);
             this.btnAdd.Name = "btnAdd";
             this.btnAdd.Size = new System.Drawing.Size(75, 43);
             this.btnAdd.TabIndex = 28;
@@ -422,9 +430,10 @@ namespace Billing_Management.UI
             // 
             this.txtNameProduct.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtNameProduct.Location = new System.Drawing.Point(706, 26);
-            this.txtNameProduct.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtNameProduct.Margin = new System.Windows.Forms.Padding(4);
             this.txtNameProduct.Name = "txtNameProduct";
             this.txtNameProduct.ReadOnly = true;
+            this.txtNameProduct.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtNameProduct.Size = new System.Drawing.Size(195, 29);
             this.txtNameProduct.TabIndex = 11;
             // 
@@ -432,7 +441,7 @@ namespace Billing_Management.UI
             // 
             this.txtQuantity.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtQuantity.Location = new System.Drawing.Point(100, 26);
-            this.txtQuantity.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtQuantity.Margin = new System.Windows.Forms.Padding(4);
             this.txtQuantity.Name = "txtQuantity";
             this.txtQuantity.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtQuantity.Size = new System.Drawing.Size(126, 29);
@@ -443,9 +452,10 @@ namespace Billing_Management.UI
             // 
             this.txtRate.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtRate.Location = new System.Drawing.Point(288, 26);
-            this.txtRate.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtRate.Margin = new System.Windows.Forms.Padding(4);
             this.txtRate.Name = "txtRate";
             this.txtRate.ReadOnly = true;
+            this.txtRate.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtRate.Size = new System.Drawing.Size(134, 29);
             this.txtRate.TabIndex = 9;
             // 
@@ -453,9 +463,10 @@ namespace Billing_Management.UI
             // 
             this.txtInventory.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtInventory.Location = new System.Drawing.Point(476, 26);
-            this.txtInventory.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtInventory.Margin = new System.Windows.Forms.Padding(4);
             this.txtInventory.Name = "txtInventory";
             this.txtInventory.ReadOnly = true;
+            this.txtInventory.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtInventory.Size = new System.Drawing.Size(165, 29);
             this.txtInventory.TabIndex = 8;
             // 
@@ -516,6 +527,7 @@ namespace Billing_Management.UI
             // 
             // pnlDeaCust
             // 
+            this.pnlDeaCust.Controls.Add(this.lblDeaCust);
             this.pnlDeaCust.Controls.Add(this.dtpBillDate);
             this.pnlDeaCust.Controls.Add(this.txtName);
             this.pnlDeaCust.Controls.Add(this.txtEmail);
@@ -528,18 +540,28 @@ namespace Billing_Management.UI
             this.pnlDeaCust.Controls.Add(this.lblName);
             this.pnlDeaCust.Controls.Add(this.lblEmail);
             this.pnlDeaCust.Controls.Add(this.lblSearch);
-            this.pnlDeaCust.Controls.Add(this.lblDeaCust);
             this.pnlDeaCust.Location = new System.Drawing.Point(7, 44);
-            this.pnlDeaCust.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlDeaCust.Margin = new System.Windows.Forms.Padding(4);
             this.pnlDeaCust.Name = "pnlDeaCust";
             this.pnlDeaCust.Size = new System.Drawing.Size(1206, 107);
             this.pnlDeaCust.TabIndex = 8;
+            // 
+            // lblDeaCust
+            // 
+            this.lblDeaCust.AutoSize = true;
+            this.lblDeaCust.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblDeaCust.Location = new System.Drawing.Point(1099, -6);
+            this.lblDeaCust.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblDeaCust.Name = "lblDeaCust";
+            this.lblDeaCust.Size = new System.Drawing.Size(114, 23);
+            this.lblDeaCust.TabIndex = 0;
+            this.lblDeaCust.Text = "بيانات المريض";
             // 
             // dtpBillDate
             // 
             this.dtpBillDate.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.dtpBillDate.Location = new System.Drawing.Point(7, 53);
-            this.dtpBillDate.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dtpBillDate.Margin = new System.Windows.Forms.Padding(4);
             this.dtpBillDate.Name = "dtpBillDate";
             this.dtpBillDate.Size = new System.Drawing.Size(208, 29);
             this.dtpBillDate.TabIndex = 12;
@@ -548,9 +570,10 @@ namespace Billing_Management.UI
             // 
             this.txtName.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtName.Location = new System.Drawing.Point(904, 63);
-            this.txtName.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtName.Margin = new System.Windows.Forms.Padding(4);
             this.txtName.Name = "txtName";
             this.txtName.ReadOnly = true;
+            this.txtName.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtName.Size = new System.Drawing.Size(241, 29);
             this.txtName.TabIndex = 11;
             // 
@@ -558,9 +581,10 @@ namespace Billing_Management.UI
             // 
             this.txtEmail.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtEmail.Location = new System.Drawing.Point(534, 17);
-            this.txtEmail.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtEmail.Margin = new System.Windows.Forms.Padding(4);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.ReadOnly = true;
+            this.txtEmail.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtEmail.Size = new System.Drawing.Size(256, 29);
             this.txtEmail.TabIndex = 10;
             // 
@@ -568,9 +592,10 @@ namespace Billing_Management.UI
             // 
             this.txtContact.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtContact.Location = new System.Drawing.Point(534, 59);
-            this.txtContact.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtContact.Margin = new System.Windows.Forms.Padding(4);
             this.txtContact.Name = "txtContact";
             this.txtContact.ReadOnly = true;
+            this.txtContact.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtContact.Size = new System.Drawing.Size(256, 29);
             this.txtContact.TabIndex = 9;
             // 
@@ -578,10 +603,11 @@ namespace Billing_Management.UI
             // 
             this.txtAddress.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtAddress.Location = new System.Drawing.Point(223, 18);
-            this.txtAddress.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtAddress.Margin = new System.Windows.Forms.Padding(4);
             this.txtAddress.Multiline = true;
             this.txtAddress.Name = "txtAddress";
             this.txtAddress.ReadOnly = true;
+            this.txtAddress.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtAddress.Size = new System.Drawing.Size(242, 64);
             this.txtAddress.TabIndex = 8;
             // 
@@ -589,8 +615,9 @@ namespace Billing_Management.UI
             // 
             this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.txtSearch.Location = new System.Drawing.Point(904, 21);
-            this.txtSearch.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSearch.Margin = new System.Windows.Forms.Padding(4);
             this.txtSearch.Name = "txtSearch";
+            this.txtSearch.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.txtSearch.Size = new System.Drawing.Size(241, 29);
             this.txtSearch.TabIndex = 7;
             this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged_2);
@@ -602,6 +629,7 @@ namespace Billing_Management.UI
             this.lblAddress.Location = new System.Drawing.Point(472, 22);
             this.lblAddress.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblAddress.Name = "lblAddress";
+            this.lblAddress.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.lblAddress.Size = new System.Drawing.Size(58, 23);
             this.lblAddress.TabIndex = 6;
             this.lblAddress.Text = "الموقع";
@@ -610,7 +638,7 @@ namespace Billing_Management.UI
             // 
             this.lblBillDate.AutoSize = true;
             this.lblBillDate.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.lblBillDate.Location = new System.Drawing.Point(130, 21);
+            this.lblBillDate.Location = new System.Drawing.Point(117, 21);
             this.lblBillDate.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblBillDate.Name = "lblBillDate";
             this.lblBillDate.Size = new System.Drawing.Size(102, 23);
@@ -624,6 +652,7 @@ namespace Billing_Management.UI
             this.lblContact.Location = new System.Drawing.Point(798, 66);
             this.lblContact.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblContact.Name = "lblContact";
+            this.lblContact.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.lblContact.Size = new System.Drawing.Size(86, 23);
             this.lblContact.TabIndex = 4;
             this.lblContact.Text = "رقم الهاتف";
@@ -647,6 +676,7 @@ namespace Billing_Management.UI
             this.lblEmail.Location = new System.Drawing.Point(813, 25);
             this.lblEmail.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblEmail.Name = "lblEmail";
+            this.lblEmail.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.lblEmail.Size = new System.Drawing.Size(57, 23);
             this.lblEmail.TabIndex = 2;
             this.lblEmail.Text = "الإيميل";
@@ -662,17 +692,6 @@ namespace Billing_Management.UI
             this.lblSearch.TabIndex = 1;
             this.lblSearch.Text = "البحث";
             // 
-            // lblDeaCust
-            // 
-            this.lblDeaCust.AutoSize = true;
-            this.lblDeaCust.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblDeaCust.Location = new System.Drawing.Point(1102, -7);
-            this.lblDeaCust.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblDeaCust.Name = "lblDeaCust";
-            this.lblDeaCust.Size = new System.Drawing.Size(114, 23);
-            this.lblDeaCust.TabIndex = 0;
-            this.lblDeaCust.Text = "بيانات المريض";
-            // 
             // frmPurchaseAndSales
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
@@ -681,7 +700,7 @@ namespace Billing_Management.UI
             this.ClientSize = new System.Drawing.Size(1230, 626);
             this.Controls.Add(this.pnl_container);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "frmPurchaseAndSales";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Purchase and Sales";

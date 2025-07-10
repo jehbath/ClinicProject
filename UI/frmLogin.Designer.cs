@@ -57,9 +57,10 @@ namespace Billing_Management.UI
             this.panel1.Controls.Add(this.lblPassword);
             this.panel1.Controls.Add(this.lblUsername);
             this.panel1.Controls.Add(this.lblHeader);
-            this.panel1.Location = new System.Drawing.Point(10, 41);
+            this.panel1.Location = new System.Drawing.Point(12, 50);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(327, 345);
+            this.panel1.Size = new System.Drawing.Size(382, 425);
             this.panel1.TabIndex = 0;
             // 
             // lblButton
@@ -67,9 +68,10 @@ namespace Billing_Management.UI
             this.lblButton.BackColor = System.Drawing.Color.DarkSlateGray;
             this.lblButton.Font = new System.Drawing.Font("Segoe UI", 12F);
             this.lblButton.ForeColor = System.Drawing.Color.White;
-            this.lblButton.Location = new System.Drawing.Point(97, 244);
+            this.lblButton.Location = new System.Drawing.Point(113, 300);
+            this.lblButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.lblButton.Name = "lblButton";
-            this.lblButton.Size = new System.Drawing.Size(118, 41);
+            this.lblButton.Size = new System.Drawing.Size(138, 50);
             this.lblButton.TabIndex = 7;
             this.lblButton.Text = "تسجيل الدخول";
             this.lblButton.UseVisualStyleBackColor = false;
@@ -80,40 +82,45 @@ namespace Billing_Management.UI
             this.cmbUserType.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.cmbUserType.FormattingEnabled = true;
             this.cmbUserType.Items.AddRange(new object[] {
-            "أدمن",
+            "آدمن",
             "مستخدم",
+            "دكتور",
             "مختبر"});
-            this.cmbUserType.Location = new System.Drawing.Point(40, 203);
+            this.cmbUserType.Location = new System.Drawing.Point(47, 250);
+            this.cmbUserType.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cmbUserType.Name = "cmbUserType";
-            this.cmbUserType.Size = new System.Drawing.Size(236, 25);
+            this.cmbUserType.Size = new System.Drawing.Size(275, 29);
             this.cmbUserType.TabIndex = 6;
             // 
             // txtPassword
             // 
             this.txtPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtPassword.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtPassword.Location = new System.Drawing.Point(40, 146);
+            this.txtPassword.Location = new System.Drawing.Point(47, 180);
+            this.txtPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.PasswordChar = '*';
-            this.txtPassword.Size = new System.Drawing.Size(236, 25);
+            this.txtPassword.Size = new System.Drawing.Size(275, 29);
             this.txtPassword.TabIndex = 5;
             // 
             // txtUsername
             // 
             this.txtUsername.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtUsername.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtUsername.Location = new System.Drawing.Point(40, 96);
+            this.txtUsername.Location = new System.Drawing.Point(47, 118);
+            this.txtUsername.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtUsername.Name = "txtUsername";
-            this.txtUsername.Size = new System.Drawing.Size(236, 25);
+            this.txtUsername.Size = new System.Drawing.Size(275, 29);
             this.txtUsername.TabIndex = 4;
             // 
             // lblUserType
             // 
             this.lblUserType.AutoSize = true;
             this.lblUserType.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.lblUserType.Location = new System.Drawing.Point(203, 187);
+            this.lblUserType.Location = new System.Drawing.Point(237, 230);
+            this.lblUserType.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblUserType.Name = "lblUserType";
-            this.lblUserType.Size = new System.Drawing.Size(71, 13);
+            this.lblUserType.Size = new System.Drawing.Size(90, 19);
             this.lblUserType.TabIndex = 3;
             this.lblUserType.Text = "نوع المستخدم";
             // 
@@ -121,9 +128,10 @@ namespace Billing_Management.UI
             // 
             this.lblPassword.AutoSize = true;
             this.lblPassword.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.lblPassword.Location = new System.Drawing.Point(218, 131);
+            this.lblPassword.Location = new System.Drawing.Point(254, 161);
+            this.lblPassword.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPassword.Name = "lblPassword";
-            this.lblPassword.Size = new System.Drawing.Size(60, 13);
+            this.lblPassword.Size = new System.Drawing.Size(75, 19);
             this.lblPassword.TabIndex = 2;
             this.lblPassword.Text = "كلمة المرور";
             // 
@@ -131,9 +139,10 @@ namespace Billing_Management.UI
             // 
             this.lblUsername.AutoSize = true;
             this.lblUsername.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.lblUsername.Location = new System.Drawing.Point(202, 82);
+            this.lblUsername.Location = new System.Drawing.Point(236, 101);
+            this.lblUsername.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblUsername.Name = "lblUsername";
-            this.lblUsername.Size = new System.Drawing.Size(72, 13);
+            this.lblUsername.Size = new System.Drawing.Size(94, 19);
             this.lblUsername.TabIndex = 1;
             this.lblUsername.Text = "اسم المستخدم";
             // 
@@ -141,18 +150,20 @@ namespace Billing_Management.UI
             // 
             this.lblHeader.AutoSize = true;
             this.lblHeader.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold);
-            this.lblHeader.Location = new System.Drawing.Point(105, 18);
+            this.lblHeader.Location = new System.Drawing.Point(122, 22);
+            this.lblHeader.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblHeader.Name = "lblHeader";
-            this.lblHeader.Size = new System.Drawing.Size(124, 25);
+            this.lblHeader.Size = new System.Drawing.Size(155, 32);
             this.lblHeader.TabIndex = 0;
             this.lblHeader.Text = "تسجيل الدخول";
             // 
             // pbClose
             // 
             this.pbClose.Image = ((System.Drawing.Image)(resources.GetObject("pbClose.Image")));
-            this.pbClose.Location = new System.Drawing.Point(305, -1);
+            this.pbClose.Location = new System.Drawing.Point(356, -1);
+            this.pbClose.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.pbClose.Name = "pbClose";
-            this.pbClose.Size = new System.Drawing.Size(67, 36);
+            this.pbClose.Size = new System.Drawing.Size(78, 44);
             this.pbClose.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pbClose.TabIndex = 8;
             this.pbClose.TabStop = false;
@@ -160,13 +171,14 @@ namespace Billing_Management.UI
             // 
             // frmLogin
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.DarkCyan;
-            this.ClientSize = new System.Drawing.Size(357, 414);
+            this.ClientSize = new System.Drawing.Size(416, 510);
             this.Controls.Add(this.pbClose);
             this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "frmLogin";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmL";

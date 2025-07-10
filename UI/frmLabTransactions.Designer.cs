@@ -181,7 +181,6 @@
             this.label9 = new System.Windows.Forms.Label();
             this.label10 = new System.Windows.Forms.Label();
             this.btnChoose = new System.Windows.Forms.Button();
-            this.panel2 = new System.Windows.Forms.Panel();
             this.txtSearch = new System.Windows.Forms.TextBox();
             this.lblSearch = new System.Windows.Forms.Label();
             this.pnl_container.SuspendLayout();
@@ -201,15 +200,15 @@
             this.pnl_container.Controls.Add(this.panel1);
             this.pnl_container.Controls.Add(this.panel3);
             this.pnl_container.Controls.Add(this.btnChoose);
-            this.pnl_container.Controls.Add(this.panel2);
             this.pnl_container.Controls.Add(this.txtSearch);
             this.pnl_container.Controls.Add(this.lblSearch);
             this.pnl_container.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_container.Location = new System.Drawing.Point(0, 0);
             this.pnl_container.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);
             this.pnl_container.Name = "pnl_container";
-            this.pnl_container.Size = new System.Drawing.Size(1624, 1102);
+            this.pnl_container.Size = new System.Drawing.Size(1624, 964);
             this.pnl_container.TabIndex = 1;
+            this.pnl_container.TabStop = true;
             // 
             // panel1
             // 
@@ -223,9 +222,9 @@
             this.panel1.Controls.Add(this.lbldeaName);
             this.panel1.Controls.Add(this.txtID);
             this.panel1.Controls.Add(this.lblResultid);
-            this.panel1.Location = new System.Drawing.Point(13, 112);
+            this.panel1.Location = new System.Drawing.Point(13, 51);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1591, 159);
+            this.panel1.Size = new System.Drawing.Size(1591, 141);
             this.panel1.TabIndex = 89;
             // 
             // txtOther
@@ -352,10 +351,10 @@
             this.panel3.Controls.Add(this.pnl3);
             this.panel3.Controls.Add(this.pnl1);
             this.panel3.Controls.Add(this.pnl_malaria);
-            this.panel3.Location = new System.Drawing.Point(13, 278);
+            this.panel3.Location = new System.Drawing.Point(13, 197);
             this.panel3.Margin = new System.Windows.Forms.Padding(4);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(1591, 815);
+            this.panel3.Size = new System.Drawing.Size(1591, 758);
             this.panel3.TabIndex = 88;
             // 
             // lbl_malaria
@@ -447,7 +446,7 @@
             this.pnl6.Location = new System.Drawing.Point(778, 642);
             this.pnl6.Margin = new System.Windows.Forms.Padding(4);
             this.pnl6.Name = "pnl6";
-            this.pnl6.Size = new System.Drawing.Size(763, 151);
+            this.pnl6.Size = new System.Drawing.Size(763, 104);
             this.pnl6.TabIndex = 78;
             // 
             // txtSBO2
@@ -935,7 +934,7 @@
             this.pnl5.Location = new System.Drawing.Point(8, 642);
             this.pnl5.Margin = new System.Windows.Forms.Padding(4);
             this.pnl5.Name = "pnl5";
-            this.pnl5.Size = new System.Drawing.Size(763, 151);
+            this.pnl5.Size = new System.Drawing.Size(763, 104);
             this.pnl5.TabIndex = 66;
             // 
             // txtSBO
@@ -1946,7 +1945,7 @@
             this.btnChoose.BackColor = System.Drawing.Color.DarkCyan;
             this.btnChoose.Font = new System.Drawing.Font("Tahoma", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnChoose.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnChoose.Location = new System.Drawing.Point(1203, 44);
+            this.btnChoose.Location = new System.Drawing.Point(1203, 10);
             this.btnChoose.Margin = new System.Windows.Forms.Padding(4);
             this.btnChoose.Name = "btnChoose";
             this.btnChoose.Size = new System.Drawing.Size(77, 34);
@@ -1955,20 +1954,10 @@
             this.btnChoose.UseVisualStyleBackColor = false;
             this.btnChoose.Click += new System.EventHandler(this.btnChoose_Click);
             // 
-            // panel2
-            // 
-            this.panel2.BackColor = System.Drawing.Color.DarkCyan;
-            this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel2.Location = new System.Drawing.Point(0, 0);
-            this.panel2.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1624, 32);
-            this.panel2.TabIndex = 82;
-            // 
             // txtSearch
             // 
             this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.txtSearch.Location = new System.Drawing.Point(1290, 47);
+            this.txtSearch.Location = new System.Drawing.Point(1290, 13);
             this.txtSearch.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);
             this.txtSearch.Name = "txtSearch";
             this.txtSearch.Size = new System.Drawing.Size(266, 29);
@@ -1978,7 +1967,7 @@
             // 
             this.lblSearch.AutoSize = true;
             this.lblSearch.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.lblSearch.Location = new System.Drawing.Point(1562, 47);
+            this.lblSearch.Location = new System.Drawing.Point(1562, 13);
             this.lblSearch.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblSearch.Name = "lblSearch";
             this.lblSearch.Size = new System.Drawing.Size(42, 23);
@@ -1987,15 +1976,15 @@
             // 
             // frmLabTransactions
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.AutoScroll = true;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
+            this.AutoSize = true;
             this.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.ClientSize = new System.Drawing.Size(1624, 1102);
+            this.ClientSize = new System.Drawing.Size(1624, 964);
             this.Controls.Add(this.pnl_container);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);
             this.Name = "frmLabTransactions";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.Manual;
             this.Text = "frmLabTransactions";
             this.pnl_container.ResumeLayout(false);
             this.pnl_container.PerformLayout();
@@ -2024,7 +2013,6 @@
         #endregion
 
         public System.Windows.Forms.Panel pnl_container;
-        private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.TextBox txtSearch;
         private System.Windows.Forms.Label lblSearch;
         private System.Windows.Forms.Button btnChoose;

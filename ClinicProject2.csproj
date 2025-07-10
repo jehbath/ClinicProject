@@ -55,11 +55,11 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win64_x64\dotnet\CrystalDecisions.Windows.Forms.dll</HintPath>
     </Reference>
-    <Reference Include="Microsoft.Extensions.Diagnostics.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Extensions.Diagnostics.Abstractions, Version=9.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL" />
     <Reference Include="System" />
     <Reference Include="System.Configuration" />
     <Reference Include="System.Core" />
-    <Reference Include="System.Diagnostics.DiagnosticSource, Version=8.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL" />
     <Reference Include="System.Diagnostics.Tracing" />
     <Reference Include="System.Transactions" />
     <Reference Include="System.Xml.Linq" />
@@ -97,6 +97,7 @@
     <Compile Include="DAL\transactionDetailDAL.cs" />
     <Compile Include="DAL\urineStoolDAL.cs" />
     <Compile Include="DAL\userDAL.cs" />
+    <Compile Include="DAL\waitingDAL.cs" />
     <Compile Include="LabReport.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -156,6 +157,12 @@
     <Compile Include="UI\frmDepositMicroscopic.Designer.cs">
       <DependentUpon>frmDepositMicroscopic.cs</DependentUpon>
     </Compile>
+    <Compile Include="UI\frmDoctorDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\frmDoctorDashboard.Designer.cs">
+      <DependentUpon>frmDoctorDashboard.cs</DependentUpon>
+    </Compile>
     <Compile Include="UI\frmEditTransaction.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -174,11 +181,11 @@
     <Compile Include="UI\frmInventory.Designer.cs">
       <DependentUpon>frmInventory.cs</DependentUpon>
     </Compile>
-    <Compile Include="UI\frmLabDashoard.cs">
+    <Compile Include="UI\frmLabDashboard.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="UI\frmLabDashoard.Designer.cs">
-      <DependentUpon>frmLabDashoard.cs</DependentUpon>
+    <Compile Include="UI\frmLabDashboard.Designer.cs">
+      <DependentUpon>frmLabDashboard.cs</DependentUpon>
     </Compile>
     <Compile Include="UI\frmLabTransactions.cs">
       <SubType>Form</SubType>
@@ -240,6 +247,18 @@
     <Compile Include="UI\frmUsers.Designer.cs">
       <DependentUpon>frmUsers.cs</DependentUpon>
     </Compile>
+    <Compile Include="UI\test1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\test1.Designer.cs">
+      <DependentUpon>test1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\test2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\test2.Designer.cs">
+      <DependentUpon>test2.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="LabReport.rpt">
       <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
       <LastGenOutput>LabReport.cs</LastGenOutput>
@@ -269,6 +288,9 @@
     <EmbeddedResource Include="UI\frmDepositMicroscopic.resx">
       <DependentUpon>frmDepositMicroscopic.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="UI\frmDoctorDashboard.resx">
+      <DependentUpon>frmDoctorDashboard.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UI\frmEditTransaction.resx">
       <DependentUpon>frmEditTransaction.cs</DependentUpon>
     </EmbeddedResource>
@@ -278,8 +300,8 @@
     <EmbeddedResource Include="UI\frmInventory.resx">
       <DependentUpon>frmInventory.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="UI\frmLabDashoard.resx">
-      <DependentUpon>frmLabDashoard.cs</DependentUpon>
+    <EmbeddedResource Include="UI\frmLabDashboard.resx">
+      <DependentUpon>frmLabDashboard.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UI\frmLabTransactions.resx">
       <DependentUpon>frmLabTransactions.cs</DependentUpon>
@@ -310,6 +332,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="UI\frmUsers.resx">
       <DependentUpon>frmUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\test1.resx">
+      <DependentUpon>test1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\test2.resx">
+      <DependentUpon>test2.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="malariaDT.xsc">
       <DependentUpon>malariaDT.xsd</DependentUpon>

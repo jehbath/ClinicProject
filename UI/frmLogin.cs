@@ -39,7 +39,7 @@ namespace Billing_Management.UI
                 //Need to open respective forms based on user type
                 switch (l.user_type)
                 {
-                    case "أدمن":
+                    case "آدمن":
                         {
                             //Display Admin dashboard
                             frmAdminDashboard admin = new frmAdminDashboard();
@@ -58,10 +58,15 @@ namespace Billing_Management.UI
                         }
                         break;
                     case "مختبر":
-                        frmLabDashoard dashboard = new frmLabDashoard();
+                        frmLabDashboard dashboard = new frmLabDashboard();
                         dashboard.Show();
                         this.Hide();
                         break;
+                    case "دكتور" :
+                        frmLabDashboard dashboardd = new frmLabDashboard();
+                        this.Hide();
+                        break;
+
                     default:
                         {
                             //Display an error Message !

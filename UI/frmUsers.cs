@@ -163,9 +163,47 @@ namespace Billing_Management.UI
 
         }
 
-        private void pnl_container_Paint(object sender, PaintEventArgs e)
+        private void btnAdd_Click(object sender, EventArgs e)
         {
-            
+            u.first_name = txtFirstName.Text;
+            u.last_name = txtLastName.Text;
+            u.email = txtEmail.Text;
+            u.username = txtUsername.Text;
+            u.password = txtPassword.Text;
+            u.contact = txtContact.Text;
+            u.address = txtAddress.Text;
+            u.gender = cmbGender.Text;
+            u.user_type = cmbUserType.Text;
+            u.added_date = DateTime.Now;
+            //Getting username of the logged in user
+            string loggedUser = frmLogin.loggedIn;
+            userBLL usr = dal.GetIDFromUsername(loggedUser);
+            u.added_by = usr.id;
+            if (txtUsername.Text == "" || txtPassword.Text == "" || cmbGender.Text == "" || cmbUserType.Text == "")
+            {
+                MessageBox.Show("قم بتعبئة خانة اسم المستخدم, كلمة المرور, الجنس, ونوع المستخدم !");
+            }
+            else
+            {
+                bool success = dal.Insert(u);
+                if (success)
+                {
+                    MessageBox.Show("تم إضافة المستخدم بنجاح");
+                    clear();
+                    DataTable dt = dal.Select();
+                    dgvUsers.DataSource = dt;
+                }
+                else
+                {
+                    MessageBox.Show("خطأ في إضافة المستخدم !");
+                }
+            }
+        }
+
+        private void frmUsers_Load(object sender, EventArgs e)
+        {
+            DataTable dt = dal.Select();
+            dgvUsers.DataSource = dt;
         }
     }
 }

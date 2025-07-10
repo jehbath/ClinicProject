@@ -97,7 +97,6 @@ namespace WinFormsApp1
             this.الفواتيرToolStripMenuItem});
             this.menuStripTOP.Location = new System.Drawing.Point(0, 0);
             this.menuStripTOP.Name = "menuStripTOP";
-            this.menuStripTOP.Padding = new System.Windows.Forms.Padding(6, 2, 0, 2);
             this.menuStripTOP.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.menuStripTOP.Size = new System.Drawing.Size(793, 28);
             this.menuStripTOP.TabIndex = 1;
@@ -190,7 +189,7 @@ namespace WinFormsApp1
             // 
             this.pbClose.Image = ((System.Drawing.Image)(resources.GetObject("pbClose.Image")));
             this.pbClose.Location = new System.Drawing.Point(205, 100);
-            this.pbClose.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pbClose.Margin = new System.Windows.Forms.Padding(4);
             this.pbClose.Name = "pbClose";
             this.pbClose.Size = new System.Drawing.Size(360, 321);
             this.pbClose.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;

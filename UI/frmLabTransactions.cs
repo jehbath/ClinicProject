@@ -129,8 +129,9 @@ namespace ClinicProject2.UI
                     lblType.Text = string.Join(Environment.NewLine + Environment.NewLine, tests);
                     txtOther.Text = dtOne.Rows[0][4].ToString();
                     dtp.Text = dtOne.Rows[0][5].ToString();
-                    for (int i = 0; i < tests.Count; i++)
+                    for (int i = 0; i < 7; i++)
                     {
+                        MessageBox.Show("test1");
                         if (tests.Contains("Malaria"))
                         {
                             dtTests = rDAL.selectTest("Malaria", result_id);
